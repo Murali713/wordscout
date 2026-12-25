@@ -98,3 +98,7 @@ python -m wordscout.encode texts  photo_lists/PlantWild.csv texts/PlantWild.json
 ```
 
 The encoder is BioCLIP 2 (`imageomics/bioclip-2` on Hugging Face).
+
+## Licence
+
+The code is released under the MIT licence (see `LICENSE`). The image sets, and the vectors and image lists derived from them, keep the licences of their sources in the table above. The code downloaded by `get_rival_code.sh` keeps the licences of its authors.
