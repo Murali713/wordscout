@@ -1,0 +1,7 @@
+# versions used for the paper, Python 3.13
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+scikit-learn==1.9.1
+joblib==1.6.0
+torch==2.16.0

@@ -1,0 +1,4 @@
+# only to rebuild the vectors from the photos and texts
+open_clip_torch==4.3.0
+opencv-python-headless==5.0.0.93
+huggingface_hub

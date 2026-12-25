@@ -1,0 +1,263 @@
+{
+ "Apple Scab Leaf": {
+  "healthy": false,
+  "crop": "apple",
+  "crop_latin": "Malus domestica",
+  "disease": "apple scab",
+  "cause": "Venturia inaequalis",
+  "symptoms": "olive-green to black velvety spots",
+  "label": "apple leaf with apple scab"
+ },
+ "Apple black rot leaf": {
+  "healthy": false,
+  "crop": "apple",
+  "crop_latin": "Malus domestica",
+  "disease": "black rot",
+  "cause": "Botryosphaeria obtusa",
+  "symptoms": "round brown spots with purple borders like a frog eye",
+  "label": "apple leaf with black rot"
+ },
+ "Apple leaf": {
+  "healthy": true,
+  "crop": "apple",
+  "crop_latin": "Malus domestica",
+  "label": "healthy apple leaf"
+ },
+ "Apple rust leaf": {
+  "healthy": false,
+  "crop": "apple",
+  "crop_latin": "Malus domestica",
+  "disease": "cedar apple rust",
+  "cause": "Gymnosporangium juniperi-virginianae",
+  "symptoms": "bright yellow-orange spots with red borders",
+  "label": "apple leaf with cedar apple rust"
+ },
+ "Bell_pepper leaf": {
+  "healthy": true,
+  "crop": "bell pepper",
+  "crop_latin": "Capsicum annuum",
+  "label": "healthy bell pepper leaf"
+ },
+ "Bell_pepper leaf spot": {
+  "healthy": false,
+  "crop": "bell pepper",
+  "crop_latin": "Capsicum annuum",
+  "disease": "bacterial spot",
+  "cause": "Xanthomonas",
+  "symptoms": "small dark water-soaked spots with yellow halos",
+  "label": "bell pepper leaf with bacterial spot"
+ },
+ "Blueberry leaf": {
+  "healthy": true,
+  "crop": "blueberry",
+  "crop_latin": "Vaccinium corymbosum",
+  "label": "healthy blueberry leaf"
+ },
+ "Cherry leaf": {
+  "healthy": true,
+  "crop": "cherry",
+  "crop_latin": "Prunus avium",
+  "label": "healthy cherry leaf"
+ },
+ "Cherry powdery mildew leaf": {
+  "healthy": false,
+  "crop": "cherry",
+  "crop_latin": "Prunus avium",
+  "disease": "powdery mildew",
+  "cause": "Podosphaera clandestina",
+  "symptoms": "white powdery patches",
+  "label": "cherry leaf with powdery mildew"
+ },
+ "Corn Gray leaf spot": {
+  "healthy": false,
+  "crop": "corn",
+  "crop_latin": "Zea mays",
+  "disease": "gray leaf spot",
+  "cause": "Cercospora zeae-maydis",
+  "symptoms": "narrow rectangular tan to gray lesions between the veins",
+  "label": "corn leaf with gray leaf spot"
+ },
+ "Corn leaf": {
+  "healthy": true,
+  "crop": "corn",
+  "crop_latin": "Zea mays",
+  "label": "healthy corn leaf"
+ },
+ "Corn leaf blight": {
+  "healthy": false,
+  "crop": "corn",
+  "crop_latin": "Zea mays",
+  "disease": "northern leaf blight",
+  "cause": "Exserohilum turcicum",
+  "symptoms": "long cigar-shaped gray-green to tan lesions",
+  "label": "corn leaf with northern leaf blight"
+ },
+ "Corn rust leaf": {
+  "healthy": false,
+  "crop": "corn",
+  "crop_latin": "Zea mays",
+  "disease": "common rust",
+  "cause": "Puccinia sorghi",
+  "symptoms": "many small cinnamon-brown powdery pustules",
+  "label": "corn leaf with common rust"
+ },
+ "Orange citrus greening leaf": {
+  "healthy": false,
+  "crop": "orange",
+  "crop_latin": "Citrus sinensis",
+  "disease": "citrus greening",
+  "cause": "Candidatus Liberibacter asiaticus",
+  "symptoms": "blotchy uneven yellow mottling",
+  "label": "orange leaf with citrus greening"
+ },
+ "Peach leaf": {
+  "healthy": true,
+  "crop": "peach",
+  "crop_latin": "Prunus persica",
+  "label": "healthy peach leaf"
+ },
+ "Potato leaf": {
+  "healthy": true,
+  "crop": "potato",
+  "crop_latin": "Solanum tuberosum",
+  "label": "healthy potato leaf"
+ },
+ "Potato leaf early blight": {
+  "healthy": false,
+  "crop": "potato",
+  "crop_latin": "Solanum tuberosum",
+  "disease": "early blight",
+  "cause": "Alternaria solani",
+  "symptoms": "dark brown spots with concentric rings like a target",
+  "label": "potato leaf with early blight"
+ },
+ "Potato leaf late blight": {
+  "healthy": false,
+  "crop": "potato",
+  "crop_latin": "Solanum tuberosum",
+  "disease": "late blight",
+  "cause": "Phytophthora infestans",
+  "symptoms": "large dark water-soaked patches with white mold at the edge",
+  "label": "potato leaf with late blight"
+ },
+ "Raspberry leaf": {
+  "healthy": true,
+  "crop": "raspberry",
+  "crop_latin": "Rubus idaeus",
+  "label": "healthy raspberry leaf"
+ },
+ "Soyabean leaf": {
+  "healthy": true,
+  "crop": "soyabean",
+  "crop_latin": "Glycine max",
+  "label": "healthy soyabean leaf"
+ },
+ "Squash Powdery mildew leaf": {
+  "healthy": false,
+  "crop": "squash",
+  "crop_latin": "Cucurbita pepo",
+  "disease": "powdery mildew",
+  "cause": "Podosphaera xanthii",
+  "symptoms": "white powdery patches",
+  "label": "squash leaf with powdery mildew"
+ },
+ "Strawberry leaf": {
+  "healthy": true,
+  "crop": "strawberry",
+  "crop_latin": "Fragaria ananassa",
+  "label": "healthy strawberry leaf"
+ },
+ "Strawberry leaf scorch": {
+  "healthy": false,
+  "crop": "strawberry",
+  "crop_latin": "Fragaria ananassa",
+  "disease": "leaf scorch",
+  "cause": "Diplocarpon earlianum",
+  "symptoms": "many small irregular purple spots",
+  "label": "strawberry leaf with leaf scorch"
+ },
+ "Tomato Early blight leaf": {
+  "healthy": false,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "disease": "early blight",
+  "cause": "Alternaria solani",
+  "symptoms": "dark brown spots with concentric rings like a target",
+  "label": "tomato leaf with early blight"
+ },
+ "Tomato Septoria leaf spot": {
+  "healthy": false,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "disease": "septoria leaf spot",
+  "cause": "Septoria lycopersici",
+  "symptoms": "many small round spots with gray centers and dark borders",
+  "label": "tomato leaf with septoria leaf spot"
+ },
+ "Tomato leaf": {
+  "healthy": true,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "label": "healthy tomato leaf"
+ },
+ "Tomato leaf bacterial spot": {
+  "healthy": false,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "disease": "bacterial spot",
+  "cause": "Xanthomonas",
+  "symptoms": "many tiny dark greasy spots and yellowing",
+  "label": "tomato leaf with bacterial spot"
+ },
+ "Tomato leaf late blight": {
+  "healthy": false,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "disease": "late blight",
+  "cause": "Phytophthora infestans",
+  "symptoms": "large dark water-soaked patches with white mold at the edge",
+  "label": "tomato leaf with late blight"
+ },
+ "Tomato leaf mosaic virus": {
+  "healthy": false,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "disease": "mosaic virus",
+  "cause": "Tomato mosaic virus",
+  "symptoms": "mottled light and dark green mosaic and distorted leaves",
+  "label": "tomato leaf with tomato mosaic virus"
+ },
+ "Tomato leaf yellow virus": {
+  "healthy": false,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "disease": "yellow leaf curl virus",
+  "cause": "Tomato yellow leaf curl virus",
+  "symptoms": "small yellow leaves curled upward",
+  "label": "tomato leaf with yellow leaf curl virus"
+ },
+ "Tomato mold leaf": {
+  "healthy": false,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "disease": "leaf mold",
+  "cause": "Passalora fulva",
+  "symptoms": "pale yellow patches on top and olive-brown velvety mold underneath",
+  "label": "tomato leaf with leaf mold"
+ },
+ "grape leaf": {
+  "healthy": true,
+  "crop": "grape",
+  "crop_latin": "Vitis vinifera",
+  "label": "healthy grape leaf"
+ },
+ "grape leaf black rot": {
+  "healthy": false,
+  "crop": "grape",
+  "crop_latin": "Vitis vinifera",
+  "disease": "black rot",
+  "cause": "Guignardia bidwellii",
+  "symptoms": "round tan spots with dark borders and tiny black dots",
+  "label": "grape leaf with black rot"
+ }
+}

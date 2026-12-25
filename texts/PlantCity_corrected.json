@@ -1,0 +1,437 @@
+{
+ "Apple black spot leaf": {
+  "healthy": false,
+  "crop": "apple",
+  "crop_latin": "Malus domestica",
+  "disease": "black spot",
+  "cause": "Venturia inaequalis",
+  "symptoms": "olive-green to black velvety spots",
+  "label": "apple leaf with black spot"
+ },
+ "Apple brown spot leaf": {
+  "healthy": false,
+  "crop": "apple",
+  "crop_latin": "Malus domestica",
+  "disease": "brown spot",
+  "cause": "Diplocarpon coronariae",
+  "symptoms": "brown patches with yellowing around them",
+  "label": "apple leaf with brown spot"
+ },
+ "Apple leaf": {
+  "healthy": true,
+  "crop": "apple",
+  "crop_latin": "Malus domestica",
+  "label": "healthy apple leaf"
+ },
+ "Apricot leaf": {
+  "healthy": true,
+  "crop": "apricot",
+  "crop_latin": "Prunus armeniaca",
+  "label": "healthy apricot leaf"
+ },
+ "Apricot leaf blight leaf": {
+  "healthy": false,
+  "crop": "apricot",
+  "crop_latin": "Prunus armeniaca",
+  "disease": "leaf blight",
+  "cause": "Monilinia laxa",
+  "symptoms": "brown dead withered leaf tissue",
+  "label": "apricot leaf with leaf blight"
+ },
+ "Apricot shot hole leaf": {
+  "healthy": false,
+  "crop": "apricot",
+  "crop_latin": "Prunus armeniaca",
+  "disease": "shot hole",
+  "cause": "Wilsonomyces carpophilus",
+  "symptoms": "small round holes where spots have dropped out",
+  "label": "apricot leaf with shot hole"
+ },
+ "Bean fungal leaf spot leaf": {
+  "healthy": false,
+  "crop": "bean",
+  "crop_latin": "Phaseolus vulgaris",
+  "disease": "fungal leaf spot",
+  "cause": "Pseudocercospora griseola",
+  "symptoms": "brown angular patches and yellowing",
+  "label": "bean leaf with fungal leaf spot"
+ },
+ "Bean leaf": {
+  "healthy": true,
+  "crop": "bean",
+  "crop_latin": "Phaseolus vulgaris",
+  "label": "healthy bean leaf"
+ },
+ "Bean rust leaf": {
+  "healthy": false,
+  "crop": "bean",
+  "crop_latin": "Phaseolus vulgaris",
+  "disease": "rust",
+  "cause": "Uromyces appendiculatus",
+  "symptoms": "small rusty-brown powdery pustules",
+  "label": "bean leaf with rust"
+ },
+ "Bean shot hole leaf": {
+  "healthy": false,
+  "crop": "bean",
+  "crop_latin": "Phaseolus vulgaris",
+  "disease": "shot hole",
+  "cause": "leaf beetle feeding",
+  "symptoms": "small holes through the leaf",
+  "label": "bean leaf with shot hole"
+ },
+ "Cherry brown spot leaf": {
+  "healthy": false,
+  "crop": "cherry",
+  "crop_latin": "Prunus avium",
+  "disease": "brown spot",
+  "cause": "Pseudocercospora circumscissa",
+  "symptoms": "round brown spots",
+  "label": "cherry leaf with brown spot"
+ },
+ "Cherry leaf": {
+  "healthy": true,
+  "crop": "cherry",
+  "crop_latin": "Prunus avium",
+  "label": "healthy cherry leaf"
+ },
+ "Cherry leaf scorch leaf": {
+  "healthy": false,
+  "crop": "cherry",
+  "crop_latin": "Prunus avium",
+  "disease": "leaf scorch",
+  "cause": "Apiognomonia erythrostoma",
+  "symptoms": "brown dry leaf edges and tips",
+  "label": "cherry leaf with leaf scorch"
+ },
+ "Cherry purple leaf spot leaf": {
+  "healthy": false,
+  "crop": "cherry",
+  "crop_latin": "Prunus avium",
+  "disease": "purple leaf spot",
+  "cause": "Blumeriella jaapii",
+  "symptoms": "many tiny purple spots",
+  "label": "cherry leaf with purple leaf spot"
+ },
+ "Cherry shot hole leaf": {
+  "healthy": false,
+  "crop": "cherry",
+  "crop_latin": "Prunus avium",
+  "disease": "shot hole",
+  "cause": "Wilsonomyces carpophilus",
+  "symptoms": "small round holes where spots have dropped out",
+  "label": "cherry leaf with shot hole"
+ },
+ "Corn fungal leaf blight leaf": {
+  "healthy": false,
+  "crop": "corn",
+  "crop_latin": "Zea mays",
+  "disease": "fungal leaf blight",
+  "cause": "Exserohilum turcicum",
+  "symptoms": "long tan dead stripes and patches",
+  "label": "corn leaf with fungal leaf blight"
+ },
+ "Corn gray leaf spot leaf": {
+  "healthy": false,
+  "crop": "corn",
+  "crop_latin": "Zea mays",
+  "disease": "gray leaf spot",
+  "cause": "Cercospora zeae-maydis",
+  "symptoms": "narrow rectangular tan to gray lesions between the veins",
+  "label": "corn leaf with gray leaf spot"
+ },
+ "Corn holcus leaf spot leaf": {
+  "healthy": false,
+  "crop": "corn",
+  "crop_latin": "Zea mays",
+  "disease": "holcus leaf spot",
+  "cause": "Pseudomonas syringae",
+  "symptoms": "small round white to tan spots",
+  "label": "corn leaf with holcus leaf spot"
+ },
+ "Corn leaf": {
+  "healthy": true,
+  "crop": "corn",
+  "crop_latin": "Zea mays",
+  "label": "healthy corn leaf"
+ },
+ "Fig brown spot leaf": {
+  "healthy": false,
+  "crop": "fig",
+  "crop_latin": "Ficus carica",
+  "disease": "brown spot",
+  "cause": "Pseudocercospora fici",
+  "symptoms": "brown angular spots",
+  "label": "fig leaf with brown spot"
+ },
+ "Fig leaf": {
+  "healthy": true,
+  "crop": "fig",
+  "crop_latin": "Ficus carica",
+  "label": "healthy fig leaf"
+ },
+ "Fig leaf blight leaf": {
+  "healthy": false,
+  "crop": "fig",
+  "crop_latin": "Ficus carica",
+  "disease": "leaf blight",
+  "cause": "Pellicularia koleroga",
+  "symptoms": "large brown dead patches",
+  "label": "fig leaf with leaf blight"
+ },
+ "Fig rust leaf": {
+  "healthy": false,
+  "crop": "fig",
+  "crop_latin": "Ficus carica",
+  "disease": "rust",
+  "cause": "Cerotelium fici",
+  "symptoms": "small rusty-brown powdery pustules",
+  "label": "fig leaf with rust"
+ },
+ "Grape anthracnose leaf": {
+  "healthy": false,
+  "crop": "grape",
+  "crop_latin": "Vitis vinifera",
+  "disease": "anthracnose",
+  "cause": "Elsinoe ampelina",
+  "symptoms": "small round spots with gray centers and dark borders",
+  "label": "grape leaf with anthracnose"
+ },
+ "Grape brown spot leaf": {
+  "healthy": false,
+  "crop": "grape",
+  "crop_latin": "Vitis vinifera",
+  "disease": "brown spot",
+  "cause": "Pseudocercospora vitis",
+  "symptoms": "irregular brown spots",
+  "label": "grape leaf with brown spot"
+ },
+ "Grape downy mildew leaf": {
+  "healthy": false,
+  "crop": "grape",
+  "crop_latin": "Vitis vinifera",
+  "disease": "downy mildew",
+  "cause": "Plasmopara viticola",
+  "symptoms": "yellow oily patches on top and white downy growth underneath",
+  "label": "grape leaf with downy mildew"
+ },
+ "Grape erineum mite damage leaf": {
+  "healthy": false,
+  "crop": "grape",
+  "crop_latin": "Vitis vinifera",
+  "disease": "erineum mite damage",
+  "cause": "Colomerus vitis",
+  "symptoms": "raised blister-like bumps",
+  "label": "grape leaf with erineum mite damage"
+ },
+ "Grape leaf": {
+  "healthy": true,
+  "crop": "grape",
+  "crop_latin": "Vitis vinifera",
+  "label": "healthy grape leaf"
+ },
+ "Grape powdery mildew leaf": {
+  "healthy": false,
+  "crop": "grape",
+  "crop_latin": "Vitis vinifera",
+  "disease": "powdery mildew",
+  "cause": "Erysiphe necator",
+  "symptoms": "white powdery patches",
+  "label": "grape leaf with powdery mildew"
+ },
+ "Grape shot hole leaf": {
+  "healthy": false,
+  "crop": "grape",
+  "crop_latin": "Vitis vinifera",
+  "disease": "shot hole",
+  "cause": "flea beetle feeding",
+  "symptoms": "small holes through the leaf",
+  "label": "grape leaf with shot hole"
+ },
+ "Loquat leaf": {
+  "healthy": true,
+  "crop": "loquat",
+  "crop_latin": "Eriobotrya japonica",
+  "label": "healthy loquat leaf"
+ },
+ "Loquat leaf spot leaf": {
+  "healthy": false,
+  "crop": "loquat",
+  "crop_latin": "Eriobotrya japonica",
+  "disease": "leaf spot",
+  "cause": "Diplocarpon mespili",
+  "symptoms": "small round dark red-brown spots",
+  "label": "loquat leaf with leaf spot"
+ },
+ "Pear black spot leaf": {
+  "healthy": false,
+  "crop": "pear",
+  "crop_latin": "Pyrus communis",
+  "disease": "black spot",
+  "cause": "Alternaria alternata",
+  "symptoms": "small round black spots",
+  "label": "pear leaf with black spot"
+ },
+ "Pear fire blight leaf": {
+  "healthy": false,
+  "crop": "pear",
+  "crop_latin": "Pyrus communis",
+  "disease": "fire blight",
+  "cause": "Erwinia amylovora",
+  "symptoms": "blackened scorched leaves",
+  "label": "pear leaf with fire blight"
+ },
+ "Pear leaf": {
+  "healthy": true,
+  "crop": "pear",
+  "crop_latin": "Pyrus communis",
+  "label": "healthy pear leaf"
+ },
+ "Persimmon brown spot leaf": {
+  "healthy": false,
+  "crop": "persimmon",
+  "crop_latin": "Diospyros kaki",
+  "disease": "brown spot",
+  "cause": "Pseudocercospora kaki",
+  "symptoms": "angular brown spots with dark borders",
+  "label": "persimmon leaf with brown spot"
+ },
+ "Tomato bacterial spot leaf": {
+  "healthy": false,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "disease": "bacterial spot",
+  "cause": "Xanthomonas",
+  "symptoms": "many tiny dark greasy spots and yellowing",
+  "label": "tomato leaf with bacterial spot"
+ },
+ "Tomato early blight leaf": {
+  "healthy": false,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "disease": "early blight",
+  "cause": "Alternaria solani",
+  "symptoms": "dark brown spots with concentric rings like a target",
+  "label": "tomato leaf with early blight"
+ },
+ "Tomato fusarium wilt leaf": {
+  "healthy": false,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "disease": "fusarium wilt",
+  "cause": "Fusarium oxysporum",
+  "symptoms": "yellow drooping wilted leaves",
+  "label": "tomato leaf with fusarium wilt"
+ },
+ "Tomato late blight leaf": {
+  "healthy": false,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "disease": "late blight",
+  "cause": "Phytophthora infestans",
+  "symptoms": "large dark water-soaked patches with white mold at the edge",
+  "label": "tomato leaf with late blight"
+ },
+ "Tomato leaf": {
+  "healthy": true,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "label": "healthy tomato leaf"
+ },
+ "Tomato leaf miner damage leaf": {
+  "healthy": false,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "disease": "leaf miner damage",
+  "cause": "Tuta absoluta",
+  "symptoms": "winding pale tunnels and blotches",
+  "label": "tomato leaf with leaf miner damage"
+ },
+ "Tomato leaf mold leaf": {
+  "healthy": false,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "disease": "leaf mold",
+  "cause": "Passalora fulva",
+  "symptoms": "pale yellow patches on top and olive-brown velvety mold underneath",
+  "label": "tomato leaf with leaf mold"
+ },
+ "Tomato septoria leaf spot leaf": {
+  "healthy": false,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "disease": "septoria leaf spot",
+  "cause": "Septoria lycopersici",
+  "symptoms": "many small round spots with gray centers and dark borders",
+  "label": "tomato leaf with septoria leaf spot"
+ },
+ "Tomato spider mite damage leaf": {
+  "healthy": false,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "disease": "spider mite damage",
+  "cause": "Tetranychus urticae",
+  "symptoms": "fine pale yellow speckles and thin webbing",
+  "label": "tomato leaf with spider mite damage"
+ },
+ "Tomato verticillium wilt leaf": {
+  "healthy": false,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "disease": "verticillium wilt",
+  "cause": "Verticillium dahliae",
+  "symptoms": "V-shaped yellow and brown patches from the leaf edge",
+  "label": "tomato leaf with verticillium wilt"
+ },
+ "Tomato yellow leaf curl virus leaf": {
+  "healthy": false,
+  "crop": "tomato",
+  "crop_latin": "Solanum lycopersicum",
+  "disease": "yellow leaf curl virus",
+  "cause": "Tomato yellow leaf curl virus",
+  "symptoms": "small yellow leaves curled upward",
+  "label": "tomato leaf with yellow leaf curl virus"
+ },
+ "Walnut anthracnose leaf": {
+  "healthy": false,
+  "crop": "walnut",
+  "crop_latin": "Juglans regia",
+  "disease": "anthracnose",
+  "cause": "Ophiognomonia leptostyla",
+  "symptoms": "round dark brown spots with yellow halos",
+  "label": "walnut leaf with anthracnose"
+ },
+ "Walnut gall mite damage leaf": {
+  "healthy": false,
+  "crop": "walnut",
+  "crop_latin": "Juglans regia",
+  "disease": "gall mite damage",
+  "cause": "Aceria erinea",
+  "symptoms": "raised blister-like bumps",
+  "label": "walnut leaf with gall mite damage"
+ },
+ "Walnut leaf": {
+  "healthy": true,
+  "crop": "walnut",
+  "crop_latin": "Juglans regia",
+  "label": "healthy walnut leaf"
+ },
+ "Walnut leaf blotch leaf": {
+  "healthy": false,
+  "crop": "walnut",
+  "crop_latin": "Juglans regia",
+  "disease": "leaf blotch",
+  "cause": "Ophiognomonia leptostyla",
+  "symptoms": "large brown blotches",
+  "label": "walnut leaf with leaf blotch"
+ },
+ "Walnut shot hole leaf": {
+  "healthy": false,
+  "crop": "walnut",
+  "crop_latin": "Juglans regia",
+  "disease": "shot hole",
+  "cause": "leaf beetle feeding",
+  "symptoms": "small holes through the leaf",
+  "label": "walnut leaf with shot hole"
+ }
+}
