@@ -1,6 +1,6 @@
 # WordScout
 
-Code for the paper *Description-guided active learning for the discovery of unseen crop diseases in field images with a vision–language model*.
+Code for the work *Description-guided active learning for the discovery of unseen crop diseases in field images with a vision–language model*.
 
 WordScout selects field images for annotation by a plant pathologist. It discovers disease classes that have no labelled images. Each class is described by its name, one symptom phrase and the scientific name of its causal agent.
 
@@ -38,7 +38,7 @@ export OMP_NUM_THREADS=1
 python -m wordscout.search vectors/PlantDoc results/try.json --first-seed 5200 --draws 1 --cases four --jobs 1
 ```
 
-All runs of the paper:
+All runs of this work:
 
 ```sh
 sh reproduce.sh
@@ -76,7 +76,7 @@ Classifiers and random choices depend on the last digits of the computation. The
 
 | PlantDoc, lead after 14 queries | Four | One | Absent |
 |---|---|---|---|
-| Paper | 15.4 | 11.4 | 17.2 |
+| This work | 15.4 | 11.4 | 17.2 |
 | Other processor type | 15.8 | 11.6 | 17.2 |
 
 For the WordScout-L version and three compared strategies, the means over 40 runs changed by at most 1.4 points.

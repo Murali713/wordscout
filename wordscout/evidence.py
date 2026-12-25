@@ -1,6 +1,6 @@
 """What every rule knows about a photo before any answer of the expert. No photo label is read in this file.
 
-`survey` lists the unnamed photos used for the averages: all photos of the set (setting of the paper)
+`survey` lists the unnamed photos used for the averages: all photos of the set (setting of this work)
 or only the pool of the draw (setting "pool" of the robustness table).
 """
 import numpy as np

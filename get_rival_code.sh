@@ -1,5 +1,5 @@
 #!/bin/sh
-# Downloads the published code of the compared rules at the versions used in the paper.
+# Downloads the published code of the compared rules at the versions used in this work.
 set -e
 mkdir -p rival_code && cd rival_code
 get() { [ -d "$1" ] || git clone -q "https://github.com/$2" "$1"; git -C "$1" checkout -q "$3"; }
