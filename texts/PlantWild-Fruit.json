@@ -1,0 +1,336 @@
+{
+ "apple mosaic virus": {
+  "healthy": false,
+  "crop": "apple",
+  "crop_latin": "Malus domestica",
+  "organ": "leaf",
+  "disease": "mosaic virus",
+  "cause": "Apple mosaic virus",
+  "symptoms": "bright yellow to cream patches and bands along the veins",
+  "label": "apple leaf with mosaic virus"
+ },
+ "banana anthracnose": {
+  "healthy": false,
+  "crop": "banana",
+  "crop_latin": "Musa acuminata",
+  "organ": "fruit",
+  "disease": "anthracnose",
+  "cause": "Colletotrichum musae",
+  "symptoms": "sunken dark brown to black spots with orange spore masses",
+  "label": "banana fruit with anthracnose"
+ },
+ "banana black leaf streak": {
+  "healthy": false,
+  "crop": "banana",
+  "crop_latin": "Musa acuminata",
+  "organ": "leaf",
+  "disease": "black leaf streak",
+  "cause": "Pseudocercospora fijiensis",
+  "symptoms": "dark brown to black streaks parallel to the side veins",
+  "label": "banana leaf with black leaf streak"
+ },
+ "banana bunchy top": {
+  "healthy": false,
+  "crop": "banana",
+  "crop_latin": "Musa acuminata",
+  "organ": "plant",
+  "disease": "bunchy top",
+  "cause": "Banana bunchy top virus",
+  "symptoms": "narrow upright bunched leaves with yellow edges",
+  "label": "banana plant with bunchy top"
+ },
+ "banana cigar end rot": {
+  "healthy": false,
+  "crop": "banana",
+  "crop_latin": "Musa acuminata",
+  "organ": "fruit",
+  "disease": "cigar end rot",
+  "cause": "Musicillium theobromae",
+  "symptoms": "dry gray ash-like rot at the fruit tip",
+  "label": "banana fruit with cigar end rot"
+ },
+ "banana cordana leaf spot": {
+  "healthy": false,
+  "crop": "banana",
+  "crop_latin": "Musa acuminata",
+  "organ": "leaf",
+  "disease": "cordana leaf spot",
+  "cause": "Cordana musae",
+  "symptoms": "large oval pale brown spots with a yellow halo",
+  "label": "banana leaf with cordana leaf spot"
+ },
+ "banana leaf": {
+  "healthy": true,
+  "crop": "banana",
+  "crop_latin": "Musa acuminata",
+  "label": "healthy banana leaf"
+ },
+ "banana panama disease": {
+  "healthy": false,
+  "crop": "banana",
+  "crop_latin": "Musa acuminata",
+  "organ": "plant",
+  "disease": "panama disease",
+  "cause": "Fusarium oxysporum f. sp. cubense",
+  "symptoms": "yellow wilted leaves hanging around the stem",
+  "label": "banana plant with panama disease"
+ },
+ "blueberry anthracnose": {
+  "healthy": false,
+  "crop": "blueberry",
+  "crop_latin": "Vaccinium corymbosum",
+  "organ": "fruit",
+  "disease": "anthracnose",
+  "cause": "Colletotrichum acutatum",
+  "symptoms": "sunken spots with orange spore masses",
+  "label": "blueberry fruit with anthracnose"
+ },
+ "blueberry botrytis blight": {
+  "healthy": false,
+  "crop": "blueberry",
+  "crop_latin": "Vaccinium corymbosum",
+  "organ": "shoot",
+  "disease": "botrytis blight",
+  "cause": "Botrytis cinerea",
+  "symptoms": "brown blighted blossoms and gray mold",
+  "label": "blueberry shoot with botrytis blight"
+ },
+ "blueberry mummy berry": {
+  "healthy": false,
+  "crop": "blueberry",
+  "crop_latin": "Vaccinium corymbosum",
+  "organ": "fruit",
+  "disease": "mummy berry",
+  "cause": "Monilinia vaccinii-corymbosi",
+  "symptoms": "shriveled hard pinkish-gray berries",
+  "label": "blueberry fruit with mummy berry"
+ },
+ "blueberry rust": {
+  "healthy": false,
+  "crop": "blueberry",
+  "crop_latin": "Vaccinium corymbosum",
+  "organ": "leaf",
+  "disease": "rust",
+  "cause": "Thekopsora minima",
+  "symptoms": "small reddish-brown spots with yellow-orange pustules underneath",
+  "label": "blueberry leaf with rust"
+ },
+ "blueberry scorch": {
+  "healthy": false,
+  "crop": "blueberry",
+  "crop_latin": "Vaccinium corymbosum",
+  "organ": "shoot",
+  "disease": "scorch",
+  "cause": "Blueberry scorch virus",
+  "symptoms": "sudden brown death of blossoms and young leaves",
+  "label": "blueberry shoot with scorch"
+ },
+ "cherry leaf spot": {
+  "healthy": false,
+  "crop": "cherry",
+  "crop_latin": "Prunus avium",
+  "organ": "leaf",
+  "disease": "leaf spot",
+  "cause": "Blumeriella jaapii",
+  "symptoms": "many small purple-brown spots that drop out",
+  "label": "cherry leaf with leaf spot"
+ },
+ "citrus canker": {
+  "healthy": false,
+  "crop": "citrus",
+  "crop_latin": "Citrus sinensis",
+  "organ": "leaf",
+  "disease": "canker",
+  "cause": "Xanthomonas citri",
+  "symptoms": "raised corky brown spots with yellow halos",
+  "label": "citrus leaf with canker"
+ },
+ "coffee berry blotch": {
+  "healthy": false,
+  "crop": "coffee",
+  "crop_latin": "Coffea arabica",
+  "organ": "fruit",
+  "disease": "berry blotch",
+  "cause": "Cercospora coffeicola",
+  "symptoms": "sunken brown blotches on the berries",
+  "label": "coffee fruit with berry blotch"
+ },
+ "coffee leaf": {
+  "healthy": true,
+  "crop": "coffee",
+  "crop_latin": "Coffea arabica",
+  "label": "healthy coffee leaf"
+ },
+ "coffee leaf rust": {
+  "healthy": false,
+  "crop": "coffee",
+  "crop_latin": "Coffea arabica",
+  "organ": "leaf",
+  "disease": "leaf rust",
+  "cause": "Hemileia vastatrix",
+  "symptoms": "powdery yellow-orange patches on the underside",
+  "label": "coffee leaf with leaf rust"
+ },
+ "grape downy mildew": {
+  "healthy": false,
+  "crop": "grape",
+  "crop_latin": "Vitis vinifera",
+  "organ": "leaf",
+  "disease": "downy mildew",
+  "cause": "Plasmopara viticola",
+  "symptoms": "yellow oily spots with white downy growth underneath",
+  "label": "grape leaf with downy mildew"
+ },
+ "grape leaf spot": {
+  "healthy": false,
+  "crop": "grape",
+  "crop_latin": "Vitis vinifera",
+  "organ": "leaf",
+  "disease": "leaf spot",
+  "cause": "Pseudocercospora vitis",
+  "symptoms": "irregular dark red-brown to black blotches",
+  "label": "grape leaf with leaf spot"
+ },
+ "grape leafroll disease": {
+  "healthy": false,
+  "crop": "grape",
+  "crop_latin": "Vitis vinifera",
+  "organ": "leaf",
+  "disease": "leafroll disease",
+  "cause": "Grapevine leafroll-associated virus",
+  "symptoms": "red color between green veins and downward rolled edges",
+  "label": "grape leaf with leafroll disease"
+ },
+ "maple leaf": {
+  "healthy": true,
+  "crop": "maple",
+  "crop_latin": "Acer platanoides",
+  "label": "healthy maple leaf"
+ },
+ "maple tar spot": {
+  "healthy": false,
+  "crop": "maple",
+  "crop_latin": "Acer platanoides",
+  "organ": "leaf",
+  "disease": "tar spot",
+  "cause": "Rhytisma acerinum",
+  "symptoms": "raised shiny black tar-like spots",
+  "label": "maple leaf with tar spot"
+ },
+ "peach brown rot": {
+  "healthy": false,
+  "crop": "peach",
+  "crop_latin": "Prunus persica",
+  "organ": "fruit",
+  "disease": "brown rot",
+  "cause": "Monilinia fructicola",
+  "symptoms": "soft brown rot with tan-gray spore tufts",
+  "label": "peach fruit with brown rot"
+ },
+ "peach leaf curl": {
+  "healthy": false,
+  "crop": "peach",
+  "crop_latin": "Prunus persica",
+  "organ": "leaf",
+  "disease": "leaf curl",
+  "cause": "Taphrina deformans",
+  "symptoms": "thick puckered red and yellow curled tissue",
+  "label": "peach leaf with leaf curl"
+ },
+ "peach scab": {
+  "healthy": false,
+  "crop": "peach",
+  "crop_latin": "Prunus persica",
+  "organ": "fruit",
+  "disease": "scab",
+  "cause": "Venturia carpophila",
+  "symptoms": "small round olive-black velvety spots",
+  "label": "peach fruit with scab"
+ },
+ "plum brown rot": {
+  "healthy": false,
+  "crop": "plum",
+  "crop_latin": "Prunus domestica",
+  "organ": "fruit",
+  "disease": "brown rot",
+  "cause": "Monilinia fructicola",
+  "symptoms": "soft brown rot with tan-gray spore tufts",
+  "label": "plum fruit with brown rot"
+ },
+ "plum leaf": {
+  "healthy": true,
+  "crop": "plum",
+  "crop_latin": "Prunus domestica",
+  "label": "healthy plum leaf"
+ },
+ "plum pocket disease": {
+  "healthy": false,
+  "crop": "plum",
+  "crop_latin": "Prunus domestica",
+  "organ": "fruit",
+  "disease": "pocket disease",
+  "cause": "Taphrina pruni",
+  "symptoms": "a swollen elongated hollow pale green shape",
+  "label": "plum fruit with pocket disease"
+ },
+ "plum pox virus": {
+  "healthy": false,
+  "crop": "plum",
+  "crop_latin": "Prunus domestica",
+  "organ": "leaf",
+  "disease": "plum pox",
+  "cause": "Plum pox virus",
+  "symptoms": "pale yellow-green rings and blotches",
+  "label": "plum leaf with plum pox"
+ },
+ "plum rust": {
+  "healthy": false,
+  "crop": "plum",
+  "crop_latin": "Prunus domestica",
+  "organ": "leaf",
+  "disease": "rust",
+  "cause": "Tranzschelia discolor",
+  "symptoms": "small angular yellow spots with brown powdery pustules underneath",
+  "label": "plum leaf with rust"
+ },
+ "raspberry fire blight": {
+  "healthy": false,
+  "crop": "raspberry",
+  "crop_latin": "Rubus idaeus",
+  "organ": "shoot",
+  "disease": "fire blight",
+  "cause": "Erwinia amylovora",
+  "symptoms": "a blackened wilted tip bent like a hook",
+  "label": "raspberry shoot with fire blight"
+ },
+ "raspberry gray mold": {
+  "healthy": false,
+  "crop": "raspberry",
+  "crop_latin": "Rubus idaeus",
+  "organ": "fruit",
+  "disease": "gray mold",
+  "cause": "Botrytis cinerea",
+  "symptoms": "gray fuzzy mold on soft berries",
+  "label": "raspberry fruit with gray mold"
+ },
+ "raspberry yellow rust": {
+  "healthy": false,
+  "crop": "raspberry",
+  "crop_latin": "Rubus idaeus",
+  "organ": "leaf",
+  "disease": "yellow rust",
+  "cause": "Phragmidium rubi-idaei",
+  "symptoms": "yellow-orange powdery pustules",
+  "label": "raspberry leaf with yellow rust"
+ },
+ "strawberry anthracnose": {
+  "healthy": false,
+  "crop": "strawberry",
+  "crop_latin": "Fragaria ananassa",
+  "organ": "fruit",
+  "disease": "anthracnose",
+  "cause": "Colletotrichum acutatum",
+  "symptoms": "sunken round dark brown spots",
+  "label": "strawberry fruit with anthracnose"
+ }
+}

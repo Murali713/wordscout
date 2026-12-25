@@ -17,7 +17,7 @@ WordScout selects field images for annotation by a plant pathologist. It discove
 | `wordscout/statistics.py` | Bootstrap intervals, sign-flip tests, Holm's correction |
 | `wordscout/diagnosis.py` | Confusion matrices after the search |
 | `wordscout/encode.py` | Images and texts to vectors |
-| `texts/` | All names, symptoms and causes; `PlantCity_corrected.json` has three corrected causes |
+| `texts/` | All names, symptoms and causes; `organ` gives the plant part if it is not the leaf |
 | `photo_lists/` | Images used, with class and group |
 | `vectors/` | Vectors of the images and texts |
 | `results/every_run.csv` | Number of unseen classes discovered by every strategy in every run |
@@ -54,6 +54,8 @@ sh reproduce.sh
 | PlantWild | 5100–5139 |
 | PlantDoc | 5200–5239 |
 | PlantCity, second sample | 6300–6339 |
+| PlantWild-Fruit | 7100–7139 |
+| PlantWild-Field | 7200–7239 |
 | WordScout-L, PlantWild | 2000–2039 |
 | WordScout-L, PlantDoc | 3000–3039 |
 
@@ -71,7 +73,8 @@ sh reproduce.sh
 
 Classifiers and random choices depend on the last digits of the computation. These differ between processor types.
 
-- Same processor type: 647 of 648 repeated runs gave the values of `results/every_run.csv` (12 runs per image set, 18 strategies).
+- Same processor type: at least 431 of 432 repeated runs on PlantWild and PlantDoc gave the values of `results/every_run.csv` (12 runs per image set, 18 strategies).
+- PlantCity: 95 of 108 repeated runs were equal in every round (12 seeds, three scenarios, WordScout, PCoreSet and PCB-Conf). The mean of a strategy after 14 queries changed by at most 0.1 percentage points.
 - Other processor type: all 2,160 PlantDoc runs were repeated, and 73 % were equal in every round. The mean of a strategy after 14 queries changed by at most 1.9 percentage points. The mean of WordScout changed by at most 0.3 points.
 
 | PlantDoc, lead after 14 queries | Four | One | Absent |
@@ -89,6 +92,8 @@ For the WordScout-L version and three compared strategies, the means over 40 run
 | PlantWild | Wei et al., 2024, doi:10.1145/3664647.3680599 | CC BY-NC-ND 4.0 |
 | PlantDoc | Singh et al., 2020, doi:10.1145/3371158.3371196 | CC BY 4.0 |
 
+PlantWild-Fruit and PlantWild-Field are the 102 PlantWild classes that were not used in the development. Their classes, texts, seeds and settings were fixed before the test.
+
 `vectors/` holds PlantCity and PlantDoc. PlantWild vectors are not included because of the licence. They can be rebuilt from the original images. The column `path` gives the class folder and the file name of the original set:
 
 ```sh
@@ -96,6 +101,8 @@ pip install -r requirements-encode.txt
 python -m wordscout.encode photos photo_lists/PlantWild.csv <image folder> vectors/PlantWild
 python -m wordscout.encode texts  photo_lists/PlantWild.csv texts/PlantWild.json vectors/PlantWild
 ```
+
+The same two commands with `PlantWild-Fruit` or `PlantWild-Field` build the two additional sets.
 
 The encoder is BioCLIP 2 (`imageomics/bioclip-2` on Hugging Face).
 

@@ -15,3 +15,5 @@ run() { # name, first seed
 run PlantCity 5000
 run PlantWild 5100
 run PlantDoc  5200
+run PlantWild-Fruit 7100
+run PlantWild-Field 7200

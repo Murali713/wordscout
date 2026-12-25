@@ -1,0 +1,616 @@
+{
+ "basil downy mildew": {
+  "healthy": false,
+  "crop": "basil",
+  "crop_latin": "Ocimum basilicum",
+  "organ": "leaf",
+  "disease": "downy mildew",
+  "cause": "Peronospora belbahrii",
+  "symptoms": "yellowing between the veins with gray-purple fuzz underneath",
+  "label": "basil leaf with downy mildew"
+ },
+ "basil leaf": {
+  "healthy": true,
+  "crop": "basil",
+  "crop_latin": "Ocimum basilicum",
+  "label": "healthy basil leaf"
+ },
+ "bean halo blight": {
+  "healthy": false,
+  "crop": "bean",
+  "crop_latin": "Phaseolus vulgaris",
+  "organ": "leaf",
+  "disease": "halo blight",
+  "cause": "Pseudomonas savastanoi pv. phaseolicola",
+  "symptoms": "small water-soaked spots with wide yellow-green halos",
+  "label": "bean leaf with halo blight"
+ },
+ "bean leaf": {
+  "healthy": true,
+  "crop": "bean",
+  "crop_latin": "Phaseolus vulgaris",
+  "label": "healthy bean leaf"
+ },
+ "bean mosaic virus": {
+  "healthy": false,
+  "crop": "bean",
+  "crop_latin": "Phaseolus vulgaris",
+  "organ": "leaf",
+  "disease": "mosaic virus",
+  "cause": "Bean common mosaic virus",
+  "symptoms": "light and dark green mosaic and puckered curled tissue",
+  "label": "bean leaf with mosaic virus"
+ },
+ "bean rust": {
+  "healthy": false,
+  "crop": "bean",
+  "crop_latin": "Phaseolus vulgaris",
+  "organ": "leaf",
+  "disease": "rust",
+  "cause": "Uromyces appendiculatus",
+  "symptoms": "small reddish-brown powdery pustules with yellow halos",
+  "label": "bean leaf with rust"
+ },
+ "Bell_pepper blossom end rot": {
+  "healthy": false,
+  "crop": "bell pepper",
+  "crop_latin": "Capsicum annuum",
+  "organ": "fruit",
+  "disease": "blossom end rot",
+  "cause": "calcium deficiency",
+  "symptoms": "a sunken dry brown to black patch at the tip",
+  "label": "bell pepper fruit with blossom end rot"
+ },
+ "Bell_pepper powdery mildew": {
+  "healthy": false,
+  "crop": "bell pepper",
+  "crop_latin": "Capsicum annuum",
+  "organ": "leaf",
+  "disease": "powdery mildew",
+  "cause": "Leveillula taurica",
+  "symptoms": "yellow patches above and white powdery growth underneath",
+  "label": "bell pepper leaf with powdery mildew"
+ },
+ "broccoli alternaria leaf spot": {
+  "healthy": false,
+  "crop": "broccoli",
+  "crop_latin": "Brassica oleracea var. italica",
+  "organ": "leaf",
+  "disease": "alternaria leaf spot",
+  "cause": "Alternaria brassicicola",
+  "symptoms": "dark brown round spots with concentric rings",
+  "label": "broccoli leaf with alternaria leaf spot"
+ },
+ "broccoli downy mildew": {
+  "healthy": false,
+  "crop": "broccoli",
+  "crop_latin": "Brassica oleracea var. italica",
+  "organ": "leaf",
+  "disease": "downy mildew",
+  "cause": "Hyaloperonospora parasitica",
+  "symptoms": "yellow angular patches with white-gray growth underneath",
+  "label": "broccoli leaf with downy mildew"
+ },
+ "broccoli leaf": {
+  "healthy": true,
+  "crop": "broccoli",
+  "crop_latin": "Brassica oleracea var. italica",
+  "label": "healthy broccoli leaf"
+ },
+ "cabbage alternaria leaf spot": {
+  "healthy": false,
+  "crop": "cabbage",
+  "crop_latin": "Brassica oleracea var. capitata",
+  "organ": "leaf",
+  "disease": "alternaria leaf spot",
+  "cause": "Alternaria brassicicola",
+  "symptoms": "dark brown round spots with concentric rings",
+  "label": "cabbage leaf with alternaria leaf spot"
+ },
+ "cabbage black rot": {
+  "healthy": false,
+  "crop": "cabbage",
+  "crop_latin": "Brassica oleracea var. capitata",
+  "organ": "leaf",
+  "disease": "black rot",
+  "cause": "Xanthomonas campestris pv. campestris",
+  "symptoms": "yellow V-shaped patches at the edge with black veins",
+  "label": "cabbage leaf with black rot"
+ },
+ "cabbage downy mildew": {
+  "healthy": false,
+  "crop": "cabbage",
+  "crop_latin": "Brassica oleracea var. capitata",
+  "organ": "leaf",
+  "disease": "downy mildew",
+  "cause": "Hyaloperonospora parasitica",
+  "symptoms": "yellow angular patches with white-gray growth underneath",
+  "label": "cabbage leaf with downy mildew"
+ },
+ "cabbage leaf": {
+  "healthy": true,
+  "crop": "cabbage",
+  "crop_latin": "Brassica oleracea var. capitata",
+  "label": "healthy cabbage leaf"
+ },
+ "carrot alternaria leaf blight": {
+  "healthy": false,
+  "crop": "carrot",
+  "crop_latin": "Daucus carota",
+  "organ": "leaf",
+  "disease": "alternaria leaf blight",
+  "cause": "Alternaria dauci",
+  "symptoms": "dark brown to black spots and shriveled tips",
+  "label": "carrot leaf with alternaria leaf blight"
+ },
+ "carrot cavity spot": {
+  "healthy": false,
+  "crop": "carrot",
+  "crop_latin": "Daucus carota",
+  "organ": "root",
+  "disease": "cavity spot",
+  "cause": "Pythium violae",
+  "symptoms": "sunken oval brown pits across the surface",
+  "label": "carrot root with cavity spot"
+ },
+ "cauliflower alternaria leaf spot": {
+  "healthy": false,
+  "crop": "cauliflower",
+  "crop_latin": "Brassica oleracea var. botrytis",
+  "organ": "leaf",
+  "disease": "alternaria leaf spot",
+  "cause": "Alternaria brassicicola",
+  "symptoms": "dark brown round spots with concentric rings",
+  "label": "cauliflower leaf with alternaria leaf spot"
+ },
+ "cauliflower bacterial soft rot": {
+  "healthy": false,
+  "crop": "cauliflower",
+  "crop_latin": "Brassica oleracea var. botrytis",
+  "organ": "head",
+  "disease": "bacterial soft rot",
+  "cause": "Pectobacterium carotovorum",
+  "symptoms": "slimy brown soft rot",
+  "label": "cauliflower head with bacterial soft rot"
+ },
+ "cauliflower leaf": {
+  "healthy": true,
+  "crop": "cauliflower",
+  "crop_latin": "Brassica oleracea var. botrytis",
+  "label": "healthy cauliflower leaf"
+ },
+ "celery anthracnose": {
+  "healthy": false,
+  "crop": "celery",
+  "crop_latin": "Apium graveolens",
+  "organ": "leaf",
+  "disease": "anthracnose",
+  "cause": "Colletotrichum acutatum",
+  "symptoms": "twisted downward cupped tissue and tan lesions",
+  "label": "celery leaf with anthracnose"
+ },
+ "celery early blight": {
+  "healthy": false,
+  "crop": "celery",
+  "crop_latin": "Apium graveolens",
+  "organ": "leaf",
+  "disease": "early blight",
+  "cause": "Cercospora apii",
+  "symptoms": "round gray-brown papery spots",
+  "label": "celery leaf with early blight"
+ },
+ "celery leaf": {
+  "healthy": true,
+  "crop": "celery",
+  "crop_latin": "Apium graveolens",
+  "label": "healthy celery leaf"
+ },
+ "corn smut": {
+  "healthy": false,
+  "crop": "corn",
+  "crop_latin": "Zea mays",
+  "organ": "ear",
+  "disease": "smut",
+  "cause": "Ustilago maydis",
+  "symptoms": "large swollen gray-white galls with black powder",
+  "label": "corn ear with smut"
+ },
+ "cucumber angular leaf spot": {
+  "healthy": false,
+  "crop": "cucumber",
+  "crop_latin": "Cucumis sativus",
+  "organ": "leaf",
+  "disease": "angular leaf spot",
+  "cause": "Pseudomonas syringae pv. lachrymans",
+  "symptoms": "angular water-soaked to tan spots limited by the veins",
+  "label": "cucumber leaf with angular leaf spot"
+ },
+ "cucumber bacterial wilt": {
+  "healthy": false,
+  "crop": "cucumber",
+  "crop_latin": "Cucumis sativus",
+  "organ": "leaf",
+  "disease": "bacterial wilt",
+  "cause": "Erwinia tracheiphila",
+  "symptoms": "dull green wilted drooping tissue",
+  "label": "cucumber leaf with bacterial wilt"
+ },
+ "cucumber leaf": {
+  "healthy": true,
+  "crop": "cucumber",
+  "crop_latin": "Cucumis sativus",
+  "label": "healthy cucumber leaf"
+ },
+ "cucumber powdery mildew": {
+  "healthy": false,
+  "crop": "cucumber",
+  "crop_latin": "Cucumis sativus",
+  "organ": "leaf",
+  "disease": "powdery mildew",
+  "cause": "Podosphaera xanthii",
+  "symptoms": "white powdery patches",
+  "label": "cucumber leaf with powdery mildew"
+ },
+ "eggplant cercospora leaf spot": {
+  "healthy": false,
+  "crop": "eggplant",
+  "crop_latin": "Solanum melongena",
+  "organ": "leaf",
+  "disease": "cercospora leaf spot",
+  "cause": "Cercospora melongenae",
+  "symptoms": "round yellow-brown spots with gray centers",
+  "label": "eggplant leaf with cercospora leaf spot"
+ },
+ "eggplant leaf": {
+  "healthy": true,
+  "crop": "eggplant",
+  "crop_latin": "Solanum melongena",
+  "label": "healthy eggplant leaf"
+ },
+ "eggplant phomopsis fruit rot": {
+  "healthy": false,
+  "crop": "eggplant",
+  "crop_latin": "Solanum melongena",
+  "organ": "fruit",
+  "disease": "phomopsis fruit rot",
+  "cause": "Phomopsis vexans",
+  "symptoms": "sunken soft brown rings with tiny black dots",
+  "label": "eggplant fruit with phomopsis fruit rot"
+ },
+ "eggplant phytophthora blight": {
+  "healthy": false,
+  "crop": "eggplant",
+  "crop_latin": "Solanum melongena",
+  "organ": "fruit",
+  "disease": "phytophthora blight",
+  "cause": "Phytophthora capsici",
+  "symptoms": "dark water-soaked rot with white powdery growth",
+  "label": "eggplant fruit with phytophthora blight"
+ },
+ "garlic leaf": {
+  "healthy": true,
+  "crop": "garlic",
+  "crop_latin": "Allium sativum",
+  "label": "healthy garlic leaf"
+ },
+ "garlic leaf blight": {
+  "healthy": false,
+  "crop": "garlic",
+  "crop_latin": "Allium sativum",
+  "organ": "leaf",
+  "disease": "leaf blight",
+  "cause": "Stemphylium vesicarium",
+  "symptoms": "long purple-brown lesions and yellow dry tips",
+  "label": "garlic leaf with leaf blight"
+ },
+ "garlic rust": {
+  "healthy": false,
+  "crop": "garlic",
+  "crop_latin": "Allium sativum",
+  "organ": "leaf",
+  "disease": "rust",
+  "cause": "Puccinia allii",
+  "symptoms": "small orange powdery pustules",
+  "label": "garlic leaf with rust"
+ },
+ "ginger leaf": {
+  "healthy": true,
+  "crop": "ginger",
+  "crop_latin": "Zingiber officinale",
+  "label": "healthy ginger leaf"
+ },
+ "ginger leaf spot": {
+  "healthy": false,
+  "crop": "ginger",
+  "crop_latin": "Zingiber officinale",
+  "organ": "leaf",
+  "disease": "leaf spot",
+  "cause": "Phyllosticta zingiberi",
+  "symptoms": "small oval white papery spots with brown borders",
+  "label": "ginger leaf with leaf spot"
+ },
+ "ginger sheath blight": {
+  "healthy": false,
+  "crop": "ginger",
+  "crop_latin": "Zingiber officinale",
+  "organ": "leaf",
+  "disease": "sheath blight",
+  "cause": "Rhizoctonia solani",
+  "symptoms": "irregular pale water-soaked patches with brown edges",
+  "label": "ginger leaf with sheath blight"
+ },
+ "lettuce downy mildew": {
+  "healthy": false,
+  "crop": "lettuce",
+  "crop_latin": "Lactuca sativa",
+  "organ": "leaf",
+  "disease": "downy mildew",
+  "cause": "Bremia lactucae",
+  "symptoms": "yellow angular patches with white downy growth underneath",
+  "label": "lettuce leaf with downy mildew"
+ },
+ "lettuce leaf": {
+  "healthy": true,
+  "crop": "lettuce",
+  "crop_latin": "Lactuca sativa",
+  "label": "healthy lettuce leaf"
+ },
+ "lettuce mosaic virus": {
+  "healthy": false,
+  "crop": "lettuce",
+  "crop_latin": "Lactuca sativa",
+  "organ": "leaf",
+  "disease": "mosaic virus",
+  "cause": "Lettuce mosaic virus",
+  "symptoms": "mottled light and dark green tissue with crinkled edges",
+  "label": "lettuce leaf with mosaic virus"
+ },
+ "rice blast": {
+  "healthy": false,
+  "crop": "rice",
+  "crop_latin": "Oryza sativa",
+  "organ": "leaf",
+  "disease": "blast",
+  "cause": "Pyricularia oryzae",
+  "symptoms": "diamond-shaped gray spots with brown borders",
+  "label": "rice leaf with blast"
+ },
+ "rice leaf": {
+  "healthy": true,
+  "crop": "rice",
+  "crop_latin": "Oryza sativa",
+  "label": "healthy rice leaf"
+ },
+ "rice sheath blight": {
+  "healthy": false,
+  "crop": "rice",
+  "crop_latin": "Oryza sativa",
+  "organ": "stem",
+  "disease": "sheath blight",
+  "cause": "Rhizoctonia solani",
+  "symptoms": "large oval gray-white patches with brown borders",
+  "label": "rice stem with sheath blight"
+ },
+ "soybean bacterial blight": {
+  "healthy": false,
+  "crop": "soybean",
+  "crop_latin": "Glycine max",
+  "organ": "leaf",
+  "disease": "bacterial blight",
+  "cause": "Pseudomonas savastanoi pv. glycinea",
+  "symptoms": "small angular dark brown spots with yellow halos and torn tissue",
+  "label": "soybean leaf with bacterial blight"
+ },
+ "soybean brown spot": {
+  "healthy": false,
+  "crop": "soybean",
+  "crop_latin": "Glycine max",
+  "organ": "leaf",
+  "disease": "brown spot",
+  "cause": "Septoria glycines",
+  "symptoms": "many small irregular dark brown spots on yellowing tissue",
+  "label": "soybean leaf with brown spot"
+ },
+ "soybean downy mildew": {
+  "healthy": false,
+  "crop": "soybean",
+  "crop_latin": "Glycine max",
+  "organ": "leaf",
+  "disease": "downy mildew",
+  "cause": "Peronospora manshurica",
+  "symptoms": "many small pale yellow spots with gray tufts underneath",
+  "label": "soybean leaf with downy mildew"
+ },
+ "soybean frog eye leaf spot": {
+  "healthy": false,
+  "crop": "soybean",
+  "crop_latin": "Glycine max",
+  "organ": "leaf",
+  "disease": "frogeye leaf spot",
+  "cause": "Cercospora sojina",
+  "symptoms": "round gray-tan spots with reddish-purple borders",
+  "label": "soybean leaf with frogeye leaf spot"
+ },
+ "soybean mosaic": {
+  "healthy": false,
+  "crop": "soybean",
+  "crop_latin": "Glycine max",
+  "organ": "leaf",
+  "disease": "mosaic virus",
+  "cause": "Soybean mosaic virus",
+  "symptoms": "light and dark green mosaic and puckered curled tissue",
+  "label": "soybean leaf with mosaic virus"
+ },
+ "soybean rust": {
+  "healthy": false,
+  "crop": "soybean",
+  "crop_latin": "Glycine max",
+  "organ": "leaf",
+  "disease": "rust",
+  "cause": "Phakopsora pachyrhizi",
+  "symptoms": "many tiny tan to reddish-brown raised pustules",
+  "label": "soybean leaf with rust"
+ },
+ "squash leaf": {
+  "healthy": true,
+  "crop": "squash",
+  "crop_latin": "Cucurbita pepo",
+  "label": "healthy squash leaf"
+ },
+ "tobacco blue mold": {
+  "healthy": false,
+  "crop": "tobacco",
+  "crop_latin": "Nicotiana tabacum",
+  "organ": "leaf",
+  "disease": "blue mold",
+  "cause": "Peronospora tabacina",
+  "symptoms": "yellow patches with blue-gray downy growth underneath",
+  "label": "tobacco leaf with blue mold"
+ },
+ "tobacco brown spot": {
+  "healthy": false,
+  "crop": "tobacco",
+  "crop_latin": "Nicotiana tabacum",
+  "organ": "leaf",
+  "disease": "brown spot",
+  "cause": "Alternaria alternata",
+  "symptoms": "round brown spots with concentric rings and yellow halos",
+  "label": "tobacco leaf with brown spot"
+ },
+ "tobacco leaf": {
+  "healthy": true,
+  "crop": "tobacco",
+  "crop_latin": "Nicotiana tabacum",
+  "label": "healthy tobacco leaf"
+ },
+ "tobacco mosaic virus": {
+  "healthy": false,
+  "crop": "tobacco",
+  "crop_latin": "Nicotiana tabacum",
+  "organ": "leaf",
+  "disease": "mosaic virus",
+  "cause": "Tobacco mosaic virus",
+  "symptoms": "mottled light and dark green mosaic with blisters",
+  "label": "tobacco leaf with mosaic virus"
+ },
+ "wheat bacterial leaf streak (black chaff)": {
+  "healthy": false,
+  "crop": "wheat",
+  "crop_latin": "Triticum aestivum",
+  "organ": "leaf",
+  "disease": "bacterial leaf streak",
+  "cause": "Xanthomonas translucens",
+  "symptoms": "long narrow water-soaked to brown streaks",
+  "label": "wheat leaf with bacterial leaf streak"
+ },
+ "wheat head scab": {
+  "healthy": false,
+  "crop": "wheat",
+  "crop_latin": "Triticum aestivum",
+  "organ": "ear",
+  "disease": "head scab",
+  "cause": "Fusarium graminearum",
+  "symptoms": "bleached spikelets with pink-orange mold",
+  "label": "wheat ear with head scab"
+ },
+ "wheat leaf rust": {
+  "healthy": false,
+  "crop": "wheat",
+  "crop_latin": "Triticum aestivum",
+  "organ": "leaf",
+  "disease": "leaf rust",
+  "cause": "Puccinia triticina",
+  "symptoms": "scattered small round orange-brown pustules",
+  "label": "wheat leaf with leaf rust"
+ },
+ "wheat loose smut": {
+  "healthy": false,
+  "crop": "wheat",
+  "crop_latin": "Triticum aestivum",
+  "organ": "ear",
+  "disease": "loose smut",
+  "cause": "Ustilago tritici",
+  "symptoms": "a black powdery mass in place of the grains",
+  "label": "wheat ear with loose smut"
+ },
+ "wheat powdery mildew": {
+  "healthy": false,
+  "crop": "wheat",
+  "crop_latin": "Triticum aestivum",
+  "organ": "leaf",
+  "disease": "powdery mildew",
+  "cause": "Blumeria graminis",
+  "symptoms": "white to gray powdery patches",
+  "label": "wheat leaf with powdery mildew"
+ },
+ "wheat septoria blotch": {
+  "healthy": false,
+  "crop": "wheat",
+  "crop_latin": "Triticum aestivum",
+  "organ": "leaf",
+  "disease": "septoria blotch",
+  "cause": "Zymoseptoria tritici",
+  "symptoms": "long tan blotches with tiny black dots",
+  "label": "wheat leaf with septoria blotch"
+ },
+ "wheat stem rust": {
+  "healthy": false,
+  "crop": "wheat",
+  "crop_latin": "Triticum aestivum",
+  "organ": "stem",
+  "disease": "stem rust",
+  "cause": "Puccinia graminis",
+  "symptoms": "long dark brick-red pustules with torn edges",
+  "label": "wheat stem with stem rust"
+ },
+ "wheat stripe rust": {
+  "healthy": false,
+  "crop": "wheat",
+  "crop_latin": "Triticum aestivum",
+  "organ": "leaf",
+  "disease": "stripe rust",
+  "cause": "Puccinia striiformis",
+  "symptoms": "yellow-orange pustules in long narrow stripes",
+  "label": "wheat leaf with stripe rust"
+ },
+ "zucchini bacterial wilt": {
+  "healthy": false,
+  "crop": "zucchini",
+  "crop_latin": "Cucurbita pepo",
+  "organ": "leaf",
+  "disease": "bacterial wilt",
+  "cause": "Erwinia tracheiphila",
+  "symptoms": "dull green wilted drooping tissue",
+  "label": "zucchini leaf with bacterial wilt"
+ },
+ "zucchini downy mildew": {
+  "healthy": false,
+  "crop": "zucchini",
+  "crop_latin": "Cucurbita pepo",
+  "organ": "leaf",
+  "disease": "downy mildew",
+  "cause": "Pseudoperonospora cubensis",
+  "symptoms": "angular yellow spots limited by the veins",
+  "label": "zucchini leaf with downy mildew"
+ },
+ "zucchini powdery mildew": {
+  "healthy": false,
+  "crop": "zucchini",
+  "crop_latin": "Cucurbita pepo",
+  "organ": "leaf",
+  "disease": "powdery mildew",
+  "cause": "Podosphaera xanthii",
+  "symptoms": "white powdery patches",
+  "label": "zucchini leaf with powdery mildew"
+ },
+ "zucchini yellow mosaic virus": {
+  "healthy": false,
+  "crop": "zucchini",
+  "crop_latin": "Cucurbita pepo",
+  "organ": "leaf",
+  "disease": "yellow mosaic virus",
+  "cause": "Zucchini yellow mosaic virus",
+  "symptoms": "yellow mosaic and blistered deformed tissue",
+  "label": "zucchini leaf with yellow mosaic virus"
+ }
+}

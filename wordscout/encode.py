@@ -74,7 +74,8 @@ def sentences(entry):
         return (names, [f"a photo of a {crop} leaf with even green color and no spots.", f"a clean green {crop} leaf.", f"a healthy {crop} leaf."],
                 [f"a photo of {latin}.", f"healthy {latin}.", f"a photo of {latin} with common name {crop}."])
     disease, cause, signs = entry["disease"], entry["cause"], entry["symptoms"]
-    return (names, [f"a photo of a {crop} leaf with {signs}.", f"{signs} on a {crop} leaf.", f"a {crop} leaf with {disease}, showing {signs}."],
+    part = f"{crop} {entry.get('organ', 'leaf')}"                             # plant part shown by the symptom
+    return (names, [f"a photo of a {part} with {signs}.", f"{signs} on a {part}.", f"a {part} with {disease}, showing {signs}."],
             [f"a photo of {cause}.", f"{cause} on {latin}.", f"a photo of {latin} infected with {cause}.", f"a photo of {cause} with common name {disease}."])
 
 

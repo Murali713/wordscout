@@ -175,7 +175,7 @@
   "crop": "fig",
   "crop_latin": "Ficus carica",
   "disease": "leaf blight",
-  "cause": "Rhizoctonia solani",
+  "cause": "Pellicularia koleroga",
   "symptoms": "large brown dead patches",
   "label": "fig leaf with leaf blight"
  },
@@ -421,7 +421,7 @@
   "crop": "walnut",
   "crop_latin": "Juglans regia",
   "disease": "leaf blotch",
-  "cause": "Marssonina juglandis",
+  "cause": "Ophiognomonia leptostyla",
   "symptoms": "large brown blotches",
   "label": "walnut leaf with leaf blotch"
  },
@@ -430,8 +430,8 @@
   "crop": "walnut",
   "crop_latin": "Juglans regia",
   "disease": "shot hole",
-  "cause": "Wilsonomyces carpophilus",
-  "symptoms": "small round holes where spots have dropped out",
+  "cause": "leaf beetle feeding",
+  "symptoms": "small holes through the leaf",
   "label": "walnut leaf with shot hole"
  }
 }
