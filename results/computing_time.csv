@@ -1,8 +1,8 @@
 strategy,PlantCity,PlantWild,PlantDoc
-PCoreSet,1.23,1.06,1.05
-PCB-Conf,1.01,1.03,1.17
-Active search,1.12,1.11,1.14
-PF-MA,1.17,1.03,1.26
-UHerding,2.25,2.14,2.28
-CCMA,1.04,1.14,1.21
-WordScout,0.90,0.86,0.89
+PCoreSet,0.36,0.21,0.19
+PCB-Conf,0.37,0.22,0.19
+Active search,0.34,0.20,0.18
+PF-MA,0.34,0.20,0.19
+UHerding,0.73,0.48,0.38
+CCMA,0.36,0.23,0.21
+WordScout,0.20,0.12,0.11
