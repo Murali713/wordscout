@@ -1,0 +1,1801 @@
+photo_set,case,seed,rule,found_7,found_14,found_21,found_28,unseen_classes_in_pool
+PlantCity,four,5000,WordScout,6,11,12,16,29
+PlantCity,four,5000,without offset transfer,5,11,12,16,29
+PlantCity,four,5000,without hubness correction,7,12,13,16,29
+PlantCity,four,5000,without transfer and hubness correction,6,13,15,16,29
+PlantCity,four,5000,without M4 (coverage),2,6,11,15,29
+PlantCity,four,5002,WordScout,6,12,14,15,30
+PlantCity,four,5002,without offset transfer,5,10,14,15,30
+PlantCity,four,5002,without hubness correction,6,12,14,16,30
+PlantCity,four,5002,without transfer and hubness correction,5,9,13,16,30
+PlantCity,four,5002,without M4 (coverage),6,8,13,14,30
+PlantCity,four,5004,WordScout,6,13,16,19,30
+PlantCity,four,5004,without offset transfer,7,12,15,17,30
+PlantCity,four,5004,without hubness correction,6,11,15,15,30
+PlantCity,four,5004,without transfer and hubness correction,7,11,15,15,30
+PlantCity,four,5004,without M4 (coverage),5,9,13,16,30
+PlantCity,four,5006,WordScout,5,9,14,16,30
+PlantCity,four,5006,without offset transfer,6,11,14,15,30
+PlantCity,four,5006,without hubness correction,5,10,15,16,30
+PlantCity,four,5006,without transfer and hubness correction,6,11,14,16,30
+PlantCity,four,5006,without M4 (coverage),4,8,12,14,30
+PlantCity,four,5008,WordScout,6,9,13,16,29
+PlantCity,four,5008,without offset transfer,6,10,13,15,29
+PlantCity,four,5008,without hubness correction,6,9,10,14,29
+PlantCity,four,5008,without transfer and hubness correction,6,9,12,13,29
+PlantCity,four,5008,without M4 (coverage),3,8,10,12,29
+PlantCity,four,5010,WordScout,5,9,14,18,29
+PlantCity,four,5010,without offset transfer,5,9,11,16,29
+PlantCity,four,5010,without hubness correction,5,9,13,16,29
+PlantCity,four,5010,without transfer and hubness correction,6,8,12,16,29
+PlantCity,four,5010,without M4 (coverage),5,8,12,16,29
+PlantCity,four,5012,WordScout,7,9,13,14,30
+PlantCity,four,5012,without offset transfer,6,9,13,15,30
+PlantCity,four,5012,without hubness correction,6,8,11,13,30
+PlantCity,four,5012,without transfer and hubness correction,5,10,12,15,30
+PlantCity,four,5012,without M4 (coverage),7,9,12,15,30
+PlantCity,four,5014,WordScout,6,12,17,19,29
+PlantCity,four,5014,without offset transfer,6,12,15,17,29
+PlantCity,four,5014,without hubness correction,5,10,14,18,29
+PlantCity,four,5014,without transfer and hubness correction,5,10,15,18,29
+PlantCity,four,5014,without M4 (coverage),4,8,12,17,29
+PlantCity,four,5016,WordScout,7,12,13,14,29
+PlantCity,four,5016,without offset transfer,7,11,13,13,29
+PlantCity,four,5016,without hubness correction,7,12,13,14,29
+PlantCity,four,5016,without transfer and hubness correction,6,10,11,13,29
+PlantCity,four,5016,without M4 (coverage),3,9,13,14,29
+PlantCity,four,5018,WordScout,7,11,15,18,30
+PlantCity,four,5018,without offset transfer,7,10,13,15,30
+PlantCity,four,5018,without hubness correction,7,11,16,18,30
+PlantCity,four,5018,without transfer and hubness correction,7,9,12,14,30
+PlantCity,four,5018,without M4 (coverage),4,8,13,15,30
+PlantCity,four,5020,WordScout,6,11,16,20,30
+PlantCity,four,5020,without offset transfer,6,12,16,20,30
+PlantCity,four,5020,without hubness correction,6,10,16,20,30
+PlantCity,four,5020,without transfer and hubness correction,6,11,13,16,30
+PlantCity,four,5020,without M4 (coverage),3,8,13,15,30
+PlantCity,four,5022,WordScout,7,12,17,23,29
+PlantCity,four,5022,without offset transfer,6,11,14,15,29
+PlantCity,four,5022,without hubness correction,7,11,15,18,29
+PlantCity,four,5022,without transfer and hubness correction,7,12,15,15,29
+PlantCity,four,5022,without M4 (coverage),4,8,10,16,29
+PlantCity,four,5024,WordScout,7,13,15,17,29
+PlantCity,four,5024,without offset transfer,7,12,15,16,29
+PlantCity,four,5024,without hubness correction,7,11,14,16,29
+PlantCity,four,5024,without transfer and hubness correction,7,11,15,16,29
+PlantCity,four,5024,without M4 (coverage),4,8,12,16,29
+PlantCity,four,5026,WordScout,6,13,17,21,29
+PlantCity,four,5026,without offset transfer,4,10,16,19,29
+PlantCity,four,5026,without hubness correction,6,13,17,20,29
+PlantCity,four,5026,without transfer and hubness correction,4,10,16,19,29
+PlantCity,four,5026,without M4 (coverage),3,9,13,17,29
+PlantCity,four,5028,WordScout,6,11,14,15,30
+PlantCity,four,5028,without offset transfer,5,9,13,14,30
+PlantCity,four,5028,without hubness correction,4,8,12,15,30
+PlantCity,four,5028,without transfer and hubness correction,4,9,13,14,30
+PlantCity,four,5028,without M4 (coverage),4,9,13,15,30
+PlantCity,four,5030,WordScout,4,8,11,13,30
+PlantCity,four,5030,without offset transfer,3,8,12,14,30
+PlantCity,four,5030,without hubness correction,4,8,11,13,30
+PlantCity,four,5030,without transfer and hubness correction,4,8,11,13,30
+PlantCity,four,5030,without M4 (coverage),5,9,11,12,30
+PlantCity,four,5032,WordScout,7,13,17,20,29
+PlantCity,four,5032,without offset transfer,7,11,15,18,29
+PlantCity,four,5032,without hubness correction,7,12,16,19,29
+PlantCity,four,5032,without transfer and hubness correction,7,11,15,17,29
+PlantCity,four,5032,without M4 (coverage),4,8,12,16,29
+PlantCity,four,5034,WordScout,7,12,17,19,30
+PlantCity,four,5034,without offset transfer,7,11,13,17,30
+PlantCity,four,5034,without hubness correction,6,11,14,19,30
+PlantCity,four,5034,without transfer and hubness correction,7,11,15,18,30
+PlantCity,four,5034,without M4 (coverage),4,9,13,16,30
+PlantCity,four,5036,WordScout,6,11,14,18,30
+PlantCity,four,5036,without offset transfer,7,12,15,18,30
+PlantCity,four,5036,without hubness correction,7,13,15,16,30
+PlantCity,four,5036,without transfer and hubness correction,7,12,16,16,30
+PlantCity,four,5036,without M4 (coverage),3,6,11,13,30
+PlantCity,four,5038,WordScout,6,11,14,17,29
+PlantCity,four,5038,without offset transfer,6,8,12,14,29
+PlantCity,four,5038,without hubness correction,6,9,13,17,29
+PlantCity,four,5038,without transfer and hubness correction,7,9,13,14,29
+PlantCity,four,5038,without M4 (coverage),5,7,13,16,29
+PlantCity,four,5001,WordScout,6,9,13,18,29
+PlantCity,four,5001,without offset transfer,4,9,12,14,29
+PlantCity,four,5001,without hubness correction,5,9,14,18,29
+PlantCity,four,5001,without transfer and hubness correction,4,8,12,14,29
+PlantCity,four,5001,without M4 (coverage),4,8,12,17,29
+PlantCity,four,5003,WordScout,7,12,16,20,30
+PlantCity,four,5003,without offset transfer,6,11,14,15,30
+PlantCity,four,5003,without hubness correction,7,11,16,19,30
+PlantCity,four,5003,without transfer and hubness correction,6,10,14,16,30
+PlantCity,four,5003,without M4 (coverage),4,8,11,17,30
+PlantCity,four,5005,WordScout,6,11,13,17,30
+PlantCity,four,5005,without offset transfer,5,10,14,16,30
+PlantCity,four,5005,without hubness correction,6,9,13,15,30
+PlantCity,four,5005,without transfer and hubness correction,6,7,11,13,30
+PlantCity,four,5005,without M4 (coverage),4,8,10,12,30
+PlantCity,four,5007,WordScout,6,11,15,17,30
+PlantCity,four,5007,without offset transfer,6,12,14,19,30
+PlantCity,four,5007,without hubness correction,6,12,15,18,30
+PlantCity,four,5007,without transfer and hubness correction,6,11,14,17,30
+PlantCity,four,5007,without M4 (coverage),5,10,13,16,30
+PlantCity,four,5009,WordScout,6,12,16,18,29
+PlantCity,four,5009,without offset transfer,6,12,15,17,29
+PlantCity,four,5009,without hubness correction,6,11,14,17,29
+PlantCity,four,5009,without transfer and hubness correction,7,12,14,16,29
+PlantCity,four,5009,without M4 (coverage),4,8,11,14,29
+PlantCity,four,5011,WordScout,6,12,14,16,29
+PlantCity,four,5011,without offset transfer,6,10,14,16,29
+PlantCity,four,5011,without hubness correction,5,11,13,15,29
+PlantCity,four,5011,without transfer and hubness correction,6,10,14,15,29
+PlantCity,four,5011,without M4 (coverage),4,10,12,13,29
+PlantCity,four,5013,WordScout,7,10,14,16,29
+PlantCity,four,5013,without offset transfer,6,9,14,17,29
+PlantCity,four,5013,without hubness correction,7,10,13,15,29
+PlantCity,four,5013,without transfer and hubness correction,7,10,13,15,29
+PlantCity,four,5013,without M4 (coverage),4,9,13,15,29
+PlantCity,four,5015,WordScout,7,11,15,20,30
+PlantCity,four,5015,without offset transfer,6,12,17,19,30
+PlantCity,four,5015,without hubness correction,7,13,16,20,30
+PlantCity,four,5015,without transfer and hubness correction,6,11,16,19,30
+PlantCity,four,5015,without M4 (coverage),5,10,14,17,30
+PlantCity,four,5017,WordScout,6,10,15,21,30
+PlantCity,four,5017,without offset transfer,6,9,15,19,30
+PlantCity,four,5017,without hubness correction,6,10,14,20,30
+PlantCity,four,5017,without transfer and hubness correction,6,9,14,19,30
+PlantCity,four,5017,without M4 (coverage),2,6,8,13,30
+PlantCity,four,5019,WordScout,7,13,16,20,30
+PlantCity,four,5019,without offset transfer,6,12,17,20,30
+PlantCity,four,5019,without hubness correction,7,12,15,18,30
+PlantCity,four,5019,without transfer and hubness correction,6,11,15,16,30
+PlantCity,four,5019,without M4 (coverage),5,9,13,17,30
+PlantCity,four,5021,WordScout,6,13,15,18,30
+PlantCity,four,5021,without offset transfer,7,12,14,15,30
+PlantCity,four,5021,without hubness correction,7,12,13,15,30
+PlantCity,four,5021,without transfer and hubness correction,7,10,13,13,30
+PlantCity,four,5021,without M4 (coverage),6,11,13,14,30
+PlantCity,four,5023,WordScout,7,12,17,19,30
+PlantCity,four,5023,without offset transfer,6,9,14,18,30
+PlantCity,four,5023,without hubness correction,7,11,15,19,30
+PlantCity,four,5023,without transfer and hubness correction,7,12,18,20,30
+PlantCity,four,5023,without M4 (coverage),6,11,16,19,30
+PlantCity,four,5025,WordScout,7,12,15,18,30
+PlantCity,four,5025,without offset transfer,7,11,14,16,30
+PlantCity,four,5025,without hubness correction,7,11,16,18,30
+PlantCity,four,5025,without transfer and hubness correction,7,10,13,17,30
+PlantCity,four,5025,without M4 (coverage),5,11,15,18,30
+PlantCity,four,5027,WordScout,7,13,18,23,30
+PlantCity,four,5027,without offset transfer,6,11,15,17,30
+PlantCity,four,5027,without hubness correction,7,13,16,21,30
+PlantCity,four,5027,without transfer and hubness correction,6,10,13,16,30
+PlantCity,four,5027,without M4 (coverage),4,9,13,17,30
+PlantCity,four,5029,WordScout,5,9,13,16,30
+PlantCity,four,5029,without offset transfer,6,8,13,15,30
+PlantCity,four,5029,without hubness correction,5,8,10,15,30
+PlantCity,four,5029,without transfer and hubness correction,6,8,10,14,30
+PlantCity,four,5029,without M4 (coverage),5,9,11,14,30
+PlantCity,four,5031,WordScout,7,12,16,18,30
+PlantCity,four,5031,without offset transfer,7,11,15,17,30
+PlantCity,four,5031,without hubness correction,7,11,15,18,30
+PlantCity,four,5031,without transfer and hubness correction,7,11,15,16,30
+PlantCity,four,5031,without M4 (coverage),5,10,13,17,30
+PlantCity,four,5033,WordScout,7,12,15,19,29
+PlantCity,four,5033,without offset transfer,5,10,15,17,29
+PlantCity,four,5033,without hubness correction,6,12,15,16,29
+PlantCity,four,5033,without transfer and hubness correction,5,10,15,19,29
+PlantCity,four,5033,without M4 (coverage),5,10,16,18,29
+PlantCity,four,5035,WordScout,5,9,13,16,29
+PlantCity,four,5035,without offset transfer,5,11,14,16,29
+PlantCity,four,5035,without hubness correction,6,8,12,17,29
+PlantCity,four,5035,without transfer and hubness correction,5,10,12,16,29
+PlantCity,four,5035,without M4 (coverage),3,6,9,11,29
+PlantCity,four,5037,WordScout,6,11,15,17,29
+PlantCity,four,5037,without offset transfer,6,10,12,14,29
+PlantCity,four,5037,without hubness correction,6,10,13,15,29
+PlantCity,four,5037,without transfer and hubness correction,5,9,11,12,29
+PlantCity,four,5037,without M4 (coverage),5,10,13,16,29
+PlantCity,four,5039,WordScout,6,11,14,18,29
+PlantCity,four,5039,without offset transfer,6,10,12,15,29
+PlantCity,four,5039,without hubness correction,7,10,13,16,29
+PlantCity,four,5039,without transfer and hubness correction,6,10,12,14,29
+PlantCity,four,5039,without M4 (coverage),5,8,12,15,29
+PlantCity,one,5000,WordScout,6,8,10,10,29
+PlantCity,one,5000,without offset transfer,7,7,10,11,29
+PlantCity,one,5000,without hubness correction,5,9,10,12,29
+PlantCity,one,5000,without transfer and hubness correction,6,8,9,10,29
+PlantCity,one,5000,without M4 (coverage),6,9,9,9,29
+PlantCity,one,5002,WordScout,5,8,10,12,30
+PlantCity,one,5002,without offset transfer,3,5,7,9,30
+PlantCity,one,5002,without hubness correction,4,6,8,10,30
+PlantCity,one,5002,without transfer and hubness correction,4,4,5,8,30
+PlantCity,one,5002,without M4 (coverage),3,5,7,8,30
+PlantCity,one,5004,WordScout,5,8,10,12,30
+PlantCity,one,5004,without offset transfer,3,5,6,11,30
+PlantCity,one,5004,without hubness correction,4,8,10,13,30
+PlantCity,one,5004,without transfer and hubness correction,2,5,5,8,30
+PlantCity,one,5004,without M4 (coverage),5,7,10,11,30
+PlantCity,one,5006,WordScout,4,7,11,12,30
+PlantCity,one,5006,without offset transfer,3,3,6,9,30
+PlantCity,one,5006,without hubness correction,4,8,9,10,30
+PlantCity,one,5006,without transfer and hubness correction,3,6,9,10,30
+PlantCity,one,5006,without M4 (coverage),4,6,8,10,30
+PlantCity,one,5008,WordScout,6,8,10,14,29
+PlantCity,one,5008,without offset transfer,3,7,11,13,29
+PlantCity,one,5008,without hubness correction,5,7,10,13,29
+PlantCity,one,5008,without transfer and hubness correction,4,4,7,9,29
+PlantCity,one,5008,without M4 (coverage),5,8,9,12,29
+PlantCity,one,5010,WordScout,3,8,11,12,29
+PlantCity,one,5010,without offset transfer,5,8,10,13,29
+PlantCity,one,5010,without hubness correction,3,7,9,12,29
+PlantCity,one,5010,without transfer and hubness correction,5,7,11,12,29
+PlantCity,one,5010,without M4 (coverage),4,8,11,12,29
+PlantCity,one,5012,WordScout,4,8,11,13,30
+PlantCity,one,5012,without offset transfer,6,7,9,11,30
+PlantCity,one,5012,without hubness correction,4,8,11,13,30
+PlantCity,one,5012,without transfer and hubness correction,5,6,9,13,30
+PlantCity,one,5012,without M4 (coverage),4,6,11,13,30
+PlantCity,one,5014,WordScout,3,9,14,15,29
+PlantCity,one,5014,without offset transfer,6,9,9,10,29
+PlantCity,one,5014,without hubness correction,3,8,12,15,29
+PlantCity,one,5014,without transfer and hubness correction,4,7,9,10,29
+PlantCity,one,5014,without M4 (coverage),3,7,12,12,29
+PlantCity,one,5016,WordScout,5,7,8,10,29
+PlantCity,one,5016,without offset transfer,4,6,7,9,29
+PlantCity,one,5016,without hubness correction,4,5,8,8,29
+PlantCity,one,5016,without transfer and hubness correction,3,5,5,6,29
+PlantCity,one,5016,without M4 (coverage),3,6,8,9,29
+PlantCity,one,5018,WordScout,5,11,14,14,30
+PlantCity,one,5018,without offset transfer,5,6,8,9,30
+PlantCity,one,5018,without hubness correction,5,8,11,12,30
+PlantCity,one,5018,without transfer and hubness correction,5,7,9,10,30
+PlantCity,one,5018,without M4 (coverage),6,7,12,13,30
+PlantCity,one,5020,WordScout,5,9,13,13,30
+PlantCity,one,5020,without offset transfer,6,9,12,12,30
+PlantCity,one,5020,without hubness correction,5,9,12,13,30
+PlantCity,one,5020,without transfer and hubness correction,6,7,9,11,30
+PlantCity,one,5020,without M4 (coverage),6,10,12,12,30
+PlantCity,one,5022,WordScout,7,9,14,15,29
+PlantCity,one,5022,without offset transfer,6,8,11,11,29
+PlantCity,one,5022,without hubness correction,7,10,13,14,29
+PlantCity,one,5022,without transfer and hubness correction,6,9,10,11,29
+PlantCity,one,5022,without M4 (coverage),5,9,10,13,29
+PlantCity,one,5024,WordScout,5,6,10,13,29
+PlantCity,one,5024,without offset transfer,4,8,10,11,29
+PlantCity,one,5024,without hubness correction,5,6,10,11,29
+PlantCity,one,5024,without transfer and hubness correction,4,8,10,12,29
+PlantCity,one,5024,without M4 (coverage),6,7,9,11,29
+PlantCity,one,5026,WordScout,5,10,14,15,29
+PlantCity,one,5026,without offset transfer,4,8,12,13,29
+PlantCity,one,5026,without hubness correction,5,9,13,16,29
+PlantCity,one,5026,without transfer and hubness correction,4,8,11,14,29
+PlantCity,one,5026,without M4 (coverage),4,8,12,15,29
+PlantCity,one,5028,WordScout,5,8,10,13,30
+PlantCity,one,5028,without offset transfer,6,7,7,10,30
+PlantCity,one,5028,without hubness correction,5,9,12,14,30
+PlantCity,one,5028,without transfer and hubness correction,5,7,8,10,30
+PlantCity,one,5028,without M4 (coverage),6,8,9,11,30
+PlantCity,one,5030,WordScout,5,8,10,12,30
+PlantCity,one,5030,without offset transfer,6,8,10,10,30
+PlantCity,one,5030,without hubness correction,5,7,10,10,30
+PlantCity,one,5030,without transfer and hubness correction,4,6,8,9,30
+PlantCity,one,5030,without M4 (coverage),6,8,9,11,30
+PlantCity,one,5032,WordScout,5,8,8,9,29
+PlantCity,one,5032,without offset transfer,5,7,8,10,29
+PlantCity,one,5032,without hubness correction,6,8,10,10,29
+PlantCity,one,5032,without transfer and hubness correction,6,8,9,10,29
+PlantCity,one,5032,without M4 (coverage),5,7,8,9,29
+PlantCity,one,5034,WordScout,5,9,12,13,30
+PlantCity,one,5034,without offset transfer,6,8,10,10,30
+PlantCity,one,5034,without hubness correction,5,6,9,11,30
+PlantCity,one,5034,without transfer and hubness correction,5,7,9,10,30
+PlantCity,one,5034,without M4 (coverage),5,6,10,11,30
+PlantCity,one,5036,WordScout,6,8,11,13,30
+PlantCity,one,5036,without offset transfer,7,9,10,11,30
+PlantCity,one,5036,without hubness correction,6,9,11,13,30
+PlantCity,one,5036,without transfer and hubness correction,5,9,11,11,30
+PlantCity,one,5036,without M4 (coverage),6,8,10,12,30
+PlantCity,one,5038,WordScout,6,8,11,11,29
+PlantCity,one,5038,without offset transfer,6,8,9,9,29
+PlantCity,one,5038,without hubness correction,6,9,10,11,29
+PlantCity,one,5038,without transfer and hubness correction,6,6,9,10,29
+PlantCity,one,5038,without M4 (coverage),6,7,9,11,29
+PlantCity,one,5001,WordScout,6,9,11,13,29
+PlantCity,one,5001,without offset transfer,4,7,9,10,29
+PlantCity,one,5001,without hubness correction,5,8,12,15,29
+PlantCity,one,5001,without transfer and hubness correction,4,5,8,9,29
+PlantCity,one,5001,without M4 (coverage),5,9,11,11,29
+PlantCity,one,5003,WordScout,6,8,9,11,30
+PlantCity,one,5003,without offset transfer,7,8,8,10,30
+PlantCity,one,5003,without hubness correction,5,7,10,11,30
+PlantCity,one,5003,without transfer and hubness correction,6,7,10,10,30
+PlantCity,one,5003,without M4 (coverage),6,8,11,11,30
+PlantCity,one,5005,WordScout,6,7,10,11,30
+PlantCity,one,5005,without offset transfer,5,8,11,11,30
+PlantCity,one,5005,without hubness correction,4,7,9,11,30
+PlantCity,one,5005,without transfer and hubness correction,4,6,8,9,30
+PlantCity,one,5005,without M4 (coverage),5,7,10,10,30
+PlantCity,one,5007,WordScout,7,11,12,14,30
+PlantCity,one,5007,without offset transfer,7,10,11,12,30
+PlantCity,one,5007,without hubness correction,7,9,13,15,30
+PlantCity,one,5007,without transfer and hubness correction,6,8,9,10,30
+PlantCity,one,5007,without M4 (coverage),6,9,14,14,30
+PlantCity,one,5009,WordScout,5,5,8,10,29
+PlantCity,one,5009,without offset transfer,4,5,7,7,29
+PlantCity,one,5009,without hubness correction,5,5,7,7,29
+PlantCity,one,5009,without transfer and hubness correction,4,6,6,6,29
+PlantCity,one,5009,without M4 (coverage),4,6,8,9,29
+PlantCity,one,5011,WordScout,3,5,8,9,29
+PlantCity,one,5011,without offset transfer,4,7,8,9,29
+PlantCity,one,5011,without hubness correction,3,6,7,10,29
+PlantCity,one,5011,without transfer and hubness correction,3,6,7,10,29
+PlantCity,one,5011,without M4 (coverage),5,6,8,11,29
+PlantCity,one,5013,WordScout,4,6,10,14,29
+PlantCity,one,5013,without offset transfer,5,9,11,14,29
+PlantCity,one,5013,without hubness correction,4,7,10,14,29
+PlantCity,one,5013,without transfer and hubness correction,5,7,10,13,29
+PlantCity,one,5013,without M4 (coverage),4,8,10,12,29
+PlantCity,one,5015,WordScout,6,10,14,16,30
+PlantCity,one,5015,without offset transfer,5,9,13,15,30
+PlantCity,one,5015,without hubness correction,6,9,13,17,30
+PlantCity,one,5015,without transfer and hubness correction,6,8,12,14,30
+PlantCity,one,5015,without M4 (coverage),6,8,9,11,30
+PlantCity,one,5017,WordScout,7,12,16,17,30
+PlantCity,one,5017,without offset transfer,6,10,12,13,30
+PlantCity,one,5017,without hubness correction,7,12,16,17,30
+PlantCity,one,5017,without transfer and hubness correction,6,10,12,14,30
+PlantCity,one,5017,without M4 (coverage),7,11,12,15,30
+PlantCity,one,5019,WordScout,3,8,10,14,30
+PlantCity,one,5019,without offset transfer,3,5,8,9,30
+PlantCity,one,5019,without hubness correction,3,8,11,13,30
+PlantCity,one,5019,without transfer and hubness correction,2,4,7,11,30
+PlantCity,one,5019,without M4 (coverage),3,7,9,10,30
+PlantCity,one,5021,WordScout,6,10,11,11,30
+PlantCity,one,5021,without offset transfer,7,10,11,11,30
+PlantCity,one,5021,without hubness correction,6,10,11,11,30
+PlantCity,one,5021,without transfer and hubness correction,7,10,10,10,30
+PlantCity,one,5021,without M4 (coverage),6,9,11,11,30
+PlantCity,one,5023,WordScout,5,9,12,15,30
+PlantCity,one,5023,without offset transfer,6,9,13,14,30
+PlantCity,one,5023,without hubness correction,5,8,10,13,30
+PlantCity,one,5023,without transfer and hubness correction,5,9,12,14,30
+PlantCity,one,5023,without M4 (coverage),5,9,11,14,30
+PlantCity,one,5025,WordScout,6,10,14,16,30
+PlantCity,one,5025,without offset transfer,5,9,11,13,30
+PlantCity,one,5025,without hubness correction,5,8,11,13,30
+PlantCity,one,5025,without transfer and hubness correction,6,9,10,11,30
+PlantCity,one,5025,without M4 (coverage),6,9,11,13,30
+PlantCity,one,5027,WordScout,6,9,12,15,30
+PlantCity,one,5027,without offset transfer,7,8,10,12,30
+PlantCity,one,5027,without hubness correction,6,9,10,12,30
+PlantCity,one,5027,without transfer and hubness correction,7,8,9,10,30
+PlantCity,one,5027,without M4 (coverage),6,10,11,12,30
+PlantCity,one,5029,WordScout,5,8,10,12,30
+PlantCity,one,5029,without offset transfer,3,6,9,9,30
+PlantCity,one,5029,without hubness correction,7,8,10,10,30
+PlantCity,one,5029,without transfer and hubness correction,4,5,6,7,30
+PlantCity,one,5029,without M4 (coverage),5,8,8,9,30
+PlantCity,one,5031,WordScout,7,12,14,15,30
+PlantCity,one,5031,without offset transfer,7,10,11,11,30
+PlantCity,one,5031,without hubness correction,7,11,13,14,30
+PlantCity,one,5031,without transfer and hubness correction,6,8,9,10,30
+PlantCity,one,5031,without M4 (coverage),6,10,12,16,30
+PlantCity,one,5033,WordScout,5,8,9,11,29
+PlantCity,one,5033,without offset transfer,5,6,7,8,29
+PlantCity,one,5033,without hubness correction,4,7,9,11,29
+PlantCity,one,5033,without transfer and hubness correction,3,5,6,7,29
+PlantCity,one,5033,without M4 (coverage),5,7,9,11,29
+PlantCity,one,5035,WordScout,4,7,8,10,29
+PlantCity,one,5035,without offset transfer,5,6,9,10,29
+PlantCity,one,5035,without hubness correction,4,7,8,8,29
+PlantCity,one,5035,without transfer and hubness correction,3,6,8,9,29
+PlantCity,one,5035,without M4 (coverage),5,6,7,10,29
+PlantCity,one,5037,WordScout,6,8,11,12,29
+PlantCity,one,5037,without offset transfer,5,7,8,9,29
+PlantCity,one,5037,without hubness correction,6,9,11,12,29
+PlantCity,one,5037,without transfer and hubness correction,5,7,9,11,29
+PlantCity,one,5037,without M4 (coverage),6,8,11,12,29
+PlantCity,one,5039,WordScout,6,7,8,11,29
+PlantCity,one,5039,without offset transfer,5,7,8,10,29
+PlantCity,one,5039,without hubness correction,5,8,11,14,29
+PlantCity,one,5039,without transfer and hubness correction,5,9,10,10,29
+PlantCity,one,5039,without M4 (coverage),6,8,9,12,29
+PlantCity,absent,5000,WordScout,4,5,8,8,15
+PlantCity,absent,5000,without offset transfer,3,6,8,8,15
+PlantCity,absent,5000,without hubness correction,5,6,7,8,15
+PlantCity,absent,5000,without transfer and hubness correction,4,6,7,7,15
+PlantCity,absent,5000,without M4 (coverage),4,6,8,8,15
+PlantCity,absent,5002,WordScout,4,6,6,7,15
+PlantCity,absent,5002,without offset transfer,3,5,5,7,15
+PlantCity,absent,5002,without hubness correction,4,6,6,7,15
+PlantCity,absent,5002,without transfer and hubness correction,4,4,5,6,15
+PlantCity,absent,5002,without M4 (coverage),3,4,6,6,15
+PlantCity,absent,5004,WordScout,4,6,7,8,15
+PlantCity,absent,5004,without offset transfer,4,6,7,8,15
+PlantCity,absent,5004,without hubness correction,2,5,6,8,15
+PlantCity,absent,5004,without transfer and hubness correction,3,4,5,5,15
+PlantCity,absent,5004,without M4 (coverage),4,6,7,8,15
+PlantCity,absent,5006,WordScout,3,4,5,5,15
+PlantCity,absent,5006,without offset transfer,3,3,4,6,15
+PlantCity,absent,5006,without hubness correction,3,4,5,5,15
+PlantCity,absent,5006,without transfer and hubness correction,3,3,5,6,15
+PlantCity,absent,5006,without M4 (coverage),2,3,3,5,15
+PlantCity,absent,5008,WordScout,5,5,7,8,15
+PlantCity,absent,5008,without offset transfer,3,5,5,7,15
+PlantCity,absent,5008,without hubness correction,4,5,6,7,15
+PlantCity,absent,5008,without transfer and hubness correction,3,4,6,7,15
+PlantCity,absent,5008,without M4 (coverage),3,6,6,7,15
+PlantCity,absent,5010,WordScout,4,6,7,7,15
+PlantCity,absent,5010,without offset transfer,5,6,7,9,15
+PlantCity,absent,5010,without hubness correction,3,6,7,8,15
+PlantCity,absent,5010,without transfer and hubness correction,4,5,7,7,15
+PlantCity,absent,5010,without M4 (coverage),3,6,7,7,15
+PlantCity,absent,5012,WordScout,3,5,6,8,15
+PlantCity,absent,5012,without offset transfer,4,4,5,8,15
+PlantCity,absent,5012,without hubness correction,2,4,7,7,15
+PlantCity,absent,5012,without transfer and hubness correction,3,4,6,7,15
+PlantCity,absent,5012,without M4 (coverage),3,4,6,7,15
+PlantCity,absent,5014,WordScout,4,8,12,12,15
+PlantCity,absent,5014,without offset transfer,5,7,9,11,15
+PlantCity,absent,5014,without hubness correction,3,7,10,12,15
+PlantCity,absent,5014,without transfer and hubness correction,3,6,9,9,15
+PlantCity,absent,5014,without M4 (coverage),3,6,12,12,15
+PlantCity,absent,5016,WordScout,6,7,8,8,15
+PlantCity,absent,5016,without offset transfer,4,8,8,8,15
+PlantCity,absent,5016,without hubness correction,6,8,8,8,15
+PlantCity,absent,5016,without transfer and hubness correction,4,7,8,8,15
+PlantCity,absent,5016,without M4 (coverage),4,7,8,8,15
+PlantCity,absent,5018,WordScout,4,5,7,8,15
+PlantCity,absent,5018,without offset transfer,4,4,4,6,15
+PlantCity,absent,5018,without hubness correction,3,4,5,7,15
+PlantCity,absent,5018,without transfer and hubness correction,3,5,5,5,15
+PlantCity,absent,5018,without M4 (coverage),4,4,4,5,15
+PlantCity,absent,5020,WordScout,4,6,8,9,15
+PlantCity,absent,5020,without offset transfer,5,6,8,9,15
+PlantCity,absent,5020,without hubness correction,4,6,9,9,15
+PlantCity,absent,5020,without transfer and hubness correction,4,5,7,7,15
+PlantCity,absent,5020,without M4 (coverage),5,7,9,9,15
+PlantCity,absent,5022,WordScout,4,7,8,10,15
+PlantCity,absent,5022,without offset transfer,3,5,6,7,15
+PlantCity,absent,5022,without hubness correction,4,7,7,8,15
+PlantCity,absent,5022,without transfer and hubness correction,4,5,5,5,15
+PlantCity,absent,5022,without M4 (coverage),3,6,8,8,15
+PlantCity,absent,5024,WordScout,3,4,6,7,15
+PlantCity,absent,5024,without offset transfer,3,4,4,5,15
+PlantCity,absent,5024,without hubness correction,4,4,7,7,15
+PlantCity,absent,5024,without transfer and hubness correction,2,3,4,5,15
+PlantCity,absent,5024,without M4 (coverage),4,5,5,7,15
+PlantCity,absent,5026,WordScout,3,7,9,11,15
+PlantCity,absent,5026,without offset transfer,4,6,7,8,15
+PlantCity,absent,5026,without hubness correction,3,7,8,9,15
+PlantCity,absent,5026,without transfer and hubness correction,3,5,5,6,15
+PlantCity,absent,5026,without M4 (coverage),4,7,9,9,15
+PlantCity,absent,5028,WordScout,4,6,8,9,15
+PlantCity,absent,5028,without offset transfer,4,7,7,8,15
+PlantCity,absent,5028,without hubness correction,3,5,9,10,15
+PlantCity,absent,5028,without transfer and hubness correction,4,6,8,8,15
+PlantCity,absent,5028,without M4 (coverage),4,6,9,9,15
+PlantCity,absent,5030,WordScout,4,6,6,7,15
+PlantCity,absent,5030,without offset transfer,3,4,5,7,15
+PlantCity,absent,5030,without hubness correction,5,5,5,6,15
+PlantCity,absent,5030,without transfer and hubness correction,2,4,4,5,15
+PlantCity,absent,5030,without M4 (coverage),4,5,6,7,15
+PlantCity,absent,5032,WordScout,4,6,7,8,15
+PlantCity,absent,5032,without offset transfer,3,6,6,6,15
+PlantCity,absent,5032,without hubness correction,4,5,7,8,15
+PlantCity,absent,5032,without transfer and hubness correction,3,3,5,5,15
+PlantCity,absent,5032,without M4 (coverage),4,6,8,8,15
+PlantCity,absent,5034,WordScout,3,6,7,8,15
+PlantCity,absent,5034,without offset transfer,5,5,6,7,15
+PlantCity,absent,5034,without hubness correction,4,4,7,9,15
+PlantCity,absent,5034,without transfer and hubness correction,5,6,6,8,15
+PlantCity,absent,5034,without M4 (coverage),4,4,6,7,15
+PlantCity,absent,5036,WordScout,5,7,8,8,15
+PlantCity,absent,5036,without offset transfer,4,7,7,8,15
+PlantCity,absent,5036,without hubness correction,5,7,8,8,15
+PlantCity,absent,5036,without transfer and hubness correction,4,7,8,8,15
+PlantCity,absent,5036,without M4 (coverage),4,7,7,7,15
+PlantCity,absent,5038,WordScout,3,6,7,9,15
+PlantCity,absent,5038,without offset transfer,4,4,4,5,15
+PlantCity,absent,5038,without hubness correction,3,5,6,8,15
+PlantCity,absent,5038,without transfer and hubness correction,4,4,4,4,15
+PlantCity,absent,5038,without M4 (coverage),3,4,5,7,15
+PlantCity,absent,5001,WordScout,5,7,8,9,15
+PlantCity,absent,5001,without offset transfer,3,5,8,10,15
+PlantCity,absent,5001,without hubness correction,4,6,8,10,15
+PlantCity,absent,5001,without transfer and hubness correction,3,5,7,8,15
+PlantCity,absent,5001,without M4 (coverage),5,6,9,9,15
+PlantCity,absent,5003,WordScout,5,8,9,10,15
+PlantCity,absent,5003,without offset transfer,5,6,7,8,15
+PlantCity,absent,5003,without hubness correction,4,7,9,9,15
+PlantCity,absent,5003,without transfer and hubness correction,5,6,6,7,15
+PlantCity,absent,5003,without M4 (coverage),4,7,10,11,15
+PlantCity,absent,5005,WordScout,3,5,8,8,15
+PlantCity,absent,5005,without offset transfer,3,7,8,10,15
+PlantCity,absent,5005,without hubness correction,4,4,5,7,15
+PlantCity,absent,5005,without transfer and hubness correction,3,6,7,7,15
+PlantCity,absent,5005,without M4 (coverage),3,5,7,9,15
+PlantCity,absent,5007,WordScout,5,9,10,11,15
+PlantCity,absent,5007,without offset transfer,5,9,10,10,15
+PlantCity,absent,5007,without hubness correction,5,8,10,11,15
+PlantCity,absent,5007,without transfer and hubness correction,5,8,9,11,15
+PlantCity,absent,5007,without M4 (coverage),4,8,10,10,15
+PlantCity,absent,5009,WordScout,4,5,7,8,15
+PlantCity,absent,5009,without offset transfer,4,6,7,7,15
+PlantCity,absent,5009,without hubness correction,5,5,7,7,15
+PlantCity,absent,5009,without transfer and hubness correction,4,5,5,5,15
+PlantCity,absent,5009,without M4 (coverage),4,5,6,6,15
+PlantCity,absent,5011,WordScout,2,4,6,8,15
+PlantCity,absent,5011,without offset transfer,3,5,7,7,15
+PlantCity,absent,5011,without hubness correction,1,5,6,8,15
+PlantCity,absent,5011,without transfer and hubness correction,2,5,5,6,15
+PlantCity,absent,5011,without M4 (coverage),3,4,5,7,15
+PlantCity,absent,5013,WordScout,5,7,9,9,15
+PlantCity,absent,5013,without offset transfer,5,8,10,11,15
+PlantCity,absent,5013,without hubness correction,5,7,8,8,15
+PlantCity,absent,5013,without transfer and hubness correction,5,8,8,9,15
+PlantCity,absent,5013,without M4 (coverage),3,6,8,8,15
+PlantCity,absent,5015,WordScout,5,8,10,10,15
+PlantCity,absent,5015,without offset transfer,5,7,9,10,15
+PlantCity,absent,5015,without hubness correction,4,5,9,11,15
+PlantCity,absent,5015,without transfer and hubness correction,5,5,7,9,15
+PlantCity,absent,5015,without M4 (coverage),4,6,7,9,15
+PlantCity,absent,5017,WordScout,5,6,8,9,15
+PlantCity,absent,5017,without offset transfer,5,7,8,9,15
+PlantCity,absent,5017,without hubness correction,5,7,9,9,15
+PlantCity,absent,5017,without transfer and hubness correction,5,6,8,9,15
+PlantCity,absent,5017,without M4 (coverage),5,7,9,9,15
+PlantCity,absent,5019,WordScout,5,7,8,8,15
+PlantCity,absent,5019,without offset transfer,5,6,8,8,15
+PlantCity,absent,5019,without hubness correction,4,7,7,8,15
+PlantCity,absent,5019,without transfer and hubness correction,4,6,8,8,15
+PlantCity,absent,5019,without M4 (coverage),3,7,8,8,15
+PlantCity,absent,5021,WordScout,5,5,6,6,15
+PlantCity,absent,5021,without offset transfer,5,5,5,5,15
+PlantCity,absent,5021,without hubness correction,5,5,5,6,15
+PlantCity,absent,5021,without transfer and hubness correction,5,5,5,5,15
+PlantCity,absent,5021,without M4 (coverage),5,5,5,5,15
+PlantCity,absent,5023,WordScout,4,6,8,10,15
+PlantCity,absent,5023,without offset transfer,4,6,9,11,15
+PlantCity,absent,5023,without hubness correction,4,5,7,8,15
+PlantCity,absent,5023,without transfer and hubness correction,5,8,11,11,15
+PlantCity,absent,5023,without M4 (coverage),4,8,10,12,15
+PlantCity,absent,5025,WordScout,6,7,10,11,15
+PlantCity,absent,5025,without offset transfer,6,9,9,10,15
+PlantCity,absent,5025,without hubness correction,6,7,9,10,15
+PlantCity,absent,5025,without transfer and hubness correction,6,7,8,9,15
+PlantCity,absent,5025,without M4 (coverage),6,9,10,11,15
+PlantCity,absent,5027,WordScout,7,8,8,10,15
+PlantCity,absent,5027,without offset transfer,5,7,9,9,15
+PlantCity,absent,5027,without hubness correction,6,7,8,9,15
+PlantCity,absent,5027,without transfer and hubness correction,5,6,8,9,15
+PlantCity,absent,5027,without M4 (coverage),4,7,9,9,15
+PlantCity,absent,5029,WordScout,3,5,8,9,15
+PlantCity,absent,5029,without offset transfer,2,3,5,5,15
+PlantCity,absent,5029,without hubness correction,3,4,7,10,15
+PlantCity,absent,5029,without transfer and hubness correction,2,3,3,3,15
+PlantCity,absent,5029,without M4 (coverage),4,4,5,8,15
+PlantCity,absent,5031,WordScout,7,8,9,9,15
+PlantCity,absent,5031,without offset transfer,5,7,9,9,15
+PlantCity,absent,5031,without hubness correction,5,8,8,9,15
+PlantCity,absent,5031,without transfer and hubness correction,4,6,7,9,15
+PlantCity,absent,5031,without M4 (coverage),4,6,9,10,15
+PlantCity,absent,5033,WordScout,5,7,9,9,15
+PlantCity,absent,5033,without offset transfer,5,6,7,9,15
+PlantCity,absent,5033,without hubness correction,4,5,7,10,15
+PlantCity,absent,5033,without transfer and hubness correction,5,6,7,7,15
+PlantCity,absent,5033,without M4 (coverage),4,5,9,10,15
+PlantCity,absent,5035,WordScout,3,5,5,6,15
+PlantCity,absent,5035,without offset transfer,4,5,5,6,15
+PlantCity,absent,5035,without hubness correction,3,5,5,5,15
+PlantCity,absent,5035,without transfer and hubness correction,4,5,5,6,15
+PlantCity,absent,5035,without M4 (coverage),2,4,4,5,15
+PlantCity,absent,5037,WordScout,4,5,6,6,15
+PlantCity,absent,5037,without offset transfer,3,6,6,6,15
+PlantCity,absent,5037,without hubness correction,4,5,6,6,15
+PlantCity,absent,5037,without transfer and hubness correction,3,4,5,6,15
+PlantCity,absent,5037,without M4 (coverage),4,4,5,6,15
+PlantCity,absent,5039,WordScout,5,6,7,9,15
+PlantCity,absent,5039,without offset transfer,5,7,8,9,15
+PlantCity,absent,5039,without hubness correction,5,6,8,9,15
+PlantCity,absent,5039,without transfer and hubness correction,6,6,8,8,15
+PlantCity,absent,5039,without M4 (coverage),4,6,8,10,15
+PlantWild,four,5100,WordScout,6,11,14,15,15
+PlantWild,four,5100,without offset transfer,7,10,12,14,15
+PlantWild,four,5100,without hubness correction,7,11,13,13,15
+PlantWild,four,5100,without transfer and hubness correction,7,10,13,14,15
+PlantWild,four,5100,without M4 (coverage),3,7,12,13,15
+PlantWild,four,5102,WordScout,5,10,12,12,16
+PlantWild,four,5102,without offset transfer,7,10,11,11,16
+PlantWild,four,5102,without hubness correction,5,10,12,14,16
+PlantWild,four,5102,without transfer and hubness correction,5,9,11,12,16
+PlantWild,four,5102,without M4 (coverage),3,6,9,11,16
+PlantWild,four,5104,WordScout,7,13,14,14,19
+PlantWild,four,5104,without offset transfer,7,13,14,14,19
+PlantWild,four,5104,without hubness correction,7,12,14,15,19
+PlantWild,four,5104,without transfer and hubness correction,7,12,13,15,19
+PlantWild,four,5104,without M4 (coverage),5,8,11,14,19
+PlantWild,four,5106,WordScout,7,13,13,14,18
+PlantWild,four,5106,without offset transfer,7,12,13,14,18
+PlantWild,four,5106,without hubness correction,7,12,13,15,18
+PlantWild,four,5106,without transfer and hubness correction,7,12,13,15,18
+PlantWild,four,5106,without M4 (coverage),4,8,11,12,18
+PlantWild,four,5108,WordScout,7,10,12,13,17
+PlantWild,four,5108,without offset transfer,6,10,12,14,17
+PlantWild,four,5108,without hubness correction,7,11,12,14,17
+PlantWild,four,5108,without transfer and hubness correction,6,10,12,15,17
+PlantWild,four,5108,without M4 (coverage),3,6,10,13,17
+PlantWild,four,5110,WordScout,6,13,15,16,19
+PlantWild,four,5110,without offset transfer,7,14,15,16,19
+PlantWild,four,5110,without hubness correction,7,13,16,17,19
+PlantWild,four,5110,without transfer and hubness correction,7,13,16,17,19
+PlantWild,four,5110,without M4 (coverage),5,8,13,15,19
+PlantWild,four,5112,WordScout,7,12,13,16,19
+PlantWild,four,5112,without offset transfer,7,11,14,15,19
+PlantWild,four,5112,without hubness correction,7,12,13,15,19
+PlantWild,four,5112,without transfer and hubness correction,7,11,13,15,19
+PlantWild,four,5112,without M4 (coverage),4,7,12,13,19
+PlantWild,four,5114,WordScout,7,10,13,14,18
+PlantWild,four,5114,without offset transfer,6,11,14,14,18
+PlantWild,four,5114,without hubness correction,7,9,12,15,18
+PlantWild,four,5114,without transfer and hubness correction,5,9,12,13,18
+PlantWild,four,5114,without M4 (coverage),4,8,11,14,18
+PlantWild,four,5116,WordScout,7,12,14,16,20
+PlantWild,four,5116,without offset transfer,7,12,14,16,20
+PlantWild,four,5116,without hubness correction,7,11,14,15,20
+PlantWild,four,5116,without transfer and hubness correction,7,11,13,15,20
+PlantWild,four,5116,without M4 (coverage),5,9,12,14,20
+PlantWild,four,5118,WordScout,7,14,15,16,18
+PlantWild,four,5118,without offset transfer,7,13,14,14,18
+PlantWild,four,5118,without hubness correction,7,14,15,15,18
+PlantWild,four,5118,without transfer and hubness correction,7,14,15,16,18
+PlantWild,four,5118,without M4 (coverage),5,9,13,13,18
+PlantWild,four,5120,WordScout,7,14,14,16,19
+PlantWild,four,5120,without offset transfer,7,13,15,16,19
+PlantWild,four,5120,without hubness correction,7,14,14,15,19
+PlantWild,four,5120,without transfer and hubness correction,7,14,14,15,19
+PlantWild,four,5120,without M4 (coverage),3,7,11,14,19
+PlantWild,four,5122,WordScout,5,9,12,14,15
+PlantWild,four,5122,without offset transfer,5,9,10,13,15
+PlantWild,four,5122,without hubness correction,5,10,12,14,15
+PlantWild,four,5122,without transfer and hubness correction,5,9,10,12,15
+PlantWild,four,5122,without M4 (coverage),3,6,9,12,15
+PlantWild,four,5124,WordScout,7,12,14,15,18
+PlantWild,four,5124,without offset transfer,7,11,13,14,18
+PlantWild,four,5124,without hubness correction,7,12,14,15,18
+PlantWild,four,5124,without transfer and hubness correction,7,12,13,15,18
+PlantWild,four,5124,without M4 (coverage),5,9,12,15,18
+PlantWild,four,5126,WordScout,7,11,14,16,18
+PlantWild,four,5126,without offset transfer,7,12,14,16,18
+PlantWild,four,5126,without hubness correction,7,10,13,15,18
+PlantWild,four,5126,without transfer and hubness correction,7,11,14,16,18
+PlantWild,four,5126,without M4 (coverage),5,9,11,13,18
+PlantWild,four,5128,WordScout,6,10,11,12,14
+PlantWild,four,5128,without offset transfer,6,8,10,10,14
+PlantWild,four,5128,without hubness correction,6,10,10,10,14
+PlantWild,four,5128,without transfer and hubness correction,6,9,9,9,14
+PlantWild,four,5128,without M4 (coverage),4,6,9,10,14
+PlantWild,four,5130,WordScout,7,11,12,14,17
+PlantWild,four,5130,without offset transfer,7,11,12,13,17
+PlantWild,four,5130,without hubness correction,7,12,12,14,17
+PlantWild,four,5130,without transfer and hubness correction,7,11,11,14,17
+PlantWild,four,5130,without M4 (coverage),4,6,9,11,17
+PlantWild,four,5132,WordScout,7,12,12,13,18
+PlantWild,four,5132,without offset transfer,7,11,12,12,18
+PlantWild,four,5132,without hubness correction,7,12,12,13,18
+PlantWild,four,5132,without transfer and hubness correction,7,11,12,12,18
+PlantWild,four,5132,without M4 (coverage),4,10,12,12,18
+PlantWild,four,5134,WordScout,7,10,13,14,17
+PlantWild,four,5134,without offset transfer,6,10,13,15,17
+PlantWild,four,5134,without hubness correction,6,13,15,16,17
+PlantWild,four,5134,without transfer and hubness correction,6,11,13,14,17
+PlantWild,four,5134,without M4 (coverage),5,10,12,15,17
+PlantWild,four,5136,WordScout,7,14,14,16,19
+PlantWild,four,5136,without offset transfer,7,13,14,15,19
+PlantWild,four,5136,without hubness correction,7,13,14,15,19
+PlantWild,four,5136,without transfer and hubness correction,7,12,14,15,19
+PlantWild,four,5136,without M4 (coverage),3,9,13,13,19
+PlantWild,four,5138,WordScout,7,12,13,13,16
+PlantWild,four,5138,without offset transfer,7,12,13,13,16
+PlantWild,four,5138,without hubness correction,7,11,13,13,16
+PlantWild,four,5138,without transfer and hubness correction,6,11,13,13,16
+PlantWild,four,5138,without M4 (coverage),4,8,11,14,16
+PlantWild,four,5101,WordScout,7,12,13,13,18
+PlantWild,four,5101,without offset transfer,7,11,13,13,18
+PlantWild,four,5101,without hubness correction,7,13,13,13,18
+PlantWild,four,5101,without transfer and hubness correction,7,11,13,13,18
+PlantWild,four,5101,without M4 (coverage),3,8,11,12,18
+PlantWild,four,5103,WordScout,7,12,13,14,17
+PlantWild,four,5103,without offset transfer,7,13,15,15,17
+PlantWild,four,5103,without hubness correction,7,10,15,15,17
+PlantWild,four,5103,without transfer and hubness correction,6,11,13,14,17
+PlantWild,four,5103,without M4 (coverage),5,10,12,13,17
+PlantWild,four,5105,WordScout,7,12,13,14,18
+PlantWild,four,5105,without offset transfer,6,12,12,14,18
+PlantWild,four,5105,without hubness correction,7,11,11,12,18
+PlantWild,four,5105,without transfer and hubness correction,7,11,12,12,18
+PlantWild,four,5105,without M4 (coverage),4,8,14,14,18
+PlantWild,four,5107,WordScout,7,13,15,15,17
+PlantWild,four,5107,without offset transfer,7,12,13,14,17
+PlantWild,four,5107,without hubness correction,7,13,15,15,17
+PlantWild,four,5107,without transfer and hubness correction,7,12,12,15,17
+PlantWild,four,5107,without M4 (coverage),3,8,11,13,17
+PlantWild,four,5109,WordScout,7,11,12,14,17
+PlantWild,four,5109,without offset transfer,7,10,11,14,17
+PlantWild,four,5109,without hubness correction,7,10,11,13,17
+PlantWild,four,5109,without transfer and hubness correction,7,11,13,14,17
+PlantWild,four,5109,without M4 (coverage),4,7,9,12,17
+PlantWild,four,5111,WordScout,7,13,14,15,18
+PlantWild,four,5111,without offset transfer,7,13,14,15,18
+PlantWild,four,5111,without hubness correction,7,13,14,14,18
+PlantWild,four,5111,without transfer and hubness correction,7,12,14,14,18
+PlantWild,four,5111,without M4 (coverage),5,10,13,14,18
+PlantWild,four,5113,WordScout,7,11,12,13,16
+PlantWild,four,5113,without offset transfer,7,11,11,13,16
+PlantWild,four,5113,without hubness correction,7,10,10,11,16
+PlantWild,four,5113,without transfer and hubness correction,7,11,11,12,16
+PlantWild,four,5113,without M4 (coverage),4,8,10,11,16
+PlantWild,four,5115,WordScout,7,11,12,13,19
+PlantWild,four,5115,without offset transfer,7,11,12,15,19
+PlantWild,four,5115,without hubness correction,7,12,14,16,19
+PlantWild,four,5115,without transfer and hubness correction,7,11,12,13,19
+PlantWild,four,5115,without M4 (coverage),5,9,12,13,19
+PlantWild,four,5117,WordScout,6,11,12,12,14
+PlantWild,four,5117,without offset transfer,7,9,11,12,14
+PlantWild,four,5117,without hubness correction,7,11,12,12,14
+PlantWild,four,5117,without transfer and hubness correction,7,10,11,12,14
+PlantWild,four,5117,without M4 (coverage),4,8,10,12,14
+PlantWild,four,5119,WordScout,7,12,14,16,17
+PlantWild,four,5119,without offset transfer,7,11,15,16,17
+PlantWild,four,5119,without hubness correction,7,13,15,15,17
+PlantWild,four,5119,without transfer and hubness correction,7,11,14,16,17
+PlantWild,four,5119,without M4 (coverage),3,7,11,12,17
+PlantWild,four,5121,WordScout,7,11,12,13,16
+PlantWild,four,5121,without offset transfer,6,10,11,12,16
+PlantWild,four,5121,without hubness correction,7,11,13,13,16
+PlantWild,four,5121,without transfer and hubness correction,5,7,12,13,16
+PlantWild,four,5121,without M4 (coverage),4,8,11,12,16
+PlantWild,four,5123,WordScout,7,12,12,13,16
+PlantWild,four,5123,without offset transfer,7,11,12,13,16
+PlantWild,four,5123,without hubness correction,7,11,12,12,16
+PlantWild,four,5123,without transfer and hubness correction,7,10,12,12,16
+PlantWild,four,5123,without M4 (coverage),4,8,11,12,16
+PlantWild,four,5125,WordScout,7,13,16,17,18
+PlantWild,four,5125,without offset transfer,7,12,15,16,18
+PlantWild,four,5125,without hubness correction,7,13,15,16,18
+PlantWild,four,5125,without transfer and hubness correction,7,11,13,14,18
+PlantWild,four,5125,without M4 (coverage),5,9,13,15,18
+PlantWild,four,5127,WordScout,6,12,13,13,16
+PlantWild,four,5127,without offset transfer,6,9,13,13,16
+PlantWild,four,5127,without hubness correction,6,12,13,13,16
+PlantWild,four,5127,without transfer and hubness correction,7,11,13,13,16
+PlantWild,four,5127,without M4 (coverage),4,9,12,13,16
+PlantWild,four,5129,WordScout,7,11,12,14,17
+PlantWild,four,5129,without offset transfer,7,11,13,13,17
+PlantWild,four,5129,without hubness correction,7,10,12,14,17
+PlantWild,four,5129,without transfer and hubness correction,7,10,12,13,17
+PlantWild,four,5129,without M4 (coverage),4,9,12,12,17
+PlantWild,four,5131,WordScout,7,10,11,13,16
+PlantWild,four,5131,without offset transfer,7,10,12,14,16
+PlantWild,four,5131,without hubness correction,7,10,11,11,16
+PlantWild,four,5131,without transfer and hubness correction,7,10,11,13,16
+PlantWild,four,5131,without M4 (coverage),3,7,9,11,16
+PlantWild,four,5133,WordScout,7,11,14,15,18
+PlantWild,four,5133,without offset transfer,7,10,14,15,18
+PlantWild,four,5133,without hubness correction,7,11,12,14,18
+PlantWild,four,5133,without transfer and hubness correction,7,10,12,14,18
+PlantWild,four,5133,without M4 (coverage),3,8,11,12,18
+PlantWild,four,5135,WordScout,7,10,12,12,16
+PlantWild,four,5135,without offset transfer,7,10,12,12,16
+PlantWild,four,5135,without hubness correction,7,11,12,13,16
+PlantWild,four,5135,without transfer and hubness correction,7,10,12,13,16
+PlantWild,four,5135,without M4 (coverage),4,9,10,12,16
+PlantWild,four,5137,WordScout,7,13,15,15,16
+PlantWild,four,5137,without offset transfer,6,13,14,15,16
+PlantWild,four,5137,without hubness correction,7,13,15,16,16
+PlantWild,four,5137,without transfer and hubness correction,6,13,14,15,16
+PlantWild,four,5137,without M4 (coverage),3,9,11,12,16
+PlantWild,four,5139,WordScout,6,9,9,10,15
+PlantWild,four,5139,without offset transfer,7,9,9,10,15
+PlantWild,four,5139,without hubness correction,6,9,9,9,15
+PlantWild,four,5139,without transfer and hubness correction,7,9,9,10,15
+PlantWild,four,5139,without M4 (coverage),3,8,9,10,15
+PlantWild,one,5100,WordScout,4,6,8,10,15
+PlantWild,one,5100,without offset transfer,4,6,8,9,15
+PlantWild,one,5100,without hubness correction,4,5,7,8,15
+PlantWild,one,5100,without transfer and hubness correction,4,6,9,9,15
+PlantWild,one,5100,without M4 (coverage),4,5,7,8,15
+PlantWild,one,5102,WordScout,3,7,9,9,16
+PlantWild,one,5102,without offset transfer,5,8,9,9,16
+PlantWild,one,5102,without hubness correction,3,7,9,9,16
+PlantWild,one,5102,without transfer and hubness correction,4,6,8,10,16
+PlantWild,one,5102,without M4 (coverage),3,6,7,7,16
+PlantWild,one,5104,WordScout,6,11,11,11,19
+PlantWild,one,5104,without offset transfer,6,10,12,12,19
+PlantWild,one,5104,without hubness correction,7,11,11,11,19
+PlantWild,one,5104,without transfer and hubness correction,7,11,12,12,19
+PlantWild,one,5104,without M4 (coverage),7,10,12,12,19
+PlantWild,one,5106,WordScout,5,8,10,10,18
+PlantWild,one,5106,without offset transfer,4,7,10,10,18
+PlantWild,one,5106,without hubness correction,4,8,10,10,18
+PlantWild,one,5106,without transfer and hubness correction,4,6,9,10,18
+PlantWild,one,5106,without M4 (coverage),4,5,9,9,18
+PlantWild,one,5108,WordScout,4,8,8,9,17
+PlantWild,one,5108,without offset transfer,5,7,8,8,17
+PlantWild,one,5108,without hubness correction,5,8,8,9,17
+PlantWild,one,5108,without transfer and hubness correction,5,7,8,8,17
+PlantWild,one,5108,without M4 (coverage),4,8,8,8,17
+PlantWild,one,5110,WordScout,5,10,12,12,19
+PlantWild,one,5110,without offset transfer,6,9,11,12,19
+PlantWild,one,5110,without hubness correction,5,10,11,12,19
+PlantWild,one,5110,without transfer and hubness correction,6,9,11,12,19
+PlantWild,one,5110,without M4 (coverage),6,9,11,12,19
+PlantWild,one,5112,WordScout,6,7,9,10,19
+PlantWild,one,5112,without offset transfer,6,8,8,9,19
+PlantWild,one,5112,without hubness correction,6,7,9,10,19
+PlantWild,one,5112,without transfer and hubness correction,6,8,9,10,19
+PlantWild,one,5112,without M4 (coverage),5,7,8,8,19
+PlantWild,one,5114,WordScout,5,6,7,9,18
+PlantWild,one,5114,without offset transfer,4,6,8,10,18
+PlantWild,one,5114,without hubness correction,4,5,7,9,18
+PlantWild,one,5114,without transfer and hubness correction,4,7,8,10,18
+PlantWild,one,5114,without M4 (coverage),4,6,6,8,18
+PlantWild,one,5116,WordScout,7,8,9,9,20
+PlantWild,one,5116,without offset transfer,6,8,8,10,20
+PlantWild,one,5116,without hubness correction,7,9,9,9,20
+PlantWild,one,5116,without transfer and hubness correction,6,7,7,8,20
+PlantWild,one,5116,without M4 (coverage),7,9,9,10,20
+PlantWild,one,5118,WordScout,5,7,10,10,18
+PlantWild,one,5118,without offset transfer,6,9,10,10,18
+PlantWild,one,5118,without hubness correction,5,10,11,11,18
+PlantWild,one,5118,without transfer and hubness correction,6,10,11,11,18
+PlantWild,one,5118,without M4 (coverage),5,7,9,10,18
+PlantWild,one,5120,WordScout,7,9,10,10,19
+PlantWild,one,5120,without offset transfer,7,8,9,10,19
+PlantWild,one,5120,without hubness correction,6,7,10,10,19
+PlantWild,one,5120,without transfer and hubness correction,7,9,10,10,19
+PlantWild,one,5120,without M4 (coverage),5,8,9,10,19
+PlantWild,one,5122,WordScout,4,8,9,9,15
+PlantWild,one,5122,without offset transfer,4,7,8,8,15
+PlantWild,one,5122,without hubness correction,4,9,9,9,15
+PlantWild,one,5122,without transfer and hubness correction,4,8,8,8,15
+PlantWild,one,5122,without M4 (coverage),4,6,8,9,15
+PlantWild,one,5124,WordScout,5,8,9,9,18
+PlantWild,one,5124,without offset transfer,4,8,10,10,18
+PlantWild,one,5124,without hubness correction,5,8,9,10,18
+PlantWild,one,5124,without transfer and hubness correction,4,6,8,9,18
+PlantWild,one,5124,without M4 (coverage),4,8,9,9,18
+PlantWild,one,5126,WordScout,7,9,10,10,18
+PlantWild,one,5126,without offset transfer,6,9,9,10,18
+PlantWild,one,5126,without hubness correction,6,8,10,10,18
+PlantWild,one,5126,without transfer and hubness correction,6,7,9,10,18
+PlantWild,one,5126,without M4 (coverage),5,7,8,9,18
+PlantWild,one,5128,WordScout,5,8,9,9,14
+PlantWild,one,5128,without offset transfer,4,6,8,9,14
+PlantWild,one,5128,without hubness correction,3,7,8,9,14
+PlantWild,one,5128,without transfer and hubness correction,3,6,9,9,14
+PlantWild,one,5128,without M4 (coverage),3,5,7,8,14
+PlantWild,one,5130,WordScout,5,5,6,7,17
+PlantWild,one,5130,without offset transfer,4,5,6,6,17
+PlantWild,one,5130,without hubness correction,4,6,7,8,17
+PlantWild,one,5130,without transfer and hubness correction,4,5,6,6,17
+PlantWild,one,5130,without M4 (coverage),3,5,5,5,17
+PlantWild,one,5132,WordScout,5,9,10,10,18
+PlantWild,one,5132,without offset transfer,5,8,10,10,18
+PlantWild,one,5132,without hubness correction,5,10,10,10,18
+PlantWild,one,5132,without transfer and hubness correction,5,8,10,10,18
+PlantWild,one,5132,without M4 (coverage),4,6,8,9,18
+PlantWild,one,5134,WordScout,6,9,12,12,17
+PlantWild,one,5134,without offset transfer,6,9,12,12,17
+PlantWild,one,5134,without hubness correction,5,10,12,13,17
+PlantWild,one,5134,without transfer and hubness correction,5,9,11,11,17
+PlantWild,one,5134,without M4 (coverage),5,8,11,12,17
+PlantWild,one,5136,WordScout,7,10,10,11,19
+PlantWild,one,5136,without offset transfer,7,11,11,12,19
+PlantWild,one,5136,without hubness correction,7,11,12,12,19
+PlantWild,one,5136,without transfer and hubness correction,7,11,12,12,19
+PlantWild,one,5136,without M4 (coverage),7,10,11,11,19
+PlantWild,one,5138,WordScout,5,6,9,9,16
+PlantWild,one,5138,without offset transfer,4,8,9,9,16
+PlantWild,one,5138,without hubness correction,5,7,9,9,16
+PlantWild,one,5138,without transfer and hubness correction,5,8,9,10,16
+PlantWild,one,5138,without M4 (coverage),2,7,7,7,16
+PlantWild,one,5101,WordScout,6,7,9,11,18
+PlantWild,one,5101,without offset transfer,6,9,9,11,18
+PlantWild,one,5101,without hubness correction,6,8,10,11,18
+PlantWild,one,5101,without transfer and hubness correction,6,9,10,11,18
+PlantWild,one,5101,without M4 (coverage),5,6,9,10,18
+PlantWild,one,5103,WordScout,5,6,7,7,17
+PlantWild,one,5103,without offset transfer,5,7,8,9,17
+PlantWild,one,5103,without hubness correction,5,6,8,8,17
+PlantWild,one,5103,without transfer and hubness correction,5,6,7,9,17
+PlantWild,one,5103,without M4 (coverage),5,7,8,8,17
+PlantWild,one,5105,WordScout,5,9,10,12,18
+PlantWild,one,5105,without offset transfer,5,9,10,11,18
+PlantWild,one,5105,without hubness correction,5,9,10,10,18
+PlantWild,one,5105,without transfer and hubness correction,5,9,10,10,18
+PlantWild,one,5105,without M4 (coverage),4,8,10,10,18
+PlantWild,one,5107,WordScout,5,7,9,9,17
+PlantWild,one,5107,without offset transfer,5,7,8,9,17
+PlantWild,one,5107,without hubness correction,5,7,9,9,17
+PlantWild,one,5107,without transfer and hubness correction,5,7,8,9,17
+PlantWild,one,5107,without M4 (coverage),5,7,9,9,17
+PlantWild,one,5109,WordScout,5,8,9,10,17
+PlantWild,one,5109,without offset transfer,5,7,9,10,17
+PlantWild,one,5109,without hubness correction,5,7,8,9,17
+PlantWild,one,5109,without transfer and hubness correction,5,7,9,10,17
+PlantWild,one,5109,without M4 (coverage),5,6,8,9,17
+PlantWild,one,5111,WordScout,7,12,12,12,18
+PlantWild,one,5111,without offset transfer,6,11,12,12,18
+PlantWild,one,5111,without hubness correction,7,10,12,12,18
+PlantWild,one,5111,without transfer and hubness correction,6,11,12,12,18
+PlantWild,one,5111,without M4 (coverage),6,9,11,12,18
+PlantWild,one,5113,WordScout,7,9,9,9,16
+PlantWild,one,5113,without offset transfer,6,9,9,9,16
+PlantWild,one,5113,without hubness correction,6,9,9,10,16
+PlantWild,one,5113,without transfer and hubness correction,5,9,9,9,16
+PlantWild,one,5113,without M4 (coverage),5,8,9,10,16
+PlantWild,one,5115,WordScout,7,10,11,11,19
+PlantWild,one,5115,without offset transfer,7,10,10,12,19
+PlantWild,one,5115,without hubness correction,7,10,10,11,19
+PlantWild,one,5115,without transfer and hubness correction,7,10,10,11,19
+PlantWild,one,5115,without M4 (coverage),7,10,11,12,19
+PlantWild,one,5117,WordScout,4,6,7,8,14
+PlantWild,one,5117,without offset transfer,4,6,7,8,14
+PlantWild,one,5117,without hubness correction,4,6,7,8,14
+PlantWild,one,5117,without transfer and hubness correction,4,6,7,8,14
+PlantWild,one,5117,without M4 (coverage),3,4,6,8,14
+PlantWild,one,5119,WordScout,6,10,10,10,17
+PlantWild,one,5119,without offset transfer,6,9,10,10,17
+PlantWild,one,5119,without hubness correction,6,9,10,10,17
+PlantWild,one,5119,without transfer and hubness correction,5,8,10,10,17
+PlantWild,one,5119,without M4 (coverage),5,7,9,9,17
+PlantWild,one,5121,WordScout,6,9,10,12,16
+PlantWild,one,5121,without offset transfer,4,5,10,11,16
+PlantWild,one,5121,without hubness correction,5,8,10,11,16
+PlantWild,one,5121,without transfer and hubness correction,4,6,10,11,16
+PlantWild,one,5121,without M4 (coverage),5,8,10,12,16
+PlantWild,one,5123,WordScout,5,6,7,7,16
+PlantWild,one,5123,without offset transfer,5,6,7,8,16
+PlantWild,one,5123,without hubness correction,5,6,6,6,16
+PlantWild,one,5123,without transfer and hubness correction,5,6,6,8,16
+PlantWild,one,5123,without M4 (coverage),5,5,6,7,16
+PlantWild,one,5125,WordScout,7,11,14,15,18
+PlantWild,one,5125,without offset transfer,7,12,15,15,18
+PlantWild,one,5125,without hubness correction,7,12,15,15,18
+PlantWild,one,5125,without transfer and hubness correction,7,11,12,14,18
+PlantWild,one,5125,without M4 (coverage),7,10,13,16,18
+PlantWild,one,5127,WordScout,4,7,8,8,16
+PlantWild,one,5127,without offset transfer,4,7,8,8,16
+PlantWild,one,5127,without hubness correction,4,7,8,9,16
+PlantWild,one,5127,without transfer and hubness correction,5,7,8,8,16
+PlantWild,one,5127,without M4 (coverage),4,7,9,11,16
+PlantWild,one,5129,WordScout,6,8,9,9,17
+PlantWild,one,5129,without offset transfer,6,7,8,9,17
+PlantWild,one,5129,without hubness correction,5,7,8,9,17
+PlantWild,one,5129,without transfer and hubness correction,5,7,8,9,17
+PlantWild,one,5129,without M4 (coverage),6,8,9,9,17
+PlantWild,one,5131,WordScout,4,5,7,7,16
+PlantWild,one,5131,without offset transfer,4,5,7,7,16
+PlantWild,one,5131,without hubness correction,4,5,5,5,16
+PlantWild,one,5131,without transfer and hubness correction,4,5,5,6,16
+PlantWild,one,5131,without M4 (coverage),5,5,5,5,16
+PlantWild,one,5133,WordScout,6,6,7,8,18
+PlantWild,one,5133,without offset transfer,7,7,8,8,18
+PlantWild,one,5133,without hubness correction,6,7,8,8,18
+PlantWild,one,5133,without transfer and hubness correction,7,8,8,8,18
+PlantWild,one,5133,without M4 (coverage),6,8,9,9,18
+PlantWild,one,5135,WordScout,4,6,7,7,16
+PlantWild,one,5135,without offset transfer,4,6,7,7,16
+PlantWild,one,5135,without hubness correction,4,5,6,7,16
+PlantWild,one,5135,without transfer and hubness correction,4,6,7,7,16
+PlantWild,one,5135,without M4 (coverage),3,5,6,7,16
+PlantWild,one,5137,WordScout,6,9,12,12,16
+PlantWild,one,5137,without offset transfer,5,8,11,12,16
+PlantWild,one,5137,without hubness correction,6,8,10,13,16
+PlantWild,one,5137,without transfer and hubness correction,5,6,9,11,16
+PlantWild,one,5137,without M4 (coverage),6,7,8,10,16
+PlantWild,one,5139,WordScout,5,5,5,5,15
+PlantWild,one,5139,without offset transfer,5,5,5,5,15
+PlantWild,one,5139,without hubness correction,5,5,5,5,15
+PlantWild,one,5139,without transfer and hubness correction,5,5,5,5,15
+PlantWild,one,5139,without M4 (coverage),4,5,5,6,15
+PlantWild,absent,5100,WordScout,2,4,5,6,7
+PlantWild,absent,5100,without offset transfer,3,4,5,6,7
+PlantWild,absent,5100,without hubness correction,3,4,6,6,7
+PlantWild,absent,5100,without transfer and hubness correction,3,4,5,6,7
+PlantWild,absent,5100,without M4 (coverage),2,3,5,6,7
+PlantWild,absent,5102,WordScout,3,5,5,6,8
+PlantWild,absent,5102,without offset transfer,5,5,5,5,8
+PlantWild,absent,5102,without hubness correction,3,6,6,6,8
+PlantWild,absent,5102,without transfer and hubness correction,4,5,5,5,8
+PlantWild,absent,5102,without M4 (coverage),2,3,5,5,8
+PlantWild,absent,5104,WordScout,6,6,7,7,9
+PlantWild,absent,5104,without offset transfer,6,6,7,7,9
+PlantWild,absent,5104,without hubness correction,6,6,6,7,9
+PlantWild,absent,5104,without transfer and hubness correction,6,6,7,7,9
+PlantWild,absent,5104,without M4 (coverage),5,6,6,7,9
+PlantWild,absent,5106,WordScout,5,7,7,8,9
+PlantWild,absent,5106,without offset transfer,5,7,7,7,9
+PlantWild,absent,5106,without hubness correction,5,7,8,8,9
+PlantWild,absent,5106,without transfer and hubness correction,5,7,7,7,9
+PlantWild,absent,5106,without M4 (coverage),4,5,7,8,9
+PlantWild,absent,5108,WordScout,4,5,5,6,9
+PlantWild,absent,5108,without offset transfer,4,4,5,5,9
+PlantWild,absent,5108,without hubness correction,5,5,5,6,9
+PlantWild,absent,5108,without transfer and hubness correction,5,6,6,6,9
+PlantWild,absent,5108,without M4 (coverage),2,4,5,5,9
+PlantWild,absent,5110,WordScout,5,5,6,6,9
+PlantWild,absent,5110,without offset transfer,4,5,5,6,9
+PlantWild,absent,5110,without hubness correction,3,5,5,5,9
+PlantWild,absent,5110,without transfer and hubness correction,3,5,5,5,9
+PlantWild,absent,5110,without M4 (coverage),4,5,5,6,9
+PlantWild,absent,5112,WordScout,6,7,9,9,9
+PlantWild,absent,5112,without offset transfer,6,7,8,9,9
+PlantWild,absent,5112,without hubness correction,6,7,7,8,9
+PlantWild,absent,5112,without transfer and hubness correction,6,8,8,8,9
+PlantWild,absent,5112,without M4 (coverage),4,7,7,8,9
+PlantWild,absent,5114,WordScout,2,5,6,6,9
+PlantWild,absent,5114,without offset transfer,1,4,6,6,9
+PlantWild,absent,5114,without hubness correction,2,4,5,6,9
+PlantWild,absent,5114,without transfer and hubness correction,1,4,5,6,9
+PlantWild,absent,5114,without M4 (coverage),2,4,4,6,9
+PlantWild,absent,5116,WordScout,5,5,6,7,10
+PlantWild,absent,5116,without offset transfer,4,5,6,6,10
+PlantWild,absent,5116,without hubness correction,5,5,5,5,10
+PlantWild,absent,5116,without transfer and hubness correction,4,4,6,7,10
+PlantWild,absent,5116,without M4 (coverage),5,5,6,7,10
+PlantWild,absent,5118,WordScout,5,7,8,8,9
+PlantWild,absent,5118,without offset transfer,4,6,8,8,9
+PlantWild,absent,5118,without hubness correction,4,7,7,7,9
+PlantWild,absent,5118,without transfer and hubness correction,3,7,7,7,9
+PlantWild,absent,5118,without M4 (coverage),4,5,7,7,9
+PlantWild,absent,5120,WordScout,5,6,6,6,9
+PlantWild,absent,5120,without offset transfer,6,6,6,6,9
+PlantWild,absent,5120,without hubness correction,5,6,6,6,9
+PlantWild,absent,5120,without transfer and hubness correction,5,6,6,6,9
+PlantWild,absent,5120,without M4 (coverage),3,6,6,6,9
+PlantWild,absent,5122,WordScout,5,6,7,7,7
+PlantWild,absent,5122,without offset transfer,4,6,6,6,7
+PlantWild,absent,5122,without hubness correction,4,5,7,7,7
+PlantWild,absent,5122,without transfer and hubness correction,4,5,5,6,7
+PlantWild,absent,5122,without M4 (coverage),3,5,5,7,7
+PlantWild,absent,5124,WordScout,5,6,7,7,9
+PlantWild,absent,5124,without offset transfer,4,6,7,7,9
+PlantWild,absent,5124,without hubness correction,4,6,7,7,9
+PlantWild,absent,5124,without transfer and hubness correction,4,5,6,6,9
+PlantWild,absent,5124,without M4 (coverage),3,5,6,6,9
+PlantWild,absent,5126,WordScout,3,5,6,6,9
+PlantWild,absent,5126,without offset transfer,3,4,5,6,9
+PlantWild,absent,5126,without hubness correction,3,4,4,5,9
+PlantWild,absent,5126,without transfer and hubness correction,3,3,4,4,9
+PlantWild,absent,5126,without M4 (coverage),3,3,3,4,9
+PlantWild,absent,5128,WordScout,3,4,4,4,7
+PlantWild,absent,5128,without offset transfer,3,4,4,4,7
+PlantWild,absent,5128,without hubness correction,3,4,4,4,7
+PlantWild,absent,5128,without transfer and hubness correction,3,4,4,4,7
+PlantWild,absent,5128,without M4 (coverage),3,4,4,4,7
+PlantWild,absent,5130,WordScout,6,7,7,7,9
+PlantWild,absent,5130,without offset transfer,4,6,7,7,9
+PlantWild,absent,5130,without hubness correction,5,7,7,7,9
+PlantWild,absent,5130,without transfer and hubness correction,5,7,7,7,9
+PlantWild,absent,5130,without M4 (coverage),4,6,6,7,9
+PlantWild,absent,5132,WordScout,5,6,6,6,9
+PlantWild,absent,5132,without offset transfer,3,5,5,5,9
+PlantWild,absent,5132,without hubness correction,5,6,6,6,9
+PlantWild,absent,5132,without transfer and hubness correction,3,5,6,6,9
+PlantWild,absent,5132,without M4 (coverage),3,4,6,6,9
+PlantWild,absent,5134,WordScout,5,8,9,9,9
+PlantWild,absent,5134,without offset transfer,5,6,8,9,9
+PlantWild,absent,5134,without hubness correction,5,7,9,9,9
+PlantWild,absent,5134,without transfer and hubness correction,4,7,8,8,9
+PlantWild,absent,5134,without M4 (coverage),3,5,6,8,9
+PlantWild,absent,5136,WordScout,3,5,5,5,9
+PlantWild,absent,5136,without offset transfer,3,4,5,5,9
+PlantWild,absent,5136,without hubness correction,3,5,5,5,9
+PlantWild,absent,5136,without transfer and hubness correction,2,5,5,5,9
+PlantWild,absent,5136,without M4 (coverage),4,4,5,5,9
+PlantWild,absent,5138,WordScout,5,5,6,6,8
+PlantWild,absent,5138,without offset transfer,5,6,6,6,8
+PlantWild,absent,5138,without hubness correction,5,5,6,6,8
+PlantWild,absent,5138,without transfer and hubness correction,4,6,6,6,8
+PlantWild,absent,5138,without M4 (coverage),2,5,6,6,8
+PlantWild,absent,5101,WordScout,5,6,6,6,9
+PlantWild,absent,5101,without offset transfer,4,5,7,7,9
+PlantWild,absent,5101,without hubness correction,4,5,7,7,9
+PlantWild,absent,5101,without transfer and hubness correction,4,5,6,7,9
+PlantWild,absent,5101,without M4 (coverage),4,4,5,7,9
+PlantWild,absent,5103,WordScout,5,5,6,6,9
+PlantWild,absent,5103,without offset transfer,4,5,6,6,9
+PlantWild,absent,5103,without hubness correction,4,5,5,5,9
+PlantWild,absent,5103,without transfer and hubness correction,4,5,5,5,9
+PlantWild,absent,5103,without M4 (coverage),5,6,6,6,9
+PlantWild,absent,5105,WordScout,4,5,6,8,9
+PlantWild,absent,5105,without offset transfer,4,5,5,6,9
+PlantWild,absent,5105,without hubness correction,4,5,5,7,9
+PlantWild,absent,5105,without transfer and hubness correction,4,5,5,6,9
+PlantWild,absent,5105,without M4 (coverage),3,5,6,6,9
+PlantWild,absent,5107,WordScout,4,5,5,6,9
+PlantWild,absent,5107,without offset transfer,4,5,6,6,9
+PlantWild,absent,5107,without hubness correction,4,5,5,6,9
+PlantWild,absent,5107,without transfer and hubness correction,4,5,5,6,9
+PlantWild,absent,5107,without M4 (coverage),3,4,5,6,9
+PlantWild,absent,5109,WordScout,5,6,7,8,9
+PlantWild,absent,5109,without offset transfer,5,6,7,7,9
+PlantWild,absent,5109,without hubness correction,5,6,7,8,9
+PlantWild,absent,5109,without transfer and hubness correction,5,5,7,7,9
+PlantWild,absent,5109,without M4 (coverage),4,5,7,8,9
+PlantWild,absent,5111,WordScout,4,6,7,7,9
+PlantWild,absent,5111,without offset transfer,4,6,6,7,9
+PlantWild,absent,5111,without hubness correction,4,5,6,6,9
+PlantWild,absent,5111,without transfer and hubness correction,4,5,6,6,9
+PlantWild,absent,5111,without M4 (coverage),4,5,6,6,9
+PlantWild,absent,5113,WordScout,5,6,6,6,8
+PlantWild,absent,5113,without offset transfer,5,6,6,6,8
+PlantWild,absent,5113,without hubness correction,5,6,6,6,8
+PlantWild,absent,5113,without transfer and hubness correction,4,6,6,6,8
+PlantWild,absent,5113,without M4 (coverage),5,6,6,6,8
+PlantWild,absent,5115,WordScout,4,4,4,4,9
+PlantWild,absent,5115,without offset transfer,4,4,4,5,9
+PlantWild,absent,5115,without hubness correction,4,4,4,5,9
+PlantWild,absent,5115,without transfer and hubness correction,4,4,4,5,9
+PlantWild,absent,5115,without M4 (coverage),4,5,5,5,9
+PlantWild,absent,5117,WordScout,3,5,5,6,7
+PlantWild,absent,5117,without offset transfer,3,3,5,6,7
+PlantWild,absent,5117,without hubness correction,3,5,5,6,7
+PlantWild,absent,5117,without transfer and hubness correction,3,4,6,6,7
+PlantWild,absent,5117,without M4 (coverage),2,2,4,6,7
+PlantWild,absent,5119,WordScout,4,5,5,6,9
+PlantWild,absent,5119,without offset transfer,4,5,6,6,9
+PlantWild,absent,5119,without hubness correction,4,5,5,5,9
+PlantWild,absent,5119,without transfer and hubness correction,3,5,5,6,9
+PlantWild,absent,5119,without M4 (coverage),3,5,5,5,9
+PlantWild,absent,5121,WordScout,3,4,4,4,8
+PlantWild,absent,5121,without offset transfer,2,2,4,4,8
+PlantWild,absent,5121,without hubness correction,4,4,4,5,8
+PlantWild,absent,5121,without transfer and hubness correction,2,3,4,5,8
+PlantWild,absent,5121,without M4 (coverage),2,4,4,4,8
+PlantWild,absent,5123,WordScout,2,3,3,4,8
+PlantWild,absent,5123,without offset transfer,2,3,3,4,8
+PlantWild,absent,5123,without hubness correction,2,2,3,3,8
+PlantWild,absent,5123,without transfer and hubness correction,2,2,2,3,8
+PlantWild,absent,5123,without M4 (coverage),2,2,3,3,8
+PlantWild,absent,5125,WordScout,5,6,8,8,9
+PlantWild,absent,5125,without offset transfer,4,7,7,7,9
+PlantWild,absent,5125,without hubness correction,4,5,7,7,9
+PlantWild,absent,5125,without transfer and hubness correction,4,6,7,8,9
+PlantWild,absent,5125,without M4 (coverage),4,5,7,8,9
+PlantWild,absent,5127,WordScout,4,5,6,6,8
+PlantWild,absent,5127,without offset transfer,4,4,5,5,8
+PlantWild,absent,5127,without hubness correction,4,5,5,6,8
+PlantWild,absent,5127,without transfer and hubness correction,4,5,5,5,8
+PlantWild,absent,5127,without M4 (coverage),3,4,5,5,8
+PlantWild,absent,5129,WordScout,4,4,6,6,9
+PlantWild,absent,5129,without offset transfer,4,4,6,6,9
+PlantWild,absent,5129,without hubness correction,4,4,6,6,9
+PlantWild,absent,5129,without transfer and hubness correction,4,5,6,6,9
+PlantWild,absent,5129,without M4 (coverage),4,5,6,6,9
+PlantWild,absent,5131,WordScout,5,6,7,7,8
+PlantWild,absent,5131,without offset transfer,5,6,7,7,8
+PlantWild,absent,5131,without hubness correction,5,6,6,6,8
+PlantWild,absent,5131,without transfer and hubness correction,5,6,6,6,8
+PlantWild,absent,5131,without M4 (coverage),5,5,5,6,8
+PlantWild,absent,5133,WordScout,4,4,4,6,9
+PlantWild,absent,5133,without offset transfer,4,4,5,6,9
+PlantWild,absent,5133,without hubness correction,4,4,5,6,9
+PlantWild,absent,5133,without transfer and hubness correction,4,4,5,6,9
+PlantWild,absent,5133,without M4 (coverage),4,4,4,4,9
+PlantWild,absent,5135,WordScout,3,4,5,5,8
+PlantWild,absent,5135,without offset transfer,3,5,5,5,8
+PlantWild,absent,5135,without hubness correction,4,4,4,4,8
+PlantWild,absent,5135,without transfer and hubness correction,3,4,5,5,8
+PlantWild,absent,5135,without M4 (coverage),2,3,4,5,8
+PlantWild,absent,5137,WordScout,5,5,6,6,8
+PlantWild,absent,5137,without offset transfer,4,5,5,5,8
+PlantWild,absent,5137,without hubness correction,4,6,6,6,8
+PlantWild,absent,5137,without transfer and hubness correction,4,5,5,5,8
+PlantWild,absent,5137,without M4 (coverage),5,5,5,6,8
+PlantWild,absent,5139,WordScout,3,3,3,4,7
+PlantWild,absent,5139,without offset transfer,2,3,3,4,7
+PlantWild,absent,5139,without hubness correction,2,3,3,3,7
+PlantWild,absent,5139,without transfer and hubness correction,2,3,3,3,7
+PlantWild,absent,5139,without M4 (coverage),2,3,4,4,7
+PlantDoc,four,5200,WordScout,6,11,11,11,15
+PlantDoc,four,5200,without offset transfer,5,10,11,11,15
+PlantDoc,four,5200,without hubness correction,6,10,11,11,15
+PlantDoc,four,5200,without transfer and hubness correction,5,10,10,10,15
+PlantDoc,four,5200,without M4 (coverage),3,7,9,11,15
+PlantDoc,four,5202,WordScout,6,11,11,11,14
+PlantDoc,four,5202,without offset transfer,6,10,11,11,14
+PlantDoc,four,5202,without hubness correction,6,9,11,11,14
+PlantDoc,four,5202,without transfer and hubness correction,6,9,10,10,14
+PlantDoc,four,5202,without M4 (coverage),3,6,9,11,14
+PlantDoc,four,5204,WordScout,6,11,12,14,14
+PlantDoc,four,5204,without offset transfer,7,10,12,13,14
+PlantDoc,four,5204,without hubness correction,6,10,10,13,14
+PlantDoc,four,5204,without transfer and hubness correction,7,10,11,12,14
+PlantDoc,four,5204,without M4 (coverage),4,8,10,12,14
+PlantDoc,four,5206,WordScout,7,11,13,13,15
+PlantDoc,four,5206,without offset transfer,7,12,12,13,15
+PlantDoc,four,5206,without hubness correction,7,11,12,12,15
+PlantDoc,four,5206,without transfer and hubness correction,7,10,12,12,15
+PlantDoc,four,5206,without M4 (coverage),5,9,12,12,15
+PlantDoc,four,5208,WordScout,7,11,11,11,15
+PlantDoc,four,5208,without offset transfer,7,11,11,12,15
+PlantDoc,four,5208,without hubness correction,7,11,11,11,15
+PlantDoc,four,5208,without transfer and hubness correction,7,10,11,11,15
+PlantDoc,four,5208,without M4 (coverage),4,8,11,11,15
+PlantDoc,four,5210,WordScout,7,12,13,13,15
+PlantDoc,four,5210,without offset transfer,7,11,13,13,15
+PlantDoc,four,5210,without hubness correction,7,11,13,13,15
+PlantDoc,four,5210,without transfer and hubness correction,7,11,13,13,15
+PlantDoc,four,5210,without M4 (coverage),5,8,11,14,15
+PlantDoc,four,5212,WordScout,7,10,13,14,17
+PlantDoc,four,5212,without offset transfer,6,11,14,14,17
+PlantDoc,four,5212,without hubness correction,7,11,13,14,17
+PlantDoc,four,5212,without transfer and hubness correction,6,10,13,15,17
+PlantDoc,four,5212,without M4 (coverage),5,9,11,13,17
+PlantDoc,four,5214,WordScout,6,7,8,10,12
+PlantDoc,four,5214,without offset transfer,6,9,10,10,12
+PlantDoc,four,5214,without hubness correction,6,9,9,10,12
+PlantDoc,four,5214,without transfer and hubness correction,6,9,10,10,12
+PlantDoc,four,5214,without M4 (coverage),4,7,8,10,12
+PlantDoc,four,5216,WordScout,7,10,11,11,14
+PlantDoc,four,5216,without offset transfer,7,11,11,12,14
+PlantDoc,four,5216,without hubness correction,7,10,10,11,14
+PlantDoc,four,5216,without transfer and hubness correction,7,10,11,12,14
+PlantDoc,four,5216,without M4 (coverage),5,8,10,11,14
+PlantDoc,four,5218,WordScout,6,12,15,15,17
+PlantDoc,four,5218,without offset transfer,6,12,15,15,17
+PlantDoc,four,5218,without hubness correction,6,12,15,15,17
+PlantDoc,four,5218,without transfer and hubness correction,6,12,15,15,17
+PlantDoc,four,5218,without M4 (coverage),4,9,11,14,17
+PlantDoc,four,5220,WordScout,7,9,9,12,13
+PlantDoc,four,5220,without offset transfer,6,8,10,13,13
+PlantDoc,four,5220,without hubness correction,7,9,9,11,13
+PlantDoc,four,5220,without transfer and hubness correction,6,9,11,13,13
+PlantDoc,four,5220,without M4 (coverage),3,5,8,10,13
+PlantDoc,four,5222,WordScout,7,9,11,11,13
+PlantDoc,four,5222,without offset transfer,6,8,11,11,13
+PlantDoc,four,5222,without hubness correction,6,8,10,11,13
+PlantDoc,four,5222,without transfer and hubness correction,6,8,10,11,13
+PlantDoc,four,5222,without M4 (coverage),4,8,10,10,13
+PlantDoc,four,5224,WordScout,7,10,10,10,14
+PlantDoc,four,5224,without offset transfer,7,9,10,10,14
+PlantDoc,four,5224,without hubness correction,7,9,10,10,14
+PlantDoc,four,5224,without transfer and hubness correction,7,9,10,10,14
+PlantDoc,four,5224,without M4 (coverage),4,7,8,9,14
+PlantDoc,four,5226,WordScout,7,11,13,13,16
+PlantDoc,four,5226,without offset transfer,7,12,13,14,16
+PlantDoc,four,5226,without hubness correction,7,11,12,12,16
+PlantDoc,four,5226,without transfer and hubness correction,7,11,11,12,16
+PlantDoc,four,5226,without M4 (coverage),3,7,10,12,16
+PlantDoc,four,5228,WordScout,7,9,9,10,13
+PlantDoc,four,5228,without offset transfer,7,10,12,12,13
+PlantDoc,four,5228,without hubness correction,6,9,9,11,13
+PlantDoc,four,5228,without transfer and hubness correction,6,9,12,12,13
+PlantDoc,four,5228,without M4 (coverage),2,6,8,11,13
+PlantDoc,four,5230,WordScout,7,10,10,11,15
+PlantDoc,four,5230,without offset transfer,7,10,11,12,15
+PlantDoc,four,5230,without hubness correction,7,10,11,11,15
+PlantDoc,four,5230,without transfer and hubness correction,7,9,11,12,15
+PlantDoc,four,5230,without M4 (coverage),4,7,9,10,15
+PlantDoc,four,5232,WordScout,6,8,11,12,13
+PlantDoc,four,5232,without offset transfer,6,8,11,12,13
+PlantDoc,four,5232,without hubness correction,6,8,10,12,13
+PlantDoc,four,5232,without transfer and hubness correction,6,8,9,11,13
+PlantDoc,four,5232,without M4 (coverage),3,6,8,10,13
+PlantDoc,four,5234,WordScout,7,9,10,12,14
+PlantDoc,four,5234,without offset transfer,7,10,11,11,14
+PlantDoc,four,5234,without hubness correction,7,10,11,12,14
+PlantDoc,four,5234,without transfer and hubness correction,7,10,11,12,14
+PlantDoc,four,5234,without M4 (coverage),4,8,10,11,14
+PlantDoc,four,5236,WordScout,7,10,12,14,14
+PlantDoc,four,5236,without offset transfer,7,10,12,13,14
+PlantDoc,four,5236,without hubness correction,6,10,12,13,14
+PlantDoc,four,5236,without transfer and hubness correction,7,10,12,13,14
+PlantDoc,four,5236,without M4 (coverage),3,8,10,12,14
+PlantDoc,four,5238,WordScout,6,10,11,11,15
+PlantDoc,four,5238,without offset transfer,6,10,11,12,15
+PlantDoc,four,5238,without hubness correction,6,10,11,11,15
+PlantDoc,four,5238,without transfer and hubness correction,6,10,10,10,15
+PlantDoc,four,5238,without M4 (coverage),4,7,9,9,15
+PlantDoc,four,5201,WordScout,7,11,11,11,15
+PlantDoc,four,5201,without offset transfer,6,10,12,13,15
+PlantDoc,four,5201,without hubness correction,6,11,11,11,15
+PlantDoc,four,5201,without transfer and hubness correction,6,11,12,12,15
+PlantDoc,four,5201,without M4 (coverage),3,7,11,11,15
+PlantDoc,four,5203,WordScout,7,10,11,14,14
+PlantDoc,four,5203,without offset transfer,7,8,9,12,14
+PlantDoc,four,5203,without hubness correction,7,8,10,11,14
+PlantDoc,four,5203,without transfer and hubness correction,7,7,7,10,14
+PlantDoc,four,5203,without M4 (coverage),3,7,9,11,14
+PlantDoc,four,5205,WordScout,7,12,15,16,17
+PlantDoc,four,5205,without offset transfer,6,11,15,16,17
+PlantDoc,four,5205,without hubness correction,7,12,14,15,17
+PlantDoc,four,5205,without transfer and hubness correction,7,11,15,16,17
+PlantDoc,four,5205,without M4 (coverage),4,7,11,14,17
+PlantDoc,four,5207,WordScout,7,10,13,13,13
+PlantDoc,four,5207,without offset transfer,7,10,12,12,13
+PlantDoc,four,5207,without hubness correction,7,9,12,13,13
+PlantDoc,four,5207,without transfer and hubness correction,7,10,12,12,13
+PlantDoc,four,5207,without M4 (coverage),4,6,9,12,13
+PlantDoc,four,5209,WordScout,6,11,13,16,16
+PlantDoc,four,5209,without offset transfer,6,9,10,13,16
+PlantDoc,four,5209,without hubness correction,7,10,12,14,16
+PlantDoc,four,5209,without transfer and hubness correction,7,9,10,12,16
+PlantDoc,four,5209,without M4 (coverage),4,7,9,12,16
+PlantDoc,four,5211,WordScout,6,7,9,11,13
+PlantDoc,four,5211,without offset transfer,6,8,10,11,13
+PlantDoc,four,5211,without hubness correction,6,8,9,11,13
+PlantDoc,four,5211,without transfer and hubness correction,6,8,9,11,13
+PlantDoc,four,5211,without M4 (coverage),2,6,8,9,13
+PlantDoc,four,5213,WordScout,6,7,9,12,12
+PlantDoc,four,5213,without offset transfer,6,7,8,10,12
+PlantDoc,four,5213,without hubness correction,6,9,11,11,12
+PlantDoc,four,5213,without transfer and hubness correction,6,7,8,9,12
+PlantDoc,four,5213,without M4 (coverage),3,5,7,8,12
+PlantDoc,four,5215,WordScout,7,13,14,14,15
+PlantDoc,four,5215,without offset transfer,7,11,13,14,15
+PlantDoc,four,5215,without hubness correction,7,11,13,13,15
+PlantDoc,four,5215,without transfer and hubness correction,7,11,13,14,15
+PlantDoc,four,5215,without M4 (coverage),4,8,10,13,15
+PlantDoc,four,5217,WordScout,7,10,11,12,14
+PlantDoc,four,5217,without offset transfer,6,9,10,11,14
+PlantDoc,four,5217,without hubness correction,6,11,11,13,14
+PlantDoc,four,5217,without transfer and hubness correction,6,9,11,12,14
+PlantDoc,four,5217,without M4 (coverage),4,7,12,13,14
+PlantDoc,four,5219,WordScout,7,10,11,12,16
+PlantDoc,four,5219,without offset transfer,7,10,11,13,16
+PlantDoc,four,5219,without hubness correction,7,10,11,12,16
+PlantDoc,four,5219,without transfer and hubness correction,7,10,12,12,16
+PlantDoc,four,5219,without M4 (coverage),5,8,10,10,16
+PlantDoc,four,5221,WordScout,7,8,12,13,15
+PlantDoc,four,5221,without offset transfer,7,10,13,13,15
+PlantDoc,four,5221,without hubness correction,7,8,13,13,15
+PlantDoc,four,5221,without transfer and hubness correction,7,8,12,14,15
+PlantDoc,four,5221,without M4 (coverage),4,8,8,10,15
+PlantDoc,four,5223,WordScout,7,11,13,14,14
+PlantDoc,four,5223,without offset transfer,6,11,12,13,14
+PlantDoc,four,5223,without hubness correction,7,11,14,14,14
+PlantDoc,four,5223,without transfer and hubness correction,6,10,12,12,14
+PlantDoc,four,5223,without M4 (coverage),3,7,9,11,14
+PlantDoc,four,5225,WordScout,7,11,13,14,16
+PlantDoc,four,5225,without offset transfer,7,11,13,14,16
+PlantDoc,four,5225,without hubness correction,7,11,12,13,16
+PlantDoc,four,5225,without transfer and hubness correction,7,12,13,14,16
+PlantDoc,four,5225,without M4 (coverage),4,8,11,12,16
+PlantDoc,four,5227,WordScout,7,9,10,10,13
+PlantDoc,four,5227,without offset transfer,7,9,9,10,13
+PlantDoc,four,5227,without hubness correction,7,9,10,10,13
+PlantDoc,four,5227,without transfer and hubness correction,7,9,9,11,13
+PlantDoc,four,5227,without M4 (coverage),4,7,8,10,13
+PlantDoc,four,5229,WordScout,6,10,13,14,15
+PlantDoc,four,5229,without offset transfer,6,10,14,14,15
+PlantDoc,four,5229,without hubness correction,6,10,13,14,15
+PlantDoc,four,5229,without transfer and hubness correction,6,10,13,14,15
+PlantDoc,four,5229,without M4 (coverage),4,8,10,12,15
+PlantDoc,four,5231,WordScout,7,12,12,12,13
+PlantDoc,four,5231,without offset transfer,6,10,12,12,13
+PlantDoc,four,5231,without hubness correction,6,10,12,13,13
+PlantDoc,four,5231,without transfer and hubness correction,6,10,11,12,13
+PlantDoc,four,5231,without M4 (coverage),5,7,9,10,13
+PlantDoc,four,5233,WordScout,6,11,13,14,16
+PlantDoc,four,5233,without offset transfer,7,13,14,14,16
+PlantDoc,four,5233,without hubness correction,6,11,13,14,16
+PlantDoc,four,5233,without transfer and hubness correction,7,12,13,14,16
+PlantDoc,four,5233,without M4 (coverage),3,7,11,13,16
+PlantDoc,four,5235,WordScout,7,11,11,12,15
+PlantDoc,four,5235,without offset transfer,7,10,11,11,15
+PlantDoc,four,5235,without hubness correction,7,11,11,11,15
+PlantDoc,four,5235,without transfer and hubness correction,7,10,10,10,15
+PlantDoc,four,5235,without M4 (coverage),5,8,11,11,15
+PlantDoc,four,5237,WordScout,7,12,14,14,16
+PlantDoc,four,5237,without offset transfer,7,12,13,14,16
+PlantDoc,four,5237,without hubness correction,7,11,12,12,16
+PlantDoc,four,5237,without transfer and hubness correction,7,11,12,12,16
+PlantDoc,four,5237,without M4 (coverage),5,8,11,12,16
+PlantDoc,four,5239,WordScout,7,11,13,14,15
+PlantDoc,four,5239,without offset transfer,7,11,13,14,15
+PlantDoc,four,5239,without hubness correction,7,11,14,14,15
+PlantDoc,four,5239,without transfer and hubness correction,7,11,14,14,15
+PlantDoc,four,5239,without M4 (coverage),3,7,10,13,15
+PlantDoc,one,5200,WordScout,4,9,9,10,15
+PlantDoc,one,5200,without offset transfer,5,9,9,9,15
+PlantDoc,one,5200,without hubness correction,6,9,9,9,15
+PlantDoc,one,5200,without transfer and hubness correction,5,9,9,9,15
+PlantDoc,one,5200,without M4 (coverage),5,8,9,9,15
+PlantDoc,one,5202,WordScout,5,9,9,9,14
+PlantDoc,one,5202,without offset transfer,5,9,9,9,14
+PlantDoc,one,5202,without hubness correction,6,9,9,9,14
+PlantDoc,one,5202,without transfer and hubness correction,6,9,9,9,14
+PlantDoc,one,5202,without M4 (coverage),5,7,9,9,14
+PlantDoc,one,5204,WordScout,6,11,12,12,14
+PlantDoc,one,5204,without offset transfer,7,11,12,13,14
+PlantDoc,one,5204,without hubness correction,6,10,11,12,14
+PlantDoc,one,5204,without transfer and hubness correction,7,10,11,12,14
+PlantDoc,one,5204,without M4 (coverage),5,11,11,12,14
+PlantDoc,one,5206,WordScout,5,8,9,9,15
+PlantDoc,one,5206,without offset transfer,7,9,9,9,15
+PlantDoc,one,5206,without hubness correction,6,9,9,9,15
+PlantDoc,one,5206,without transfer and hubness correction,6,8,9,9,15
+PlantDoc,one,5206,without M4 (coverage),6,9,9,9,15
+PlantDoc,one,5208,WordScout,7,9,11,11,15
+PlantDoc,one,5208,without offset transfer,7,9,10,11,15
+PlantDoc,one,5208,without hubness correction,7,10,11,11,15
+PlantDoc,one,5208,without transfer and hubness correction,7,9,11,11,15
+PlantDoc,one,5208,without M4 (coverage),7,9,9,9,15
+PlantDoc,one,5210,WordScout,6,9,9,9,15
+PlantDoc,one,5210,without offset transfer,6,9,9,9,15
+PlantDoc,one,5210,without hubness correction,6,9,9,9,15
+PlantDoc,one,5210,without transfer and hubness correction,6,9,9,9,15
+PlantDoc,one,5210,without M4 (coverage),5,8,8,9,15
+PlantDoc,one,5212,WordScout,6,9,10,10,17
+PlantDoc,one,5212,without offset transfer,6,9,10,11,17
+PlantDoc,one,5212,without hubness correction,6,7,9,10,17
+PlantDoc,one,5212,without transfer and hubness correction,6,8,9,9,17
+PlantDoc,one,5212,without M4 (coverage),7,8,9,9,17
+PlantDoc,one,5214,WordScout,3,5,7,8,12
+PlantDoc,one,5214,without offset transfer,3,6,7,8,12
+PlantDoc,one,5214,without hubness correction,3,5,6,7,12
+PlantDoc,one,5214,without transfer and hubness correction,4,7,7,7,12
+PlantDoc,one,5214,without M4 (coverage),4,6,6,7,12
+PlantDoc,one,5216,WordScout,6,9,9,9,14
+PlantDoc,one,5216,without offset transfer,6,10,10,10,14
+PlantDoc,one,5216,without hubness correction,5,8,9,9,14
+PlantDoc,one,5216,without transfer and hubness correction,5,8,9,9,14
+PlantDoc,one,5216,without M4 (coverage),5,8,8,8,14
+PlantDoc,one,5218,WordScout,6,10,11,11,17
+PlantDoc,one,5218,without offset transfer,6,10,11,11,17
+PlantDoc,one,5218,without hubness correction,6,10,10,11,17
+PlantDoc,one,5218,without transfer and hubness correction,6,10,10,11,17
+PlantDoc,one,5218,without M4 (coverage),5,8,10,11,17
+PlantDoc,one,5220,WordScout,6,8,8,8,13
+PlantDoc,one,5220,without offset transfer,6,8,9,9,13
+PlantDoc,one,5220,without hubness correction,6,8,8,9,13
+PlantDoc,one,5220,without transfer and hubness correction,6,7,8,9,13
+PlantDoc,one,5220,without M4 (coverage),6,8,8,9,13
+PlantDoc,one,5222,WordScout,6,7,8,8,13
+PlantDoc,one,5222,without offset transfer,6,7,8,8,13
+PlantDoc,one,5222,without hubness correction,6,7,7,7,13
+PlantDoc,one,5222,without transfer and hubness correction,6,7,7,7,13
+PlantDoc,one,5222,without M4 (coverage),5,6,6,8,13
+PlantDoc,one,5224,WordScout,7,8,9,9,14
+PlantDoc,one,5224,without offset transfer,7,8,9,9,14
+PlantDoc,one,5224,without hubness correction,7,8,9,9,14
+PlantDoc,one,5224,without transfer and hubness correction,7,8,8,9,14
+PlantDoc,one,5224,without M4 (coverage),5,8,8,8,14
+PlantDoc,one,5226,WordScout,7,9,10,10,16
+PlantDoc,one,5226,without offset transfer,7,8,10,10,16
+PlantDoc,one,5226,without hubness correction,7,9,10,10,16
+PlantDoc,one,5226,without transfer and hubness correction,7,9,10,10,16
+PlantDoc,one,5226,without M4 (coverage),7,9,10,10,16
+PlantDoc,one,5228,WordScout,4,6,7,9,13
+PlantDoc,one,5228,without offset transfer,4,6,8,9,13
+PlantDoc,one,5228,without hubness correction,4,6,7,9,13
+PlantDoc,one,5228,without transfer and hubness correction,4,5,6,9,13
+PlantDoc,one,5228,without M4 (coverage),4,4,8,10,13
+PlantDoc,one,5230,WordScout,5,5,7,8,15
+PlantDoc,one,5230,without offset transfer,5,6,7,7,15
+PlantDoc,one,5230,without hubness correction,5,6,6,8,15
+PlantDoc,one,5230,without transfer and hubness correction,5,6,6,8,15
+PlantDoc,one,5230,without M4 (coverage),5,7,8,8,15
+PlantDoc,one,5232,WordScout,4,4,7,7,13
+PlantDoc,one,5232,without offset transfer,4,5,7,7,13
+PlantDoc,one,5232,without hubness correction,4,4,6,6,13
+PlantDoc,one,5232,without transfer and hubness correction,4,5,6,6,13
+PlantDoc,one,5232,without M4 (coverage),4,4,4,6,13
+PlantDoc,one,5234,WordScout,6,6,7,9,14
+PlantDoc,one,5234,without offset transfer,6,6,8,8,14
+PlantDoc,one,5234,without hubness correction,6,6,7,8,14
+PlantDoc,one,5234,without transfer and hubness correction,6,6,7,7,14
+PlantDoc,one,5234,without M4 (coverage),6,7,8,8,14
+PlantDoc,one,5236,WordScout,5,8,8,9,14
+PlantDoc,one,5236,without offset transfer,5,9,10,10,14
+PlantDoc,one,5236,without hubness correction,5,7,8,8,14
+PlantDoc,one,5236,without transfer and hubness correction,5,8,8,9,14
+PlantDoc,one,5236,without M4 (coverage),3,6,8,8,14
+PlantDoc,one,5238,WordScout,5,8,10,10,15
+PlantDoc,one,5238,without offset transfer,5,9,10,10,15
+PlantDoc,one,5238,without hubness correction,5,7,9,10,15
+PlantDoc,one,5238,without transfer and hubness correction,5,8,10,10,15
+PlantDoc,one,5238,without M4 (coverage),5,6,8,9,15
+PlantDoc,one,5201,WordScout,5,6,9,10,15
+PlantDoc,one,5201,without offset transfer,5,7,8,9,15
+PlantDoc,one,5201,without hubness correction,5,7,9,9,15
+PlantDoc,one,5201,without transfer and hubness correction,5,7,8,9,15
+PlantDoc,one,5201,without M4 (coverage),4,8,9,9,15
+PlantDoc,one,5203,WordScout,7,8,8,10,14
+PlantDoc,one,5203,without offset transfer,7,7,7,8,14
+PlantDoc,one,5203,without hubness correction,7,7,7,9,14
+PlantDoc,one,5203,without transfer and hubness correction,7,7,7,9,14
+PlantDoc,one,5203,without M4 (coverage),6,8,8,10,14
+PlantDoc,one,5205,WordScout,6,9,11,12,17
+PlantDoc,one,5205,without offset transfer,6,9,12,12,17
+PlantDoc,one,5205,without hubness correction,6,6,10,11,17
+PlantDoc,one,5205,without transfer and hubness correction,6,9,11,11,17
+PlantDoc,one,5205,without M4 (coverage),6,8,9,11,17
+PlantDoc,one,5207,WordScout,5,7,8,8,13
+PlantDoc,one,5207,without offset transfer,6,7,8,10,13
+PlantDoc,one,5207,without hubness correction,5,7,8,8,13
+PlantDoc,one,5207,without transfer and hubness correction,5,7,8,8,13
+PlantDoc,one,5207,without M4 (coverage),4,5,7,7,13
+PlantDoc,one,5209,WordScout,5,8,8,8,16
+PlantDoc,one,5209,without offset transfer,5,7,8,8,16
+PlantDoc,one,5209,without hubness correction,6,8,8,9,16
+PlantDoc,one,5209,without transfer and hubness correction,5,8,8,9,16
+PlantDoc,one,5209,without M4 (coverage),6,6,7,9,16
+PlantDoc,one,5211,WordScout,4,6,6,7,13
+PlantDoc,one,5211,without offset transfer,4,5,5,6,13
+PlantDoc,one,5211,without hubness correction,4,5,7,7,13
+PlantDoc,one,5211,without transfer and hubness correction,4,5,6,6,13
+PlantDoc,one,5211,without M4 (coverage),4,5,7,7,13
+PlantDoc,one,5213,WordScout,3,5,7,10,12
+PlantDoc,one,5213,without offset transfer,3,4,5,8,12
+PlantDoc,one,5213,without hubness correction,5,7,7,8,12
+PlantDoc,one,5213,without transfer and hubness correction,4,6,6,8,12
+PlantDoc,one,5213,without M4 (coverage),3,4,5,7,12
+PlantDoc,one,5215,WordScout,5,9,11,11,15
+PlantDoc,one,5215,without offset transfer,6,9,11,12,15
+PlantDoc,one,5215,without hubness correction,6,9,11,12,15
+PlantDoc,one,5215,without transfer and hubness correction,6,8,10,11,15
+PlantDoc,one,5215,without M4 (coverage),5,8,11,12,15
+PlantDoc,one,5217,WordScout,7,8,9,9,14
+PlantDoc,one,5217,without offset transfer,6,8,8,8,14
+PlantDoc,one,5217,without hubness correction,6,8,8,8,14
+PlantDoc,one,5217,without transfer and hubness correction,5,8,8,8,14
+PlantDoc,one,5217,without M4 (coverage),4,7,9,9,14
+PlantDoc,one,5219,WordScout,6,9,10,11,16
+PlantDoc,one,5219,without offset transfer,6,9,11,11,16
+PlantDoc,one,5219,without hubness correction,5,8,11,11,16
+PlantDoc,one,5219,without transfer and hubness correction,5,8,10,11,16
+PlantDoc,one,5219,without M4 (coverage),5,7,8,9,16
+PlantDoc,one,5221,WordScout,3,6,7,7,15
+PlantDoc,one,5221,without offset transfer,5,6,6,7,15
+PlantDoc,one,5221,without hubness correction,3,5,6,7,15
+PlantDoc,one,5221,without transfer and hubness correction,5,6,7,8,15
+PlantDoc,one,5221,without M4 (coverage),4,5,7,7,15
+PlantDoc,one,5223,WordScout,5,7,10,12,14
+PlantDoc,one,5223,without offset transfer,4,8,10,11,14
+PlantDoc,one,5223,without hubness correction,5,7,9,10,14
+PlantDoc,one,5223,without transfer and hubness correction,5,7,8,8,14
+PlantDoc,one,5223,without M4 (coverage),3,6,9,11,14
+PlantDoc,one,5225,WordScout,7,9,10,11,16
+PlantDoc,one,5225,without offset transfer,7,9,10,11,16
+PlantDoc,one,5225,without hubness correction,5,7,9,11,16
+PlantDoc,one,5225,without transfer and hubness correction,6,9,11,11,16
+PlantDoc,one,5225,without M4 (coverage),6,8,10,11,16
+PlantDoc,one,5227,WordScout,5,6,9,10,13
+PlantDoc,one,5227,without offset transfer,6,7,8,10,13
+PlantDoc,one,5227,without hubness correction,5,7,9,10,13
+PlantDoc,one,5227,without transfer and hubness correction,5,7,9,10,13
+PlantDoc,one,5227,without M4 (coverage),5,6,7,8,13
+PlantDoc,one,5229,WordScout,5,8,8,8,15
+PlantDoc,one,5229,without offset transfer,5,8,8,8,15
+PlantDoc,one,5229,without hubness correction,5,8,8,9,15
+PlantDoc,one,5229,without transfer and hubness correction,5,8,8,9,15
+PlantDoc,one,5229,without M4 (coverage),5,8,8,8,15
+PlantDoc,one,5231,WordScout,5,8,8,8,13
+PlantDoc,one,5231,without offset transfer,6,7,8,8,13
+PlantDoc,one,5231,without hubness correction,5,7,7,7,13
+PlantDoc,one,5231,without transfer and hubness correction,6,6,6,6,13
+PlantDoc,one,5231,without M4 (coverage),6,6,7,8,13
+PlantDoc,one,5233,WordScout,5,7,9,9,16
+PlantDoc,one,5233,without offset transfer,5,7,8,8,16
+PlantDoc,one,5233,without hubness correction,5,6,7,10,16
+PlantDoc,one,5233,without transfer and hubness correction,5,6,8,8,16
+PlantDoc,one,5233,without M4 (coverage),5,6,8,9,16
+PlantDoc,one,5235,WordScout,7,8,10,10,15
+PlantDoc,one,5235,without offset transfer,7,9,10,10,15
+PlantDoc,one,5235,without hubness correction,7,9,10,10,15
+PlantDoc,one,5235,without transfer and hubness correction,7,9,10,10,15
+PlantDoc,one,5235,without M4 (coverage),7,9,9,9,15
+PlantDoc,one,5237,WordScout,6,8,8,10,16
+PlantDoc,one,5237,without offset transfer,6,8,9,10,16
+PlantDoc,one,5237,without hubness correction,6,8,9,10,16
+PlantDoc,one,5237,without transfer and hubness correction,6,8,8,10,16
+PlantDoc,one,5237,without M4 (coverage),6,9,9,9,16
+PlantDoc,one,5239,WordScout,6,8,9,9,15
+PlantDoc,one,5239,without offset transfer,6,8,9,9,15
+PlantDoc,one,5239,without hubness correction,6,8,9,9,15
+PlantDoc,one,5239,without transfer and hubness correction,6,8,9,10,15
+PlantDoc,one,5239,without M4 (coverage),5,8,9,10,15
+PlantDoc,absent,5200,WordScout,3,5,5,5,7
+PlantDoc,absent,5200,without offset transfer,3,4,5,5,7
+PlantDoc,absent,5200,without hubness correction,3,5,5,5,7
+PlantDoc,absent,5200,without transfer and hubness correction,3,5,5,5,7
+PlantDoc,absent,5200,without M4 (coverage),4,4,4,4,7
+PlantDoc,absent,5202,WordScout,3,5,5,5,7
+PlantDoc,absent,5202,without offset transfer,3,4,5,5,7
+PlantDoc,absent,5202,without hubness correction,3,4,5,5,7
+PlantDoc,absent,5202,without transfer and hubness correction,3,4,4,5,7
+PlantDoc,absent,5202,without M4 (coverage),3,3,5,5,7
+PlantDoc,absent,5204,WordScout,5,6,6,6,7
+PlantDoc,absent,5204,without offset transfer,6,6,6,6,7
+PlantDoc,absent,5204,without hubness correction,5,6,6,6,7
+PlantDoc,absent,5204,without transfer and hubness correction,6,6,6,6,7
+PlantDoc,absent,5204,without M4 (coverage),3,6,6,6,7
+PlantDoc,absent,5206,WordScout,4,4,4,4,7
+PlantDoc,absent,5206,without offset transfer,4,4,4,4,7
+PlantDoc,absent,5206,without hubness correction,3,4,4,4,7
+PlantDoc,absent,5206,without transfer and hubness correction,4,4,4,4,7
+PlantDoc,absent,5206,without M4 (coverage),4,4,4,4,7
+PlantDoc,absent,5208,WordScout,5,5,5,5,7
+PlantDoc,absent,5208,without offset transfer,5,5,5,5,7
+PlantDoc,absent,5208,without hubness correction,4,5,5,5,7
+PlantDoc,absent,5208,without transfer and hubness correction,4,5,5,5,7
+PlantDoc,absent,5208,without M4 (coverage),4,5,5,5,7
+PlantDoc,absent,5210,WordScout,4,4,4,4,7
+PlantDoc,absent,5210,without offset transfer,3,4,4,4,7
+PlantDoc,absent,5210,without hubness correction,4,4,4,4,7
+PlantDoc,absent,5210,without transfer and hubness correction,3,4,4,4,7
+PlantDoc,absent,5210,without M4 (coverage),4,4,4,4,7
+PlantDoc,absent,5212,WordScout,3,5,6,6,9
+PlantDoc,absent,5212,without offset transfer,2,3,6,6,9
+PlantDoc,absent,5212,without hubness correction,3,5,5,6,9
+PlantDoc,absent,5212,without transfer and hubness correction,2,4,6,6,9
+PlantDoc,absent,5212,without M4 (coverage),3,5,6,6,9
+PlantDoc,absent,5214,WordScout,4,4,5,5,6
+PlantDoc,absent,5214,without offset transfer,3,5,5,5,6
+PlantDoc,absent,5214,without hubness correction,3,5,5,5,6
+PlantDoc,absent,5214,without transfer and hubness correction,3,5,5,5,6
+PlantDoc,absent,5214,without M4 (coverage),3,5,5,5,6
+PlantDoc,absent,5216,WordScout,5,5,5,6,7
+PlantDoc,absent,5216,without offset transfer,5,5,6,6,7
+PlantDoc,absent,5216,without hubness correction,5,5,5,5,7
+PlantDoc,absent,5216,without transfer and hubness correction,3,5,5,6,7
+PlantDoc,absent,5216,without M4 (coverage),3,5,5,5,7
+PlantDoc,absent,5218,WordScout,5,7,7,7,9
+PlantDoc,absent,5218,without offset transfer,5,7,7,7,9
+PlantDoc,absent,5218,without hubness correction,5,7,7,7,9
+PlantDoc,absent,5218,without transfer and hubness correction,5,7,7,7,9
+PlantDoc,absent,5218,without M4 (coverage),5,7,7,7,9
+PlantDoc,absent,5220,WordScout,5,5,5,5,7
+PlantDoc,absent,5220,without offset transfer,5,5,5,5,7
+PlantDoc,absent,5220,without hubness correction,5,5,5,5,7
+PlantDoc,absent,5220,without transfer and hubness correction,5,5,5,5,7
+PlantDoc,absent,5220,without M4 (coverage),4,5,5,5,7
+PlantDoc,absent,5222,WordScout,5,7,7,7,7
+PlantDoc,absent,5222,without offset transfer,5,7,7,7,7
+PlantDoc,absent,5222,without hubness correction,5,7,7,7,7
+PlantDoc,absent,5222,without transfer and hubness correction,4,6,7,7,7
+PlantDoc,absent,5222,without M4 (coverage),3,5,6,7,7
+PlantDoc,absent,5224,WordScout,5,5,5,5,7
+PlantDoc,absent,5224,without offset transfer,5,5,5,5,7
+PlantDoc,absent,5224,without hubness correction,4,5,5,5,7
+PlantDoc,absent,5224,without transfer and hubness correction,5,5,5,5,7
+PlantDoc,absent,5224,without M4 (coverage),3,5,5,5,7
+PlantDoc,absent,5226,WordScout,5,6,6,6,8
+PlantDoc,absent,5226,without offset transfer,4,6,6,6,8
+PlantDoc,absent,5226,without hubness correction,5,6,6,6,8
+PlantDoc,absent,5226,without transfer and hubness correction,4,6,6,6,8
+PlantDoc,absent,5226,without M4 (coverage),4,6,6,6,8
+PlantDoc,absent,5228,WordScout,2,3,3,3,7
+PlantDoc,absent,5228,without offset transfer,4,4,4,4,7
+PlantDoc,absent,5228,without hubness correction,3,3,3,4,7
+PlantDoc,absent,5228,without transfer and hubness correction,3,3,4,4,7
+PlantDoc,absent,5228,without M4 (coverage),2,2,2,3,7
+PlantDoc,absent,5230,WordScout,2,2,2,4,7
+PlantDoc,absent,5230,without offset transfer,2,2,4,4,7
+PlantDoc,absent,5230,without hubness correction,2,3,3,3,7
+PlantDoc,absent,5230,without transfer and hubness correction,2,3,3,3,7
+PlantDoc,absent,5230,without M4 (coverage),2,2,2,2,7
+PlantDoc,absent,5232,WordScout,2,3,5,5,7
+PlantDoc,absent,5232,without offset transfer,2,5,5,5,7
+PlantDoc,absent,5232,without hubness correction,2,3,4,5,7
+PlantDoc,absent,5232,without transfer and hubness correction,2,4,5,5,7
+PlantDoc,absent,5232,without M4 (coverage),2,2,3,4,7
+PlantDoc,absent,5234,WordScout,5,5,5,5,7
+PlantDoc,absent,5234,without offset transfer,5,5,5,5,7
+PlantDoc,absent,5234,without hubness correction,4,5,5,5,7
+PlantDoc,absent,5234,without transfer and hubness correction,5,5,5,5,7
+PlantDoc,absent,5234,without M4 (coverage),4,5,5,5,7
+PlantDoc,absent,5236,WordScout,3,5,6,6,7
+PlantDoc,absent,5236,without offset transfer,4,5,6,6,7
+PlantDoc,absent,5236,without hubness correction,3,4,5,5,7
+PlantDoc,absent,5236,without transfer and hubness correction,3,5,6,6,7
+PlantDoc,absent,5236,without M4 (coverage),3,3,4,4,7
+PlantDoc,absent,5238,WordScout,2,5,5,5,7
+PlantDoc,absent,5238,without offset transfer,3,5,5,5,7
+PlantDoc,absent,5238,without hubness correction,2,4,5,5,7
+PlantDoc,absent,5238,without transfer and hubness correction,2,4,5,5,7
+PlantDoc,absent,5238,without M4 (coverage),2,5,5,5,7
+PlantDoc,absent,5201,WordScout,3,4,5,5,7
+PlantDoc,absent,5201,without offset transfer,3,4,5,5,7
+PlantDoc,absent,5201,without hubness correction,3,4,5,5,7
+PlantDoc,absent,5201,without transfer and hubness correction,3,4,5,5,7
+PlantDoc,absent,5201,without M4 (coverage),3,4,5,5,7
+PlantDoc,absent,5203,WordScout,4,5,5,5,7
+PlantDoc,absent,5203,without offset transfer,4,5,5,5,7
+PlantDoc,absent,5203,without hubness correction,4,5,5,5,7
+PlantDoc,absent,5203,without transfer and hubness correction,4,5,5,5,7
+PlantDoc,absent,5203,without M4 (coverage),4,4,5,5,7
+PlantDoc,absent,5205,WordScout,5,7,7,8,9
+PlantDoc,absent,5205,without offset transfer,4,7,7,8,9
+PlantDoc,absent,5205,without hubness correction,4,5,7,8,9
+PlantDoc,absent,5205,without transfer and hubness correction,4,6,7,8,9
+PlantDoc,absent,5205,without M4 (coverage),4,6,7,7,9
+PlantDoc,absent,5207,WordScout,5,7,7,7,7
+PlantDoc,absent,5207,without offset transfer,4,6,6,7,7
+PlantDoc,absent,5207,without hubness correction,5,7,7,7,7
+PlantDoc,absent,5207,without transfer and hubness correction,4,5,6,6,7
+PlantDoc,absent,5207,without M4 (coverage),4,4,6,7,7
+PlantDoc,absent,5209,WordScout,5,6,6,7,8
+PlantDoc,absent,5209,without offset transfer,5,6,6,6,8
+PlantDoc,absent,5209,without hubness correction,5,6,6,7,8
+PlantDoc,absent,5209,without transfer and hubness correction,5,6,6,6,8
+PlantDoc,absent,5209,without M4 (coverage),5,6,6,6,8
+PlantDoc,absent,5211,WordScout,2,3,4,4,7
+PlantDoc,absent,5211,without offset transfer,2,3,4,4,7
+PlantDoc,absent,5211,without hubness correction,1,2,3,3,7
+PlantDoc,absent,5211,without transfer and hubness correction,1,3,3,3,7
+PlantDoc,absent,5211,without M4 (coverage),1,3,3,4,7
+PlantDoc,absent,5213,WordScout,3,5,5,5,6
+PlantDoc,absent,5213,without offset transfer,3,4,4,4,6
+PlantDoc,absent,5213,without hubness correction,3,3,3,3,6
+PlantDoc,absent,5213,without transfer and hubness correction,3,3,3,3,6
+PlantDoc,absent,5213,without M4 (coverage),3,3,3,3,6
+PlantDoc,absent,5215,WordScout,5,6,7,7,7
+PlantDoc,absent,5215,without offset transfer,4,7,7,7,7
+PlantDoc,absent,5215,without hubness correction,5,7,7,7,7
+PlantDoc,absent,5215,without transfer and hubness correction,4,5,7,7,7
+PlantDoc,absent,5215,without M4 (coverage),4,5,5,6,7
+PlantDoc,absent,5217,WordScout,4,4,4,5,7
+PlantDoc,absent,5217,without offset transfer,3,4,4,4,7
+PlantDoc,absent,5217,without hubness correction,4,4,5,5,7
+PlantDoc,absent,5217,without transfer and hubness correction,3,4,4,4,7
+PlantDoc,absent,5217,without M4 (coverage),1,2,5,5,7
+PlantDoc,absent,5219,WordScout,3,6,7,7,8
+PlantDoc,absent,5219,without offset transfer,3,5,7,7,8
+PlantDoc,absent,5219,without hubness correction,3,6,7,7,8
+PlantDoc,absent,5219,without transfer and hubness correction,3,6,8,8,8
+PlantDoc,absent,5219,without M4 (coverage),3,5,6,7,8
+PlantDoc,absent,5221,WordScout,4,5,6,6,7
+PlantDoc,absent,5221,without offset transfer,4,6,6,6,7
+PlantDoc,absent,5221,without hubness correction,4,5,6,6,7
+PlantDoc,absent,5221,without transfer and hubness correction,4,6,6,6,7
+PlantDoc,absent,5221,without M4 (coverage),3,5,6,6,7
+PlantDoc,absent,5223,WordScout,5,6,6,6,7
+PlantDoc,absent,5223,without offset transfer,5,6,6,6,7
+PlantDoc,absent,5223,without hubness correction,5,6,6,6,7
+PlantDoc,absent,5223,without transfer and hubness correction,5,6,6,6,7
+PlantDoc,absent,5223,without M4 (coverage),4,6,6,6,7
+PlantDoc,absent,5225,WordScout,4,5,6,6,8
+PlantDoc,absent,5225,without offset transfer,4,5,6,7,8
+PlantDoc,absent,5225,without hubness correction,4,5,7,7,8
+PlantDoc,absent,5225,without transfer and hubness correction,4,5,5,5,8
+PlantDoc,absent,5225,without M4 (coverage),4,5,5,5,8
+PlantDoc,absent,5227,WordScout,5,5,5,5,7
+PlantDoc,absent,5227,without offset transfer,5,5,6,6,7
+PlantDoc,absent,5227,without hubness correction,5,5,5,5,7
+PlantDoc,absent,5227,without transfer and hubness correction,4,5,5,6,7
+PlantDoc,absent,5227,without M4 (coverage),4,5,5,5,7
+PlantDoc,absent,5229,WordScout,3,4,5,5,7
+PlantDoc,absent,5229,without offset transfer,3,4,5,5,7
+PlantDoc,absent,5229,without hubness correction,3,4,5,5,7
+PlantDoc,absent,5229,without transfer and hubness correction,3,3,5,6,7
+PlantDoc,absent,5229,without M4 (coverage),2,5,5,5,7
+PlantDoc,absent,5231,WordScout,3,5,5,5,7
+PlantDoc,absent,5231,without offset transfer,4,5,5,5,7
+PlantDoc,absent,5231,without hubness correction,3,5,5,5,7
+PlantDoc,absent,5231,without transfer and hubness correction,4,5,5,6,7
+PlantDoc,absent,5231,without M4 (coverage),3,3,4,4,7
+PlantDoc,absent,5233,WordScout,3,3,3,3,8
+PlantDoc,absent,5233,without offset transfer,3,3,3,3,8
+PlantDoc,absent,5233,without hubness correction,3,3,3,3,8
+PlantDoc,absent,5233,without transfer and hubness correction,3,3,3,4,8
+PlantDoc,absent,5233,without M4 (coverage),3,3,3,4,8
+PlantDoc,absent,5235,WordScout,4,5,5,5,7
+PlantDoc,absent,5235,without offset transfer,4,4,5,5,7
+PlantDoc,absent,5235,without hubness correction,5,5,5,5,7
+PlantDoc,absent,5235,without transfer and hubness correction,4,5,5,5,7
+PlantDoc,absent,5235,without M4 (coverage),4,4,5,5,7
+PlantDoc,absent,5237,WordScout,5,6,7,8,8
+PlantDoc,absent,5237,without offset transfer,5,6,6,7,8
+PlantDoc,absent,5237,without hubness correction,6,7,7,7,8
+PlantDoc,absent,5237,without transfer and hubness correction,5,6,6,8,8
+PlantDoc,absent,5237,without M4 (coverage),3,6,6,7,8
+PlantDoc,absent,5239,WordScout,4,5,6,6,7
+PlantDoc,absent,5239,without offset transfer,4,5,6,6,7
+PlantDoc,absent,5239,without hubness correction,4,5,6,6,7
+PlantDoc,absent,5239,without transfer and hubness correction,4,6,6,6,7
+PlantDoc,absent,5239,without M4 (coverage),3,4,4,6,7

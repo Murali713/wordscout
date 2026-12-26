@@ -48,14 +48,19 @@ def cover_rule(p, b):
     return np.array(chosen)
 
 
-def words_only(state, b, rng, use_reading=True, correct=True):
-    """WordScout: mean of the classifier H and the reading Q, then the cover rule."""
+def words_only(state, b, rng, use_reading=True, correct=True, transfer=True, cover=True):
+    """WordScout: mean of the classifier H and the reading Q, then the cover rule.
+
+    The options remove one part each for the ablation study. Without transfer, the classifier uses the class names
+    and the mean text-to-image shift. Without cover, the photos with the largest total probability are chosen.
+    """
     e, d = state.evidence, state.data
-    model = classifier_with_imagined_photos(d.x[state.known], d.y[state.known], e.word_vectors, rng)
+    model = classifier_with_imagined_photos(d.x[state.known], d.y[state.known], e.word_vectors, rng) if transfer else state.model
     p = model.predict_proba(d.x[state.pool])
     if use_reading:
         p = (p + (e.reading if correct else e.reading_uncorrected)[state.pool]) / 2
-    return cover_rule(p[:, state.open_classes], b)
+    p = p[:, state.open_classes]
+    return cover_rule(p, b) if cover else np.argsort(-p.sum(1))[:b]
 
 
 def lab_and_words(state, b, rng):

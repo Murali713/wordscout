@@ -130,13 +130,24 @@ def one_draw(data, evidence, seed, case, chosen_rules, average="set", texts="all
 def _worker(folder, lab, seeds, case, names, experiment, average):
     data = PhotoSet(folder)
     evidence = LabEvidence(data) if lab else WordEvidence(data)
+    if experiment == "published":                            # published descriptions in place of the symptom phrases of this work
+        data.words = data.words.copy()
+        data.words[:, 1] = data.read("words_published")
+        evidence = WordEvidence(data)
     out = []
     for seed in seeds:
+        if experiment == "published":
+            for texts in ("all texts", "names and symptoms"):
+                out += one_draw(data, evidence, seed, case, {"WordScout, published": method.words_only}, average, texts)
+            continue
         if experiment == "parts":
             for texts in COLUMNS:
                 out += one_draw(data, evidence, seed, case, {"WordScout": method.words_only}, average, texts)
-            no_q = functools.partial(method.words_only, use_reading=False)
-            out += one_draw(data, evidence, seed, case, {"WordScout, without Q": no_q}, average)
+            without = lambda **k: functools.partial(method.words_only, **k)
+            out += one_draw(data, evidence, seed, case, {
+                "without M3 (Q)": without(use_reading=False), "without M4 (coverage)": without(cover=False),
+                "without offset transfer": without(transfer=False), "without hubness correction": without(correct=False),
+                "without transfer and hubness correction": without(transfer=False, correct=False)}, average)
             continue
         table = {"equal": equal_rules, "code": code_rules}.get(experiment, all_rules)()
         if lab:
@@ -153,7 +164,7 @@ def main():
     a.add_argument("--draws", type=int, default=40)
     a.add_argument("--cases", nargs="+", default=list(CASES))
     a.add_argument("--rules", nargs="*", default=[], help="names of rules; all rules if left out")
-    a.add_argument("--experiment", choices=["main", "equal", "parts", "code"], default="main")
+    a.add_argument("--experiment", choices=["main", "equal", "parts", "code", "published"], default="main")
     a.add_argument("--average", choices=["set", "pool"], default="set", help="photos used for the label-free averages")
     a.add_argument("--lab", action="store_true", help="WordScout-L and its comparison")
     a.add_argument("--jobs", type=int, default=2)

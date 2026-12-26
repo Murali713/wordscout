@@ -2,6 +2,7 @@
 
     python -m wordscout.encode photos  photo_lists/PlantCity.csv  <photo folder>  vectors/PlantCity
     python -m wordscout.encode texts   photo_lists/PlantCity.csv  texts/PlantCity.json  vectors/PlantCity
+    python -m wordscout.encode published photo_lists/PlantDoc.csv rival_code/MVPDR/gpt_files_plt44/plantdoc_prompts_50_25.json vectors/PlantDoc
 
 The model weights are downloaded from Hugging Face (imageomics/bioclip-2) at the first run.
 """
@@ -91,5 +92,25 @@ def texts(list_file, text_file, out):
     np.save(os.path.join(out, "words.npy"), np.stack([[unit(vector(s).mean(0)) for s in sentences(entries[c])] for c in classes]))
 
 
+@torch.no_grad()
+def published(list_file, text_file, out):
+    """Vector of the disease descriptions published by the PlantWild authors (MVPDR, 50 sentences per class)."""
+    model, tokens = load_model(), open_clip.get_tokenizer(MODEL)
+    with open(text_file) as f:
+        entries = {k.lower().replace("_", " "): v for k, v in json.load(f).items()}
+    table = pd.read_csv(list_file)
+    other = {"soyabean leaf": "soybean leaf", "bell pepper bacterial spot": "bell pepper leaf spot"}
+    rows = []
+    for name in sorted(table["class"].unique()):
+        folder = table.path[table["class"] == name].iloc[0].split("/")[0]                  # PlantWild: name of the original class
+        for key in (name, folder):
+            key = key.lower().replace("_", " ")
+            key = key if key in entries else other.get(key, key)
+            if key in entries:
+                break
+        rows.append(unit(unit(model.encode_text(tokens(entries[key])).float().numpy()).mean(0)))
+    np.save(os.path.join(out, "words_published.npy"), np.stack(rows))
+
+
 if __name__ == "__main__":
-    {"photos": photos, "texts": texts}[sys.argv[1]](*sys.argv[2:])
+    {"photos": photos, "texts": texts, "published": published}[sys.argv[1]](*sys.argv[2:])

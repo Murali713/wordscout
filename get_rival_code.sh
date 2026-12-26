@@ -12,4 +12,5 @@ get AL-foundation-models sanketx/AL-foundation-models aa015d2
 get uherding             BorealisAI/uherding          75299cd
 get CCMA                 Eric-nguyen1402/CCMA         fc0283c
 get pcb                  kaist-dmlab/pcb              7f32a1b
+get MVPDR                tqwei05/MVPDR                fe7082d   # published disease descriptions
 echo "ready"

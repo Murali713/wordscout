@@ -15,6 +15,7 @@ WordScout selects field images for annotation by a plant pathologist. It discove
 | `wordscout/photoset.py` | Image sets and random runs |
 | `wordscout/search.py` | The search loop, the same for every strategy |
 | `wordscout/statistics.py` | Bootstrap intervals, sign-flip tests, Holm's correction |
+| `wordscout/tuning.py` | Tuning of the compared strategies on the development images |
 | `wordscout/diagnosis.py` | Confusion matrices after the search |
 | `wordscout/encode.py` | Images and texts to vectors |
 | `texts/` | All names, symptoms and causes; `organ` gives the plant part if it is not the leaf |
@@ -22,6 +23,9 @@ WordScout selects field images for annotation by a plant pathologist. It discove
 | `vectors/` | Vectors of the images and texts |
 | `results/every_run.csv` | Number of unseen classes discovered by every strategy in every run |
 | `results/published_code_check.csv` | CCMA and PCB: published code against the versions written from the papers |
+| `results/ablation_modules.csv` | WordScout with one module removed |
+| `results/tuned_strategies.csv` | Six strategies after tuning on the development images; settings in `results/tuned_settings.json` |
+| `results/published_descriptions.csv` | WordScout with the disease descriptions published by the PlantWild authors |
 | `tests/` | Quick checks of the coverage criterion, the weights and the error bound |
 
 ## Start
@@ -111,6 +115,24 @@ Bold: form used in the comparison.
 python -m wordscout.search vectors/PlantDoc results/check.json --first-seed 5200 --experiment code
 ```
 
+## Tuned strategies and published descriptions
+
+`vectors/PlantCity_development` and `vectors/PlantDoc_development` hold the development images. They are not used in any test.
+
+```sh
+python -m wordscout.tuning choose                                                   # 27 settings for each of six strategies
+python -m wordscout.tuning test vectors/PlantDoc results/tuned.json --first-seed 5200
+```
+
+The published descriptions are 50 sentences per class from `tqwei05/MVPDR`. `get_rival_code.sh` downloads them.
+
+```sh
+python -m wordscout.encode published photo_lists/PlantDoc.csv rival_code/MVPDR/gpt_files_plt44/plantdoc_prompts_50_25.json vectors/PlantDoc
+python -m wordscout.search vectors/PlantDoc results/published.json --first-seed 5200 --experiment published
+```
+
+For PlantWild the file is `plantwild_prompts_50_18.json`.
+
 ## Repeatability
 
 Classifiers and random choices depend on the last digits of the computation. These differ between processor types.
@@ -136,7 +158,7 @@ For the WordScout-L version and three compared strategies, the means over 40 run
 
 PlantWild-Fruit and PlantWild-Field are the 102 PlantWild classes that were not used in the development. Their classes, texts, seeds and settings were fixed before the test.
 
-`vectors/` holds PlantCity and PlantDoc. PlantWild vectors are not included because of the licence. They can be rebuilt from the original images. The column `path` gives the class folder and the file name of the original set:
+`vectors/` holds PlantCity and PlantDoc with their development images. PlantWild vectors are not included because of the licence. They can be rebuilt from the original images. The column `path` gives the class folder and the file name of the original set:
 
 ```sh
 pip install -r requirements-encode.txt
