@@ -81,7 +81,7 @@ def all_rules():
     from . import published as pub
     return {
         "WordScout": method.words_only,
-        "PF-MA": rules.pf_ma, "CCMA": rules.ccma, "UHerding": pub.uncertainty_herding,
+        "PF-MA": rules.pf_ma, "CCMA": pub.ccma, "UHerding": pub.uncertainty_herding,
         "PCoreSet": pub.pcoreset, "PCoreSet-CB": pub.pcoreset_balanced, "DropQuery": pub.dropquery,
         "PCB-Conf": rules.balanced_surest, "PCB": rules.balanced, "ActiveFT": pub.activeft,
         "TypiClust": pub.typiclust, "CLUE, T=0.1": pub.clue_01, "CLUE, T=1": pub.clue, "BADGE": pub.badge,
@@ -93,6 +93,20 @@ def equal_rules():
     return {"PCoreSet +D": _equal_knowledge("PCoreSet"), "PCoreSet-CB +D": _equal_knowledge("PCoreSet-CB"),
             "PCB-Conf +D": _equal_knowledge("balanced_surest"), "Active search +D": _equal_knowledge("active_search"),
             "PF-MA +D": _pf_ma_equal}
+
+
+def code_rules():
+    """CCMA and PCB: published code against the version written from the paper."""
+    from . import published as pub
+    setting = lambda subpool, own: functools.partial(pub.ccma, subpool=subpool, own_teacher=own)
+    return {
+        "CCMA, from the paper": rules.ccma_from_paper,
+        "CCMA, published, clusters, shared teacher": setting("full", False),
+        "CCMA, published, whole pool, shared teacher": setting("none", False),
+        "CCMA, published, clusters, own teacher": setting("full", True),
+        "CCMA": pub.ccma,
+        "PCB": rules.balanced, "PCB, published": pub.pcb,
+    }
 
 
 def one_draw(data, evidence, seed, case, chosen_rules, average="set", texts="all texts"):
@@ -124,7 +138,7 @@ def _worker(folder, lab, seeds, case, names, experiment, average):
             no_q = functools.partial(method.words_only, use_reading=False)
             out += one_draw(data, evidence, seed, case, {"WordScout, without Q": no_q}, average)
             continue
-        table = equal_rules() if experiment == "equal" else all_rules()
+        table = {"equal": equal_rules, "code": code_rules}.get(experiment, all_rules)()
         if lab:
             table = {"WordScout-L": method.lab_and_words, **{k: v for k, v in table.items() if k not in ("WordScout", "EGAL")}}
         out += one_draw(data, evidence, seed, case, {k: v for k, v in table.items() if not names or k in names}, average)
@@ -139,7 +153,7 @@ def main():
     a.add_argument("--draws", type=int, default=40)
     a.add_argument("--cases", nargs="+", default=list(CASES))
     a.add_argument("--rules", nargs="*", default=[], help="names of rules; all rules if left out")
-    a.add_argument("--experiment", choices=["main", "equal", "parts"], default="main")
+    a.add_argument("--experiment", choices=["main", "equal", "parts", "code"], default="main")
     a.add_argument("--average", choices=["set", "pool"], default="set", help="photos used for the label-free averages")
     a.add_argument("--lab", action="store_true", help="WordScout-L and its comparison")
     a.add_argument("--jobs", type=int, default=2)

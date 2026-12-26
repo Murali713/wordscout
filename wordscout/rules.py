@@ -65,8 +65,8 @@ def pf_ma(state, b, rng, p=None):
     return np.argsort(-np.where(wanted >= 0.5, 1 - np.abs(0.5 - wanted), wanted), kind="stable")[:b]
 
 
-def ccma(state, b, rng):
-    """Conformal cross-modal rule (Nguyen et al., 2026). Teacher: image-text model; student: linear classifier."""
+def ccma_from_paper(state, b, rng):
+    """CCMA (Nguyen et al., 2026) from its formulas, for the check of the published code. Teacher: image-text model; student: linear classifier."""
     rng.integers(2**31 - 1)
     x, known = state.data.x.astype(np.float32), state.known
     u, teacher_u, teacher_k = x[state.pool], state.evidence.teacher[state.pool], state.evidence.teacher[known]

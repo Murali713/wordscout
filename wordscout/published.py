@@ -10,6 +10,8 @@ and the network are replaced here, so that the rules read the same vectors and c
     ActiveFT                        yichen928/ActiveFT              0687b00
     DropQuery                       sanketx/AL-foundation-models    aa015d2
     Uncertainty Herding             BorealisAI/uherding             75299cd
+    CCMA                            Eric-nguyen1402/CCMA            fc0283c
+    PCB (check only)                kaist-dmlab/pcb                 7f32a1b
 """
 import ast
 import contextlib
@@ -276,3 +278,91 @@ def uncertainty_herding(state, b, rng):
     rule.clf_model = Model()
     with contextlib.redirect_stdout(io.StringIO()):
         return np.asarray(rule.select_samples()[0]) - known
+
+
+# ---------------------------------------------------------------- CCMA (Nguyen et al., 2026) and PCB (Bang et al., 2024)
+class _FaissKmeans(_Kmeans):
+    """faiss.Kmeans with its defaults: random start, `niter` steps."""
+
+    def __init__(self, d, k, niter=25, **options):
+        self.k, self.steps = k, niter
+
+    def train(self, x):
+        self.c = KMeans(self.k, init="random", n_init=1, max_iter=self.steps, random_state=int(np.random.randint(2**31 - 1))).fit(x).cluster_centers_
+        self.index = self
+
+
+def _load_ccma():
+    kept = {name: sys.modules.get(name) for name in ("faiss", "ALFM.src.clustering.kmeans", "h5py", "dotenv")}
+    _module("faiss", Kmeans=_FaissKmeans)
+    _module("h5py")
+    _module("dotenv", dotenv_values=dict)
+    _module("ALFM.warm_starts", d2ds_warm_start=None, tcfl_warm_start=None, teacher_quality_gate=None, kmeanspp_warm_start_clip=None)
+    _load("ALFM.src.clustering.kmeans", "CCMA", "ALFM", "src", "clustering", "kmeans.py")
+    code = _load("ccma_disagreement", "CCMA", "ALFM", "src", "query_strategies", "disagreement.py")
+    for name, m in kept.items():
+        if m is None:
+            sys.modules.pop(name, None)
+        else:
+            sys.modules[name] = m
+    return code
+
+
+def _load_pcb():
+    _module("dassl"), _module("dassl.data"), _module("dassl.data.transforms")
+    _module("dassl.data.transforms.transforms", build_transform=lambda *a, **k: None)
+    _module("dassl.data.data_manager", build_data_loader=lambda cfg, data_source=None, **k: [{"img": data_source.dataset}])
+    package = _module("active_learning")
+    package.__path__ = [os.path.join(ROOT, "pcb", "trainers", "active_learning")]
+    _load("active_learning.AL", "pcb", "trainers", "active_learning", "AL.py")
+    return _load("active_learning.pcb", "pcb", "trainers", "active_learning", "pcb.py")
+
+
+_ccma, _pcb = _load_ccma(), _load_pcb()
+
+
+def ccma(state, b, rng, subpool="none", own_teacher=True):
+    """The authors' `Disagreement` query with the settings of their file disagreement.yaml.
+
+    subpool       "none" scores every pool image (used in this work), "full" is their pre-selection by clusters,
+                  which keeps about one image in three and can lose the images of rare classes.
+    own_teacher   their cosine teacher on the class-name vectors (used in this work), or the class-name
+                  probabilities given to the other rules.
+    The order of the class names is known here, so their matching of names and labels is not needed.
+    """
+    _seed(rng)
+    d, known = state.data, state.known
+    q = _ccma.Disagreement(features=d.x.astype(np.float32), labels=d.y, init_sampler=None, subpool_size=10000, oversampling=20,
+                           temperature=0.03, target_set_size_student=5, target_set_size_teacher=3, subpool_mode=subpool, final_diversity="faiss")
+    q.clip_image_embeds = d.x.astype(np.float32)
+    q.text_embeds = torch.tensor(np.asarray(state.evidence.class_centres, np.float32))
+    q._align_text_embeds_to_labels = lambda: {"ok": True}
+    if not own_teacher:
+        theirs = q._compute_modalities
+
+        def shared(idxs):
+            image, _ = theirs(idxs)
+            return image, torch.tensor(state.evidence.teacher[np.flatnonzero(~q.labeled_pool)[idxs]].astype(np.float32))
+        q._compute_modalities = shared
+    labelled = np.ones(len(d.x), bool)                   # only the pool can be chosen; images outside the run are closed
+    labelled[state.pool] = False
+    model = types.SimpleNamespace(get_probs=lambda v: torch.tensor(state.model.predict_proba(np.asarray(v)).astype(np.float32)))
+    q.iteration, q.labeled_pool, q.model = 1, labelled, model
+    with contextlib.redirect_stdout(io.StringIO()):
+        chosen = np.flatnonzero(q.query(b))
+    return np.searchsorted(state.pool, chosen)
+
+
+def pcb(state, b, rng):
+    """The authors' `PCB` selection; class probabilities as for the other rules with class names."""
+    _seed(rng)
+    p = (state.model.predict_proba(state.data.x[state.pool]) + state.evidence.teacher[state.pool]) / 2
+    cfg = types.SimpleNamespace(DATALOADER=types.SimpleNamespace(TRAIN_X=types.SimpleNamespace(BATCH_SIZE=1, N_DOMAIN=0, N_INS=1)))
+
+    class Network(nn.Module):
+        def forward(self, image, get_feature=False):
+            return _log(p), None
+
+    counts = torch.tensor(np.bincount(state.data.y[state.known], minlength=state.data.n))
+    selector = _pcb.PCB(cfg, Network(), torch.zeros(len(p), 1), list(range(len(p))), state.data.n, counts, "cpu")
+    return np.array(selector.select(b))

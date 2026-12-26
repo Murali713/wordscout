@@ -10,4 +10,6 @@ get CLUE                 virajprabhu/CLUE             87009d5
 get ActiveFT             yichen928/ActiveFT           0687b00
 get AL-foundation-models sanketx/AL-foundation-models aa015d2
 get uherding             BorealisAI/uherding          75299cd
+get CCMA                 Eric-nguyen1402/CCMA         fc0283c
+get pcb                  kaist-dmlab/pcb              7f32a1b
 echo "ready"

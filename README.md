@@ -10,8 +10,8 @@ WordScout selects field images for annotation by a plant pathologist. It discove
 |---|---|
 | `wordscout/method.py` | Offset transfer, feature synthesis, coverage criterion, WordScout and WordScout-L |
 | `wordscout/evidence.py` | Text–image matching and hubness correction |
-| `wordscout/rules.py` | Compared strategies implemented from their papers: active search, PCB, PCB-Conf, EGAL, PF-MA, CCMA, entropy, random |
-| `wordscout/published.py` | Compared strategies that run the code of their authors: PCoreSet (two forms), BADGE, TypiClust, CLUE (two forms), ActiveFT, DropQuery, UHerding |
+| `wordscout/rules.py` | Compared strategies implemented from their papers: active search, PCB, PCB-Conf, EGAL, PF-MA, entropy, random |
+| `wordscout/published.py` | Compared strategies that run the code of their authors: PCoreSet (two forms), BADGE, TypiClust, CLUE (two forms), ActiveFT, DropQuery, UHerding, CCMA |
 | `wordscout/photoset.py` | Image sets and random runs |
 | `wordscout/search.py` | The search loop, the same for every strategy |
 | `wordscout/statistics.py` | Bootstrap intervals, sign-flip tests, Holm's correction |
@@ -21,6 +21,7 @@ WordScout selects field images for annotation by a plant pathologist. It discove
 | `photo_lists/` | Images used, with class and group |
 | `vectors/` | Vectors of the images and texts |
 | `results/every_run.csv` | Number of unseen classes discovered by every strategy in every run |
+| `results/published_code_check.csv` | CCMA and PCB: published code against the versions written from the papers |
 | `tests/` | Quick checks of the coverage criterion, the weights and the error bound |
 
 ## Start
@@ -68,6 +69,47 @@ sh reproduce.sh
 - The published code of the compared strategies is not changed.
 - The label-free averages use all unlabelled images of a set. The option `--average pool` limits them to the pool.
 - WordScout uses symptoms and causes in addition to the names. `--experiment equal` gives the same knowledge to five other strategies.
+
+## CCMA and PCB: published code and own version
+
+Both methods were run in two forms: with the published code and with a version written from the paper. The form that was stronger on average is used in the comparison. The numbers are discovery rates (%) after 14 queries, mean of 40 runs.
+
+| Image set | Form | Four | One | Absent |
+|---|---|---|---|---|
+| PlantCity | CCMA, from the paper | 15.0 | 3.1 | 7.8 |
+| PlantCity | CCMA, published, default | 9.0 | 0.7 | 3.2 |
+| PlantCity | **CCMA, published, all pool images** | 21.0 | 3.2 | 9.2 |
+| PlantCity | PCB, published | 10.8 | 3.8 | 6.8 |
+| PlantCity | **PCB, own version** | 25.1 | 16.8 | 24.5 |
+| PlantWild | CCMA, from the paper | 8.6 | 2.3 | 3.0 |
+| PlantWild | CCMA, published, default | 8.2 | 0.9 | 2.6 |
+| PlantWild | **CCMA, published, all pool images** | 15.4 | 1.7 | 7.5 |
+| PlantWild | PCB, published | 21.5 | 9.8 | 11.2 |
+| PlantWild | **PCB, own version** | 43.3 | 24.7 | 38.5 |
+| PlantDoc | CCMA, from the paper | 20.8 | 7.1 | 11.3 |
+| PlantDoc | CCMA, published, default | 5.9 | 0.7 | 1.4 |
+| PlantDoc | **CCMA, published, all pool images** | 23.1 | 4.4 | 13.1 |
+| PlantDoc | PCB, published | 24.9 | 9.3 | 14.2 |
+| PlantDoc | **PCB, own version** | 52.3 | 37.0 | 49.2 |
+| PlantWild-Fruit | CCMA, from the paper | 21.7 | 4.5 | 13.2 |
+| PlantWild-Fruit | CCMA, published, default | 8.5 | 1.1 | 1.6 |
+| PlantWild-Fruit | **CCMA, published, all pool images** | 20.1 | 5.6 | 12.5 |
+| PlantWild-Fruit | PCB, published | 14.0 | 4.8 | 8.7 |
+| PlantWild-Fruit | **PCB, own version** | 42.2 | 26.2 | 41.6 |
+| PlantWild-Field | CCMA, from the paper | 7.5 | 2.4 | 4.4 |
+| PlantWild-Field | CCMA, published, default | 7.4 | 1.3 | 3.7 |
+| PlantWild-Field | **CCMA, published, all pool images** | 9.2 | 2.6 | 5.4 |
+| PlantWild-Field | PCB, published | 8.6 | 2.4 | 4.7 |
+| PlantWild-Field | **PCB, own version** | 17.2 | 9.1 | 17.1 |
+
+Bold: form used in the comparison.
+
+- CCMA uses the published code with the settings of its file `disagreement.yaml`. One option differs: `subpool_mode` is `none`, so that every pool image is scored. The default first reduces the pool by clustering to about one third and can lose the images of rare classes.
+- PCB (published) draws random images when no pool image is predicted as the rarest class. Our PCB skips such classes and therefore finds more classes.
+
+```sh
+python -m wordscout.search vectors/PlantDoc results/check.json --first-seed 5200 --experiment code
+```
 
 ## Repeatability
 
