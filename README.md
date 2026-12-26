@@ -31,6 +31,7 @@ WordScout selects field images for annotation by a plant pathologist. It discove
 | `results/wordscout_l.csv`, `results/wordscout_l_settings.csv` | WordScout-L and its further settings |
 | `results/tuned_strategies.csv` | Six strategies after tuning on the development images; settings in `results/tuned_settings.json` |
 | `results/published_descriptions.csv` | WordScout with the disease descriptions published by the PlantWild authors |
+| `results/computing_time.csv` | Seconds per annotation round on two processor cores, mean of 12 rounds (`python -m wordscout.timing`) |
 | `tests/` | Quick checks of the coverage criterion, the weights and the error bound |
 
 ## Start
