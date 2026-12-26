@@ -1,0 +1,3001 @@
+photo_set,case,seed,rule,found_7,found_14,found_21,found_28,unseen_classes_in_pool
+PlantCity,four,5000,PCoreSet +D,6,9,11,12,29
+PlantCity,four,5000,PCoreSet-CB +D,5,9,12,14,29
+PlantCity,four,5000,PCB-Conf +D,6,12,14,15,29
+PlantCity,four,5000,Active search +D,2,6,11,15,29
+PlantCity,four,5001,PCoreSet +D,5,8,11,12,29
+PlantCity,four,5001,PCoreSet-CB +D,5,7,9,11,29
+PlantCity,four,5001,PCB-Conf +D,6,11,11,13,29
+PlantCity,four,5001,Active search +D,4,8,12,17,29
+PlantCity,four,5002,PCoreSet +D,6,9,13,16,30
+PlantCity,four,5002,PCoreSet-CB +D,5,7,11,13,30
+PlantCity,four,5002,PCB-Conf +D,6,12,12,13,30
+PlantCity,four,5002,Active search +D,6,8,13,14,30
+PlantCity,four,5003,PCoreSet +D,7,11,15,16,30
+PlantCity,four,5003,PCoreSet-CB +D,7,8,12,16,30
+PlantCity,four,5003,PCB-Conf +D,6,11,14,16,30
+PlantCity,four,5003,Active search +D,4,8,11,17,30
+PlantCity,four,5004,PCoreSet +D,6,8,13,15,30
+PlantCity,four,5004,PCoreSet-CB +D,6,8,10,15,30
+PlantCity,four,5004,PCB-Conf +D,6,11,12,14,30
+PlantCity,four,5004,Active search +D,5,9,13,16,30
+PlantCity,four,5005,PCoreSet +D,6,11,12,13,30
+PlantCity,four,5005,PCoreSet-CB +D,5,8,10,11,30
+PlantCity,four,5005,PCB-Conf +D,6,10,12,13,30
+PlantCity,four,5005,Active search +D,4,8,10,12,30
+PlantCity,four,5006,PCoreSet +D,6,10,12,15,30
+PlantCity,four,5006,PCoreSet-CB +D,5,9,11,13,30
+PlantCity,four,5006,PCB-Conf +D,5,9,11,14,30
+PlantCity,four,5006,Active search +D,4,8,12,14,30
+PlantCity,four,5007,PCoreSet +D,7,12,13,15,30
+PlantCity,four,5007,PCoreSet-CB +D,6,9,13,15,30
+PlantCity,four,5007,PCB-Conf +D,6,11,12,12,30
+PlantCity,four,5007,Active search +D,5,10,13,16,30
+PlantCity,four,5008,PCoreSet +D,6,9,11,14,29
+PlantCity,four,5008,PCoreSet-CB +D,5,9,10,10,29
+PlantCity,four,5008,PCB-Conf +D,6,8,8,8,29
+PlantCity,four,5008,Active search +D,3,8,10,12,29
+PlantCity,four,5009,PCoreSet +D,6,8,11,13,29
+PlantCity,four,5009,PCoreSet-CB +D,6,6,10,11,29
+PlantCity,four,5009,PCB-Conf +D,5,8,10,11,29
+PlantCity,four,5009,Active search +D,4,8,11,14,29
+PlantCity,four,5010,PCoreSet +D,6,10,12,13,29
+PlantCity,four,5010,PCoreSet-CB +D,3,8,10,11,29
+PlantCity,four,5010,PCB-Conf +D,6,8,8,9,29
+PlantCity,four,5010,Active search +D,5,8,12,16,29
+PlantCity,four,5011,PCoreSet +D,6,9,10,14,29
+PlantCity,four,5011,PCoreSet-CB +D,6,8,12,13,29
+PlantCity,four,5011,PCB-Conf +D,6,11,12,12,29
+PlantCity,four,5011,Active search +D,4,10,12,13,29
+PlantCity,four,5012,PCoreSet +D,5,9,12,14,30
+PlantCity,four,5012,PCoreSet-CB +D,5,5,8,10,30
+PlantCity,four,5012,PCB-Conf +D,6,8,9,9,30
+PlantCity,four,5012,Active search +D,7,9,12,15,30
+PlantCity,four,5013,PCoreSet +D,6,11,13,16,29
+PlantCity,four,5013,PCoreSet-CB +D,4,9,11,14,29
+PlantCity,four,5013,PCB-Conf +D,6,9,11,13,29
+PlantCity,four,5013,Active search +D,4,9,13,15,29
+PlantCity,four,5014,PCoreSet +D,7,12,14,15,29
+PlantCity,four,5014,PCoreSet-CB +D,6,7,10,12,29
+PlantCity,four,5014,PCB-Conf +D,6,8,9,10,29
+PlantCity,four,5014,Active search +D,4,8,12,17,29
+PlantCity,four,5015,PCoreSet +D,7,11,14,16,30
+PlantCity,four,5015,PCoreSet-CB +D,6,8,12,15,30
+PlantCity,four,5015,PCB-Conf +D,7,14,14,14,30
+PlantCity,four,5015,Active search +D,5,10,14,17,30
+PlantCity,four,5016,PCoreSet +D,6,9,11,14,29
+PlantCity,four,5016,PCoreSet-CB +D,6,9,9,9,29
+PlantCity,four,5016,PCB-Conf +D,7,9,9,10,29
+PlantCity,four,5016,Active search +D,3,9,13,14,29
+PlantCity,four,5017,PCoreSet +D,7,11,13,14,30
+PlantCity,four,5017,PCoreSet-CB +D,6,9,11,13,30
+PlantCity,four,5017,PCB-Conf +D,4,9,13,13,30
+PlantCity,four,5017,Active search +D,2,6,8,13,30
+PlantCity,four,5018,PCoreSet +D,7,10,12,14,30
+PlantCity,four,5018,PCoreSet-CB +D,7,9,13,15,30
+PlantCity,four,5018,PCB-Conf +D,4,10,13,13,30
+PlantCity,four,5018,Active search +D,4,8,13,15,30
+PlantCity,four,5019,PCoreSet +D,7,9,11,13,30
+PlantCity,four,5019,PCoreSet-CB +D,5,8,12,14,30
+PlantCity,four,5019,PCB-Conf +D,6,11,13,14,30
+PlantCity,four,5019,Active search +D,5,9,13,17,30
+PlantCity,four,5020,PCoreSet +D,7,11,12,14,30
+PlantCity,four,5020,PCoreSet-CB +D,7,10,14,16,30
+PlantCity,four,5020,PCB-Conf +D,6,12,16,16,30
+PlantCity,four,5020,Active search +D,3,8,13,15,30
+PlantCity,four,5021,PCoreSet +D,7,9,10,12,30
+PlantCity,four,5021,PCoreSet-CB +D,6,9,12,13,30
+PlantCity,four,5021,PCB-Conf +D,6,12,12,13,30
+PlantCity,four,5021,Active search +D,6,11,13,14,30
+PlantCity,four,5022,PCoreSet +D,7,11,13,16,29
+PlantCity,four,5022,PCoreSet-CB +D,5,8,12,14,29
+PlantCity,four,5022,PCB-Conf +D,6,11,14,16,29
+PlantCity,four,5022,Active search +D,4,8,10,16,29
+PlantCity,four,5023,PCoreSet +D,7,10,13,18,30
+PlantCity,four,5023,PCoreSet-CB +D,6,7,10,14,30
+PlantCity,four,5023,PCB-Conf +D,6,11,12,14,30
+PlantCity,four,5023,Active search +D,6,11,16,19,30
+PlantCity,four,5024,PCoreSet +D,6,9,11,15,29
+PlantCity,four,5024,PCoreSet-CB +D,5,9,12,13,29
+PlantCity,four,5024,PCB-Conf +D,6,9,10,11,29
+PlantCity,four,5024,Active search +D,4,8,12,16,29
+PlantCity,four,5025,PCoreSet +D,7,10,15,18,30
+PlantCity,four,5025,PCoreSet-CB +D,7,9,14,16,30
+PlantCity,four,5025,PCB-Conf +D,7,12,13,13,30
+PlantCity,four,5025,Active search +D,5,11,15,18,30
+PlantCity,four,5026,PCoreSet +D,6,8,13,16,29
+PlantCity,four,5026,PCoreSet-CB +D,7,10,11,11,29
+PlantCity,four,5026,PCB-Conf +D,7,12,12,13,29
+PlantCity,four,5026,Active search +D,3,9,13,17,29
+PlantCity,four,5027,PCoreSet +D,6,10,13,16,30
+PlantCity,four,5027,PCoreSet-CB +D,4,9,12,13,30
+PlantCity,four,5027,PCB-Conf +D,6,9,10,11,30
+PlantCity,four,5027,Active search +D,4,9,13,17,30
+PlantCity,four,5028,PCoreSet +D,7,10,12,14,30
+PlantCity,four,5028,PCoreSet-CB +D,7,7,10,15,30
+PlantCity,four,5028,PCB-Conf +D,6,11,13,14,30
+PlantCity,four,5028,Active search +D,4,9,13,15,30
+PlantCity,four,5029,PCoreSet +D,4,8,10,13,30
+PlantCity,four,5029,PCoreSet-CB +D,4,6,7,9,30
+PlantCity,four,5029,PCB-Conf +D,4,6,8,10,30
+PlantCity,four,5029,Active search +D,5,9,11,14,30
+PlantCity,four,5030,PCoreSet +D,5,10,14,18,30
+PlantCity,four,5030,PCoreSet-CB +D,6,9,10,12,30
+PlantCity,four,5030,PCB-Conf +D,5,8,12,12,30
+PlantCity,four,5030,Active search +D,5,9,11,12,30
+PlantCity,four,5031,PCoreSet +D,6,10,13,15,30
+PlantCity,four,5031,PCoreSet-CB +D,7,8,12,15,30
+PlantCity,four,5031,PCB-Conf +D,7,12,16,16,30
+PlantCity,four,5031,Active search +D,5,10,13,17,30
+PlantCity,four,5032,PCoreSet +D,6,11,14,15,29
+PlantCity,four,5032,PCoreSet-CB +D,6,9,10,12,29
+PlantCity,four,5032,PCB-Conf +D,6,8,9,9,29
+PlantCity,four,5032,Active search +D,4,8,12,16,29
+PlantCity,four,5033,PCoreSet +D,6,9,10,13,29
+PlantCity,four,5033,PCoreSet-CB +D,5,9,11,15,29
+PlantCity,four,5033,PCB-Conf +D,7,11,13,15,29
+PlantCity,four,5033,Active search +D,5,10,16,18,29
+PlantCity,four,5034,PCoreSet +D,6,10,14,14,30
+PlantCity,four,5034,PCoreSet-CB +D,5,6,12,15,30
+PlantCity,four,5034,PCB-Conf +D,4,9,13,16,30
+PlantCity,four,5034,Active search +D,4,9,13,16,30
+PlantCity,four,5035,PCoreSet +D,7,11,17,18,29
+PlantCity,four,5035,PCoreSet-CB +D,7,8,11,13,29
+PlantCity,four,5035,PCB-Conf +D,4,9,11,11,29
+PlantCity,four,5035,Active search +D,3,6,9,11,29
+PlantCity,four,5036,PCoreSet +D,6,10,12,13,30
+PlantCity,four,5036,PCoreSet-CB +D,5,8,9,12,30
+PlantCity,four,5036,PCB-Conf +D,7,9,9,9,30
+PlantCity,four,5036,Active search +D,3,6,11,13,30
+PlantCity,four,5037,PCoreSet +D,7,11,13,13,29
+PlantCity,four,5037,PCoreSet-CB +D,5,9,9,13,29
+PlantCity,four,5037,PCB-Conf +D,7,11,12,13,29
+PlantCity,four,5037,Active search +D,5,10,13,16,29
+PlantCity,four,5038,PCoreSet +D,6,7,12,14,29
+PlantCity,four,5038,PCoreSet-CB +D,4,7,11,12,29
+PlantCity,four,5038,PCB-Conf +D,7,9,11,11,29
+PlantCity,four,5038,Active search +D,5,7,13,16,29
+PlantCity,four,5039,PCoreSet +D,4,9,12,16,29
+PlantCity,four,5039,PCoreSet-CB +D,7,8,9,10,29
+PlantCity,four,5039,PCB-Conf +D,7,8,8,9,29
+PlantCity,four,5039,Active search +D,5,8,12,15,29
+PlantCity,one,5000,PCoreSet +D,5,7,8,10,29
+PlantCity,one,5000,PCoreSet-CB +D,5,6,9,9,29
+PlantCity,one,5000,PCB-Conf +D,6,6,6,7,29
+PlantCity,one,5000,Active search +D,6,9,9,9,29
+PlantCity,one,5001,PCoreSet +D,5,8,13,13,29
+PlantCity,one,5001,PCoreSet-CB +D,4,6,6,6,29
+PlantCity,one,5001,PCB-Conf +D,6,7,8,8,29
+PlantCity,one,5001,Active search +D,5,9,11,11,29
+PlantCity,one,5002,PCoreSet +D,4,7,13,13,30
+PlantCity,one,5002,PCoreSet-CB +D,4,4,6,6,30
+PlantCity,one,5002,PCB-Conf +D,5,6,7,7,30
+PlantCity,one,5002,Active search +D,3,5,7,8,30
+PlantCity,one,5003,PCoreSet +D,6,8,9,10,30
+PlantCity,one,5003,PCoreSet-CB +D,5,7,9,10,30
+PlantCity,one,5003,PCB-Conf +D,5,9,10,10,30
+PlantCity,one,5003,Active search +D,6,8,11,11,30
+PlantCity,one,5004,PCoreSet +D,4,9,13,17,30
+PlantCity,one,5004,PCoreSet-CB +D,3,4,4,5,30
+PlantCity,one,5004,PCB-Conf +D,3,4,4,4,30
+PlantCity,one,5004,Active search +D,5,7,10,11,30
+PlantCity,one,5005,PCoreSet +D,3,3,8,8,30
+PlantCity,one,5005,PCoreSet-CB +D,4,5,6,6,30
+PlantCity,one,5005,PCB-Conf +D,5,5,5,5,30
+PlantCity,one,5005,Active search +D,5,7,10,10,30
+PlantCity,one,5006,PCoreSet +D,2,5,7,9,30
+PlantCity,one,5006,PCoreSet-CB +D,4,5,6,6,30
+PlantCity,one,5006,PCB-Conf +D,3,4,4,5,30
+PlantCity,one,5006,Active search +D,4,6,8,10,30
+PlantCity,one,5007,PCoreSet +D,6,11,12,13,30
+PlantCity,one,5007,PCoreSet-CB +D,6,7,10,11,30
+PlantCity,one,5007,PCB-Conf +D,6,11,11,11,30
+PlantCity,one,5007,Active search +D,6,9,14,14,30
+PlantCity,one,5008,PCoreSet +D,4,7,9,13,29
+PlantCity,one,5008,PCoreSet-CB +D,3,4,5,7,29
+PlantCity,one,5008,PCB-Conf +D,3,4,5,5,29
+PlantCity,one,5008,Active search +D,5,8,9,12,29
+PlantCity,one,5009,PCoreSet +D,5,7,10,11,29
+PlantCity,one,5009,PCoreSet-CB +D,4,6,6,6,29
+PlantCity,one,5009,PCB-Conf +D,3,5,6,6,29
+PlantCity,one,5009,Active search +D,4,6,8,9,29
+PlantCity,one,5010,PCoreSet +D,5,8,9,10,29
+PlantCity,one,5010,PCoreSet-CB +D,4,5,5,5,29
+PlantCity,one,5010,PCB-Conf +D,3,3,4,5,29
+PlantCity,one,5010,Active search +D,4,8,11,12,29
+PlantCity,one,5011,PCoreSet +D,4,8,8,9,29
+PlantCity,one,5011,PCoreSet-CB +D,2,6,6,8,29
+PlantCity,one,5011,PCB-Conf +D,3,6,7,8,29
+PlantCity,one,5011,Active search +D,5,6,8,11,29
+PlantCity,one,5012,PCoreSet +D,4,7,10,12,30
+PlantCity,one,5012,PCoreSet-CB +D,3,5,5,6,30
+PlantCity,one,5012,PCB-Conf +D,3,6,7,7,30
+PlantCity,one,5012,Active search +D,4,6,11,13,30
+PlantCity,one,5013,PCoreSet +D,4,9,11,12,29
+PlantCity,one,5013,PCoreSet-CB +D,4,7,7,7,29
+PlantCity,one,5013,PCB-Conf +D,4,7,8,8,29
+PlantCity,one,5013,Active search +D,4,8,10,12,29
+PlantCity,one,5014,PCoreSet +D,5,9,12,12,29
+PlantCity,one,5014,PCoreSet-CB +D,5,5,5,5,29
+PlantCity,one,5014,PCB-Conf +D,5,5,5,5,29
+PlantCity,one,5014,Active search +D,3,7,12,12,29
+PlantCity,one,5015,PCoreSet +D,5,10,12,14,30
+PlantCity,one,5015,PCoreSet-CB +D,6,8,8,8,30
+PlantCity,one,5015,PCB-Conf +D,6,8,8,8,30
+PlantCity,one,5015,Active search +D,6,8,9,11,30
+PlantCity,one,5016,PCoreSet +D,3,7,8,10,29
+PlantCity,one,5016,PCoreSet-CB +D,2,3,3,3,29
+PlantCity,one,5016,PCB-Conf +D,3,3,3,3,29
+PlantCity,one,5016,Active search +D,3,6,8,9,29
+PlantCity,one,5017,PCoreSet +D,7,11,13,15,30
+PlantCity,one,5017,PCoreSet-CB +D,6,8,10,10,30
+PlantCity,one,5017,PCB-Conf +D,5,10,10,10,30
+PlantCity,one,5017,Active search +D,7,11,12,15,30
+PlantCity,one,5018,PCoreSet +D,6,9,10,11,30
+PlantCity,one,5018,PCoreSet-CB +D,4,7,8,8,30
+PlantCity,one,5018,PCB-Conf +D,5,8,8,8,30
+PlantCity,one,5018,Active search +D,6,7,12,13,30
+PlantCity,one,5019,PCoreSet +D,2,6,8,8,30
+PlantCity,one,5019,PCoreSet-CB +D,4,7,7,7,30
+PlantCity,one,5019,PCB-Conf +D,5,6,6,7,30
+PlantCity,one,5019,Active search +D,3,7,9,10,30
+PlantCity,one,5020,PCoreSet +D,5,7,9,11,30
+PlantCity,one,5020,PCoreSet-CB +D,4,8,9,11,30
+PlantCity,one,5020,PCB-Conf +D,4,9,11,12,30
+PlantCity,one,5020,Active search +D,6,10,12,12,30
+PlantCity,one,5021,PCoreSet +D,5,9,10,14,30
+PlantCity,one,5021,PCoreSet-CB +D,4,6,6,6,30
+PlantCity,one,5021,PCB-Conf +D,6,7,7,7,30
+PlantCity,one,5021,Active search +D,6,9,11,11,30
+PlantCity,one,5022,PCoreSet +D,4,9,11,15,29
+PlantCity,one,5022,PCoreSet-CB +D,6,9,12,13,29
+PlantCity,one,5022,PCB-Conf +D,4,10,10,10,29
+PlantCity,one,5022,Active search +D,5,9,10,13,29
+PlantCity,one,5023,PCoreSet +D,5,9,12,16,30
+PlantCity,one,5023,PCoreSet-CB +D,5,6,8,9,30
+PlantCity,one,5023,PCB-Conf +D,4,7,7,7,30
+PlantCity,one,5023,Active search +D,5,9,11,14,30
+PlantCity,one,5024,PCoreSet +D,3,8,11,12,29
+PlantCity,one,5024,PCoreSet-CB +D,4,6,6,7,29
+PlantCity,one,5024,PCB-Conf +D,5,5,6,6,29
+PlantCity,one,5024,Active search +D,6,7,9,11,29
+PlantCity,one,5025,PCoreSet +D,6,9,12,15,30
+PlantCity,one,5025,PCoreSet-CB +D,5,6,6,6,30
+PlantCity,one,5025,PCB-Conf +D,5,5,5,5,30
+PlantCity,one,5025,Active search +D,6,9,11,13,30
+PlantCity,one,5026,PCoreSet +D,4,7,8,9,29
+PlantCity,one,5026,PCoreSet-CB +D,4,4,5,5,29
+PlantCity,one,5026,PCB-Conf +D,4,5,5,6,29
+PlantCity,one,5026,Active search +D,4,8,12,15,29
+PlantCity,one,5027,PCoreSet +D,6,9,10,12,30
+PlantCity,one,5027,PCoreSet-CB +D,4,7,7,8,30
+PlantCity,one,5027,PCB-Conf +D,4,7,7,7,30
+PlantCity,one,5027,Active search +D,6,10,11,12,30
+PlantCity,one,5028,PCoreSet +D,4,7,9,12,30
+PlantCity,one,5028,PCoreSet-CB +D,4,6,7,7,30
+PlantCity,one,5028,PCB-Conf +D,4,4,5,6,30
+PlantCity,one,5028,Active search +D,6,8,9,11,30
+PlantCity,one,5029,PCoreSet +D,3,5,8,10,30
+PlantCity,one,5029,PCoreSet-CB +D,4,6,7,8,30
+PlantCity,one,5029,PCB-Conf +D,5,5,6,6,30
+PlantCity,one,5029,Active search +D,5,8,8,9,30
+PlantCity,one,5030,PCoreSet +D,4,10,12,13,30
+PlantCity,one,5030,PCoreSet-CB +D,5,6,7,8,30
+PlantCity,one,5030,PCB-Conf +D,4,6,6,6,30
+PlantCity,one,5030,Active search +D,6,8,9,11,30
+PlantCity,one,5031,PCoreSet +D,6,7,10,13,30
+PlantCity,one,5031,PCoreSet-CB +D,6,9,11,12,30
+PlantCity,one,5031,PCB-Conf +D,6,10,10,10,30
+PlantCity,one,5031,Active search +D,6,10,12,16,30
+PlantCity,one,5032,PCoreSet +D,5,8,8,12,29
+PlantCity,one,5032,PCoreSet-CB +D,4,6,6,6,29
+PlantCity,one,5032,PCB-Conf +D,4,6,6,6,29
+PlantCity,one,5032,Active search +D,5,7,8,9,29
+PlantCity,one,5033,PCoreSet +D,4,6,8,8,29
+PlantCity,one,5033,PCoreSet-CB +D,4,4,5,5,29
+PlantCity,one,5033,PCB-Conf +D,4,4,4,4,29
+PlantCity,one,5033,Active search +D,5,7,9,11,29
+PlantCity,one,5034,PCoreSet +D,4,9,11,14,30
+PlantCity,one,5034,PCoreSet-CB +D,3,9,10,10,30
+PlantCity,one,5034,PCB-Conf +D,4,7,9,9,30
+PlantCity,one,5034,Active search +D,5,6,10,11,30
+PlantCity,one,5035,PCoreSet +D,5,5,7,8,29
+PlantCity,one,5035,PCoreSet-CB +D,3,3,3,3,29
+PlantCity,one,5035,PCB-Conf +D,3,4,4,4,29
+PlantCity,one,5035,Active search +D,5,6,7,10,29
+PlantCity,one,5036,PCoreSet +D,5,7,10,10,30
+PlantCity,one,5036,PCoreSet-CB +D,5,5,5,6,30
+PlantCity,one,5036,PCB-Conf +D,5,5,5,5,30
+PlantCity,one,5036,Active search +D,6,8,10,12,30
+PlantCity,one,5037,PCoreSet +D,7,8,10,13,29
+PlantCity,one,5037,PCoreSet-CB +D,5,8,8,9,29
+PlantCity,one,5037,PCB-Conf +D,4,7,8,8,29
+PlantCity,one,5037,Active search +D,6,8,11,12,29
+PlantCity,one,5038,PCoreSet +D,4,8,9,10,29
+PlantCity,one,5038,PCoreSet-CB +D,5,6,6,6,29
+PlantCity,one,5038,PCB-Conf +D,5,6,6,6,29
+PlantCity,one,5038,Active search +D,6,7,9,11,29
+PlantCity,one,5039,PCoreSet +D,4,9,11,11,29
+PlantCity,one,5039,PCoreSet-CB +D,5,6,6,7,29
+PlantCity,one,5039,PCB-Conf +D,6,7,7,7,29
+PlantCity,one,5039,Active search +D,6,8,9,12,29
+PlantCity,absent,5000,PCoreSet +D,4,5,6,7,15
+PlantCity,absent,5000,PCoreSet-CB +D,6,6,6,6,15
+PlantCity,absent,5000,PCB-Conf +D,5,5,6,6,15
+PlantCity,absent,5000,Active search +D,4,6,8,8,15
+PlantCity,absent,5001,PCoreSet +D,4,6,7,8,15
+PlantCity,absent,5001,PCoreSet-CB +D,3,3,3,4,15
+PlantCity,absent,5001,PCB-Conf +D,3,6,6,6,15
+PlantCity,absent,5001,Active search +D,5,6,8,8,15
+PlantCity,absent,5002,PCoreSet +D,4,6,8,9,15
+PlantCity,absent,5002,PCoreSet-CB +D,3,4,5,6,15
+PlantCity,absent,5002,PCB-Conf +D,3,4,4,4,15
+PlantCity,absent,5002,Active search +D,3,4,6,6,15
+PlantCity,absent,5003,PCoreSet +D,6,7,8,10,15
+PlantCity,absent,5003,PCoreSet-CB +D,6,8,9,9,15
+PlantCity,absent,5003,PCB-Conf +D,6,8,10,10,15
+PlantCity,absent,5003,Active search +D,4,7,10,11,15
+PlantCity,absent,5004,PCoreSet +D,4,6,7,8,15
+PlantCity,absent,5004,PCoreSet-CB +D,2,2,4,5,15
+PlantCity,absent,5004,PCB-Conf +D,2,4,4,4,15
+PlantCity,absent,5004,Active search +D,4,6,7,8,15
+PlantCity,absent,5005,PCoreSet +D,3,7,8,8,15
+PlantCity,absent,5005,PCoreSet-CB +D,4,7,8,8,15
+PlantCity,absent,5005,PCB-Conf +D,5,5,7,7,15
+PlantCity,absent,5005,Active search +D,3,5,7,9,15
+PlantCity,absent,5006,PCoreSet +D,1,5,7,9,15
+PlantCity,absent,5006,PCoreSet-CB +D,2,2,3,4,15
+PlantCity,absent,5006,PCB-Conf +D,2,2,2,2,15
+PlantCity,absent,5006,Active search +D,2,3,3,5,15
+PlantCity,absent,5007,PCoreSet +D,5,6,8,9,15
+PlantCity,absent,5007,PCoreSet-CB +D,4,5,6,7,15
+PlantCity,absent,5007,PCB-Conf +D,5,7,7,7,15
+PlantCity,absent,5007,Active search +D,4,8,10,10,15
+PlantCity,absent,5008,PCoreSet +D,4,5,6,8,15
+PlantCity,absent,5008,PCoreSet-CB +D,4,5,5,5,15
+PlantCity,absent,5008,PCB-Conf +D,4,5,5,5,15
+PlantCity,absent,5008,Active search +D,3,6,6,7,15
+PlantCity,absent,5009,PCoreSet +D,4,5,7,7,15
+PlantCity,absent,5009,PCoreSet-CB +D,4,4,4,4,15
+PlantCity,absent,5009,PCB-Conf +D,4,4,4,4,15
+PlantCity,absent,5009,Active search +D,4,5,6,6,15
+PlantCity,absent,5010,PCoreSet +D,4,5,6,6,15
+PlantCity,absent,5010,PCoreSet-CB +D,3,4,4,5,15
+PlantCity,absent,5010,PCB-Conf +D,3,4,4,4,15
+PlantCity,absent,5010,Active search +D,3,6,7,7,15
+PlantCity,absent,5011,PCoreSet +D,3,4,4,5,15
+PlantCity,absent,5011,PCoreSet-CB +D,3,3,3,4,15
+PlantCity,absent,5011,PCB-Conf +D,3,5,5,5,15
+PlantCity,absent,5011,Active search +D,3,4,5,7,15
+PlantCity,absent,5012,PCoreSet +D,2,5,7,10,15
+PlantCity,absent,5012,PCoreSet-CB +D,3,5,5,5,15
+PlantCity,absent,5012,PCB-Conf +D,3,6,6,6,15
+PlantCity,absent,5012,Active search +D,3,4,6,7,15
+PlantCity,absent,5013,PCoreSet +D,4,7,9,10,15
+PlantCity,absent,5013,PCoreSet-CB +D,5,5,6,6,15
+PlantCity,absent,5013,PCB-Conf +D,4,5,7,7,15
+PlantCity,absent,5013,Active search +D,3,6,7,7,15
+PlantCity,absent,5014,PCoreSet +D,3,7,9,9,15
+PlantCity,absent,5014,PCoreSet-CB +D,5,5,5,5,15
+PlantCity,absent,5014,PCB-Conf +D,5,5,5,5,15
+PlantCity,absent,5014,Active search +D,3,6,12,12,15
+PlantCity,absent,5015,PCoreSet +D,4,6,7,7,15
+PlantCity,absent,5015,PCoreSet-CB +D,4,5,5,6,15
+PlantCity,absent,5015,PCB-Conf +D,5,5,5,5,15
+PlantCity,absent,5015,Active search +D,4,6,7,9,15
+PlantCity,absent,5016,PCoreSet +D,2,6,7,8,15
+PlantCity,absent,5016,PCoreSet-CB +D,2,5,6,7,15
+PlantCity,absent,5016,PCB-Conf +D,4,4,4,5,15
+PlantCity,absent,5016,Active search +D,4,7,8,8,15
+PlantCity,absent,5017,PCoreSet +D,4,8,9,9,15
+PlantCity,absent,5017,PCoreSet-CB +D,5,8,9,10,15
+PlantCity,absent,5017,PCB-Conf +D,4,8,10,10,15
+PlantCity,absent,5017,Active search +D,5,7,9,9,15
+PlantCity,absent,5018,PCoreSet +D,4,5,6,8,15
+PlantCity,absent,5018,PCoreSet-CB +D,4,4,4,4,15
+PlantCity,absent,5018,PCB-Conf +D,3,4,4,4,15
+PlantCity,absent,5018,Active search +D,4,4,4,5,15
+PlantCity,absent,5019,PCoreSet +D,4,5,7,7,15
+PlantCity,absent,5019,PCoreSet-CB +D,4,4,4,4,15
+PlantCity,absent,5019,PCB-Conf +D,3,4,5,5,15
+PlantCity,absent,5019,Active search +D,3,7,8,8,15
+PlantCity,absent,5020,PCoreSet +D,4,7,7,8,15
+PlantCity,absent,5020,PCoreSet-CB +D,5,5,6,7,15
+PlantCity,absent,5020,PCB-Conf +D,4,7,7,8,15
+PlantCity,absent,5020,Active search +D,5,7,9,9,15
+PlantCity,absent,5021,PCoreSet +D,5,6,7,7,15
+PlantCity,absent,5021,PCoreSet-CB +D,3,4,5,6,15
+PlantCity,absent,5021,PCB-Conf +D,4,5,5,5,15
+PlantCity,absent,5021,Active search +D,5,5,5,5,15
+PlantCity,absent,5022,PCoreSet +D,2,4,7,9,15
+PlantCity,absent,5022,PCoreSet-CB +D,4,6,7,7,15
+PlantCity,absent,5022,PCB-Conf +D,3,7,7,7,15
+PlantCity,absent,5022,Active search +D,3,6,8,8,15
+PlantCity,absent,5023,PCoreSet +D,4,7,10,12,15
+PlantCity,absent,5023,PCoreSet-CB +D,5,5,6,6,15
+PlantCity,absent,5023,PCB-Conf +D,5,5,6,6,15
+PlantCity,absent,5023,Active search +D,4,8,10,12,15
+PlantCity,absent,5024,PCoreSet +D,4,7,7,7,15
+PlantCity,absent,5024,PCoreSet-CB +D,3,4,6,7,15
+PlantCity,absent,5024,PCB-Conf +D,4,5,5,5,15
+PlantCity,absent,5024,Active search +D,4,5,5,7,15
+PlantCity,absent,5025,PCoreSet +D,7,8,9,10,15
+PlantCity,absent,5025,PCoreSet-CB +D,6,7,8,8,15
+PlantCity,absent,5025,PCB-Conf +D,6,6,6,6,15
+PlantCity,absent,5025,Active search +D,6,9,10,11,15
+PlantCity,absent,5026,PCoreSet +D,2,5,6,6,15
+PlantCity,absent,5026,PCoreSet-CB +D,4,4,4,4,15
+PlantCity,absent,5026,PCB-Conf +D,4,4,5,5,15
+PlantCity,absent,5026,Active search +D,4,7,9,9,15
+PlantCity,absent,5027,PCoreSet +D,5,5,5,6,15
+PlantCity,absent,5027,PCoreSet-CB +D,2,4,4,4,15
+PlantCity,absent,5027,PCB-Conf +D,3,5,5,5,15
+PlantCity,absent,5027,Active search +D,4,7,9,9,15
+PlantCity,absent,5028,PCoreSet +D,7,9,11,11,15
+PlantCity,absent,5028,PCoreSet-CB +D,4,4,5,5,15
+PlantCity,absent,5028,PCB-Conf +D,3,4,4,4,15
+PlantCity,absent,5028,Active search +D,4,6,9,9,15
+PlantCity,absent,5029,PCoreSet +D,4,6,8,9,15
+PlantCity,absent,5029,PCoreSet-CB +D,4,6,7,7,15
+PlantCity,absent,5029,PCB-Conf +D,4,5,5,5,15
+PlantCity,absent,5029,Active search +D,4,4,5,8,15
+PlantCity,absent,5030,PCoreSet +D,4,6,6,6,15
+PlantCity,absent,5030,PCoreSet-CB +D,2,3,3,4,15
+PlantCity,absent,5030,PCB-Conf +D,2,3,4,4,15
+PlantCity,absent,5030,Active search +D,4,5,6,7,15
+PlantCity,absent,5031,PCoreSet +D,5,6,7,9,15
+PlantCity,absent,5031,PCoreSet-CB +D,7,9,9,9,15
+PlantCity,absent,5031,PCB-Conf +D,6,8,9,9,15
+PlantCity,absent,5031,Active search +D,4,6,9,10,15
+PlantCity,absent,5032,PCoreSet +D,4,6,7,8,15
+PlantCity,absent,5032,PCoreSet-CB +D,3,4,4,4,15
+PlantCity,absent,5032,PCB-Conf +D,4,4,4,4,15
+PlantCity,absent,5032,Active search +D,4,6,8,8,15
+PlantCity,absent,5033,PCoreSet +D,3,4,5,5,15
+PlantCity,absent,5033,PCoreSet-CB +D,4,5,5,5,15
+PlantCity,absent,5033,PCB-Conf +D,4,5,5,5,15
+PlantCity,absent,5033,Active search +D,4,5,9,10,15
+PlantCity,absent,5034,PCoreSet +D,2,4,8,8,15
+PlantCity,absent,5034,PCoreSet-CB +D,3,5,5,5,15
+PlantCity,absent,5034,PCB-Conf +D,5,5,5,5,15
+PlantCity,absent,5034,Active search +D,4,4,6,7,15
+PlantCity,absent,5035,PCoreSet +D,3,5,8,9,15
+PlantCity,absent,5035,PCoreSet-CB +D,4,4,4,5,15
+PlantCity,absent,5035,PCB-Conf +D,4,4,4,5,15
+PlantCity,absent,5035,Active search +D,2,4,4,5,15
+PlantCity,absent,5036,PCoreSet +D,3,5,7,7,15
+PlantCity,absent,5036,PCoreSet-CB +D,3,5,6,7,15
+PlantCity,absent,5036,PCB-Conf +D,4,5,7,7,15
+PlantCity,absent,5036,Active search +D,4,7,7,7,15
+PlantCity,absent,5037,PCoreSet +D,4,5,5,5,15
+PlantCity,absent,5037,PCoreSet-CB +D,3,4,4,4,15
+PlantCity,absent,5037,PCB-Conf +D,4,4,4,4,15
+PlantCity,absent,5037,Active search +D,4,4,5,6,15
+PlantCity,absent,5038,PCoreSet +D,4,5,8,8,15
+PlantCity,absent,5038,PCoreSet-CB +D,2,3,4,4,15
+PlantCity,absent,5038,PCB-Conf +D,2,3,3,3,15
+PlantCity,absent,5038,Active search +D,3,4,5,7,15
+PlantCity,absent,5039,PCoreSet +D,3,4,7,8,15
+PlantCity,absent,5039,PCoreSet-CB +D,4,4,4,4,15
+PlantCity,absent,5039,PCB-Conf +D,4,4,4,4,15
+PlantCity,absent,5039,Active search +D,4,6,8,10,15
+PlantCity,four,5000,PF-MA +D,5,9,12,16,29
+PlantCity,four,5001,PF-MA +D,6,10,12,15,29
+PlantCity,four,5002,PF-MA +D,2,5,11,15,30
+PlantCity,four,5003,PF-MA +D,2,7,12,17,30
+PlantCity,four,5004,PF-MA +D,6,10,13,17,30
+PlantCity,four,5005,PF-MA +D,4,9,12,13,30
+PlantCity,four,5006,PF-MA +D,1,5,9,12,30
+PlantCity,four,5007,PF-MA +D,5,10,13,15,30
+PlantCity,four,5008,PF-MA +D,6,9,13,15,29
+PlantCity,four,5009,PF-MA +D,3,8,12,16,29
+PlantCity,four,5010,PF-MA +D,4,7,10,15,29
+PlantCity,four,5011,PF-MA +D,3,7,11,14,29
+PlantCity,four,5012,PF-MA +D,5,11,13,15,30
+PlantCity,four,5013,PF-MA +D,6,10,11,14,29
+PlantCity,four,5014,PF-MA +D,6,12,13,16,29
+PlantCity,four,5015,PF-MA +D,4,10,14,20,30
+PlantCity,four,5016,PF-MA +D,4,7,11,12,29
+PlantCity,four,5017,PF-MA +D,5,9,11,15,30
+PlantCity,four,5018,PF-MA +D,2,5,9,14,30
+PlantCity,four,5019,PF-MA +D,4,8,12,14,30
+PlantCity,one,5000,PF-MA +D,2,8,10,10,29
+PlantCity,one,5001,PF-MA +D,5,11,12,12,29
+PlantCity,one,5002,PF-MA +D,0,3,7,7,30
+PlantCity,one,5003,PF-MA +D,3,6,12,12,30
+PlantCity,one,5004,PF-MA +D,5,7,10,11,30
+PlantCity,one,5005,PF-MA +D,2,6,8,11,30
+PlantCity,one,5006,PF-MA +D,0,2,4,8,30
+PlantCity,one,5007,PF-MA +D,4,9,12,12,30
+PlantCity,one,5008,PF-MA +D,3,7,10,12,29
+PlantCity,one,5009,PF-MA +D,1,4,5,8,29
+PlantCity,one,5010,PF-MA +D,1,6,9,12,29
+PlantCity,one,5011,PF-MA +D,1,5,7,10,29
+PlantCity,one,5012,PF-MA +D,2,8,10,13,30
+PlantCity,one,5013,PF-MA +D,5,8,11,13,29
+PlantCity,one,5014,PF-MA +D,5,10,13,13,29
+PlantCity,one,5015,PF-MA +D,4,9,9,9,30
+PlantCity,one,5016,PF-MA +D,3,7,7,9,29
+PlantCity,one,5017,PF-MA +D,4,9,12,17,30
+PlantCity,one,5018,PF-MA +D,1,4,9,12,30
+PlantCity,one,5019,PF-MA +D,3,8,11,12,30
+PlantCity,absent,5000,PF-MA +D,3,5,6,9,15
+PlantCity,absent,5001,PF-MA +D,5,6,9,9,15
+PlantCity,absent,5002,PF-MA +D,0,2,5,6,15
+PlantCity,absent,5003,PF-MA +D,3,7,10,10,15
+PlantCity,absent,5004,PF-MA +D,4,5,7,8,15
+PlantCity,absent,5005,PF-MA +D,2,5,6,7,15
+PlantCity,absent,5006,PF-MA +D,0,2,3,4,15
+PlantCity,absent,5007,PF-MA +D,5,8,9,9,15
+PlantCity,absent,5008,PF-MA +D,2,5,5,6,15
+PlantCity,absent,5009,PF-MA +D,2,5,7,9,15
+PlantCity,absent,5010,PF-MA +D,2,6,7,8,15
+PlantCity,absent,5011,PF-MA +D,0,4,5,6,15
+PlantCity,absent,5012,PF-MA +D,2,6,6,8,15
+PlantCity,absent,5013,PF-MA +D,5,6,7,9,15
+PlantCity,absent,5014,PF-MA +D,3,5,11,12,15
+PlantCity,absent,5015,PF-MA +D,3,8,8,9,15
+PlantCity,absent,5016,PF-MA +D,4,7,8,8,15
+PlantCity,absent,5017,PF-MA +D,3,7,9,9,15
+PlantCity,absent,5018,PF-MA +D,1,4,5,5,15
+PlantCity,absent,5019,PF-MA +D,3,7,8,8,15
+PlantCity,four,5020,PF-MA +D,6,11,15,18,30
+PlantCity,four,5021,PF-MA +D,4,9,13,14,30
+PlantCity,four,5022,PF-MA +D,3,8,14,18,29
+PlantCity,four,5023,PF-MA +D,5,12,15,18,30
+PlantCity,four,5024,PF-MA +D,5,11,15,18,29
+PlantCity,four,5025,PF-MA +D,4,7,11,17,30
+PlantCity,four,5026,PF-MA +D,7,10,15,18,29
+PlantCity,four,5027,PF-MA +D,6,10,13,19,30
+PlantCity,four,5028,PF-MA +D,6,11,15,18,30
+PlantCity,four,5029,PF-MA +D,4,8,9,13,30
+PlantCity,four,5030,PF-MA +D,3,8,10,12,30
+PlantCity,four,5031,PF-MA +D,5,11,14,17,30
+PlantCity,four,5032,PF-MA +D,6,10,14,17,29
+PlantCity,four,5033,PF-MA +D,6,10,15,16,29
+PlantCity,four,5034,PF-MA +D,4,8,12,15,30
+PlantCity,four,5035,PF-MA +D,3,6,10,11,29
+PlantCity,four,5036,PF-MA +D,5,10,13,15,30
+PlantCity,four,5037,PF-MA +D,2,7,12,14,29
+PlantCity,four,5038,PF-MA +D,4,9,12,14,29
+PlantCity,four,5039,PF-MA +D,5,8,12,14,29
+PlantCity,one,5020,PF-MA +D,2,4,9,12,30
+PlantCity,one,5021,PF-MA +D,0,5,10,12,30
+PlantCity,one,5022,PF-MA +D,1,6,9,12,29
+PlantCity,one,5023,PF-MA +D,3,8,11,14,30
+PlantCity,one,5024,PF-MA +D,4,8,11,14,29
+PlantCity,one,5025,PF-MA +D,3,10,14,16,30
+PlantCity,one,5026,PF-MA +D,4,8,12,15,29
+PlantCity,one,5027,PF-MA +D,6,11,11,14,30
+PlantCity,one,5028,PF-MA +D,4,9,9,11,30
+PlantCity,one,5029,PF-MA +D,5,9,9,11,30
+PlantCity,one,5030,PF-MA +D,2,8,9,10,30
+PlantCity,one,5031,PF-MA +D,4,10,12,16,30
+PlantCity,one,5032,PF-MA +D,5,7,8,9,29
+PlantCity,one,5033,PF-MA +D,5,8,9,11,29
+PlantCity,one,5034,PF-MA +D,1,4,7,10,30
+PlantCity,one,5035,PF-MA +D,1,3,8,8,29
+PlantCity,one,5036,PF-MA +D,3,7,11,13,30
+PlantCity,one,5037,PF-MA +D,0,4,10,11,29
+PlantCity,one,5038,PF-MA +D,4,6,8,10,29
+PlantCity,one,5039,PF-MA +D,6,9,9,12,29
+PlantCity,absent,5020,PF-MA +D,1,2,5,8,15
+PlantCity,absent,5021,PF-MA +D,1,5,7,7,15
+PlantCity,absent,5022,PF-MA +D,2,5,8,9,15
+PlantCity,absent,5023,PF-MA +D,3,7,9,9,15
+PlantCity,absent,5024,PF-MA +D,4,5,6,8,15
+PlantCity,absent,5025,PF-MA +D,3,9,9,11,15
+PlantCity,absent,5026,PF-MA +D,4,7,9,9,15
+PlantCity,absent,5027,PF-MA +D,5,8,8,8,15
+PlantCity,absent,5028,PF-MA +D,3,7,7,8,15
+PlantCity,absent,5029,PF-MA +D,4,5,7,9,15
+PlantCity,absent,5030,PF-MA +D,2,5,6,7,15
+PlantCity,absent,5031,PF-MA +D,4,8,10,11,15
+PlantCity,absent,5032,PF-MA +D,4,6,7,7,15
+PlantCity,absent,5033,PF-MA +D,3,5,6,8,15
+PlantCity,absent,5034,PF-MA +D,1,4,6,7,15
+PlantCity,absent,5035,PF-MA +D,1,3,4,5,15
+PlantCity,absent,5036,PF-MA +D,3,6,6,6,15
+PlantCity,absent,5037,PF-MA +D,1,2,5,5,15
+PlantCity,absent,5038,PF-MA +D,4,4,6,7,15
+PlantCity,absent,5039,PF-MA +D,4,6,8,9,15
+PlantWild,four,5100,PCoreSet +D,6,6,8,8,15
+PlantWild,four,5100,PCoreSet-CB +D,4,7,11,11,15
+PlantWild,four,5100,PCB-Conf +D,7,10,10,10,15
+PlantWild,four,5100,Active search +D,3,7,12,13,15
+PlantWild,four,5101,PCoreSet +D,7,8,11,13,18
+PlantWild,four,5101,PCoreSet-CB +D,3,4,6,10,18
+PlantWild,four,5101,PCB-Conf +D,5,9,14,14,18
+PlantWild,four,5101,Active search +D,3,8,11,12,18
+PlantWild,four,5102,PCoreSet +D,7,9,9,9,16
+PlantWild,four,5102,PCoreSet-CB +D,5,7,9,11,16
+PlantWild,four,5102,PCB-Conf +D,6,11,11,12,16
+PlantWild,four,5102,Active search +D,3,6,9,11,16
+PlantWild,four,5103,PCoreSet +D,6,7,8,9,17
+PlantWild,four,5103,PCoreSet-CB +D,5,7,9,11,17
+PlantWild,four,5103,PCB-Conf +D,6,10,12,13,17
+PlantWild,four,5103,Active search +D,5,10,12,13,17
+PlantWild,four,5104,PCoreSet +D,7,11,11,12,19
+PlantWild,four,5104,PCoreSet-CB +D,7,7,10,10,19
+PlantWild,four,5104,PCB-Conf +D,6,11,13,13,19
+PlantWild,four,5104,Active search +D,5,8,11,14,19
+PlantWild,four,5105,PCoreSet +D,7,9,10,11,18
+PlantWild,four,5105,PCoreSet-CB +D,4,6,11,14,18
+PlantWild,four,5105,PCB-Conf +D,7,11,11,12,18
+PlantWild,four,5105,Active search +D,4,8,14,14,18
+PlantWild,four,5106,PCoreSet +D,7,10,10,11,18
+PlantWild,four,5106,PCoreSet-CB +D,4,5,8,9,18
+PlantWild,four,5106,PCB-Conf +D,4,9,13,13,18
+PlantWild,four,5106,Active search +D,4,8,11,12,18
+PlantWild,four,5107,PCoreSet +D,7,10,10,11,17
+PlantWild,four,5107,PCoreSet-CB +D,5,7,10,13,17
+PlantWild,four,5107,PCB-Conf +D,5,12,12,13,17
+PlantWild,four,5107,Active search +D,3,8,11,13,17
+PlantWild,four,5108,PCoreSet +D,6,9,11,13,17
+PlantWild,four,5108,PCoreSet-CB +D,3,3,8,9,17
+PlantWild,four,5108,PCB-Conf +D,4,9,11,11,17
+PlantWild,four,5108,Active search +D,3,6,10,13,17
+PlantWild,four,5109,PCoreSet +D,6,8,9,9,17
+PlantWild,four,5109,PCoreSet-CB +D,4,5,10,11,17
+PlantWild,four,5109,PCB-Conf +D,6,11,13,13,17
+PlantWild,four,5109,Active search +D,4,7,9,12,17
+PlantWild,four,5110,PCoreSet +D,7,9,10,11,19
+PlantWild,four,5110,PCoreSet-CB +D,5,8,10,13,19
+PlantWild,four,5110,PCB-Conf +D,6,12,14,14,19
+PlantWild,four,5110,Active search +D,5,8,12,15,19
+PlantWild,four,5111,PCoreSet +D,7,10,12,13,18
+PlantWild,four,5111,PCoreSet-CB +D,5,7,8,11,18
+PlantWild,four,5111,PCB-Conf +D,6,11,14,14,18
+PlantWild,four,5111,Active search +D,5,10,13,14,18
+PlantWild,four,5112,PCoreSet +D,7,12,12,12,19
+PlantWild,four,5112,PCoreSet-CB +D,3,5,7,11,19
+PlantWild,four,5112,PCB-Conf +D,6,10,12,13,19
+PlantWild,four,5112,Active search +D,4,7,12,13,19
+PlantWild,four,5113,PCoreSet +D,7,9,9,9,16
+PlantWild,four,5113,PCoreSet-CB +D,6,7,9,9,16
+PlantWild,four,5113,PCB-Conf +D,4,9,9,10,16
+PlantWild,four,5113,Active search +D,4,8,10,11,16
+PlantWild,four,5114,PCoreSet +D,7,8,9,9,18
+PlantWild,four,5114,PCoreSet-CB +D,5,8,9,12,18
+PlantWild,four,5114,PCB-Conf +D,5,11,14,15,18
+PlantWild,four,5114,Active search +D,4,8,11,14,18
+PlantWild,four,5115,PCoreSet +D,7,9,11,11,19
+PlantWild,four,5115,PCoreSet-CB +D,5,6,11,11,19
+PlantWild,four,5115,PCB-Conf +D,5,10,11,12,19
+PlantWild,four,5115,Active search +D,5,9,12,13,19
+PlantWild,four,5116,PCoreSet +D,7,10,11,13,20
+PlantWild,four,5116,PCoreSet-CB +D,4,10,10,14,20
+PlantWild,four,5116,PCB-Conf +D,7,12,14,15,20
+PlantWild,four,5116,Active search +D,5,9,12,14,20
+PlantWild,four,5117,PCoreSet +D,5,6,6,6,14
+PlantWild,four,5117,PCoreSet-CB +D,2,4,6,10,14
+PlantWild,four,5117,PCB-Conf +D,5,9,10,10,14
+PlantWild,four,5117,Active search +D,4,8,10,12,14
+PlantWild,four,5118,PCoreSet +D,7,9,10,10,18
+PlantWild,four,5118,PCoreSet-CB +D,4,6,9,11,18
+PlantWild,four,5118,PCB-Conf +D,5,9,11,14,18
+PlantWild,four,5118,Active search +D,5,9,13,13,18
+PlantWild,four,5119,PCoreSet +D,7,9,10,10,17
+PlantWild,four,5119,PCoreSet-CB +D,4,7,10,12,17
+PlantWild,four,5119,PCB-Conf +D,4,10,12,14,17
+PlantWild,four,5119,Active search +D,3,7,11,12,17
+PlantWild,four,5120,PCoreSet +D,7,10,12,13,19
+PlantWild,four,5120,PCoreSet-CB +D,4,5,10,12,19
+PlantWild,four,5120,PCB-Conf +D,5,10,14,14,19
+PlantWild,four,5120,Active search +D,3,7,11,14,19
+PlantWild,four,5121,PCoreSet +D,6,8,8,9,16
+PlantWild,four,5121,PCoreSet-CB +D,6,7,7,10,16
+PlantWild,four,5121,PCB-Conf +D,5,10,11,11,16
+PlantWild,four,5121,Active search +D,4,8,11,12,16
+PlantWild,four,5122,PCoreSet +D,5,6,7,8,15
+PlantWild,four,5122,PCoreSet-CB +D,6,6,11,12,15
+PlantWild,four,5122,PCB-Conf +D,6,9,11,11,15
+PlantWild,four,5122,Active search +D,3,6,9,12,15
+PlantWild,four,5123,PCoreSet +D,6,7,8,9,16
+PlantWild,four,5123,PCoreSet-CB +D,3,6,7,10,16
+PlantWild,four,5123,PCB-Conf +D,6,9,10,11,16
+PlantWild,four,5123,Active search +D,4,8,11,12,16
+PlantWild,four,5124,PCoreSet +D,6,8,10,11,18
+PlantWild,four,5124,PCoreSet-CB +D,5,5,7,10,18
+PlantWild,four,5124,PCB-Conf +D,7,12,13,14,18
+PlantWild,four,5124,Active search +D,5,9,12,15,18
+PlantWild,four,5125,PCoreSet +D,7,8,10,11,18
+PlantWild,four,5125,PCoreSet-CB +D,5,7,8,12,18
+PlantWild,four,5125,PCB-Conf +D,5,12,14,15,18
+PlantWild,four,5125,Active search +D,5,9,13,15,18
+PlantWild,four,5126,PCoreSet +D,7,9,11,12,18
+PlantWild,four,5126,PCoreSet-CB +D,2,4,6,9,18
+PlantWild,four,5126,PCB-Conf +D,6,11,12,13,18
+PlantWild,four,5126,Active search +D,5,9,11,13,18
+PlantWild,four,5127,PCoreSet +D,7,8,9,10,16
+PlantWild,four,5127,PCoreSet-CB +D,6,7,10,11,16
+PlantWild,four,5127,PCB-Conf +D,7,13,13,13,16
+PlantWild,four,5127,Active search +D,4,9,13,13,16
+PlantWild,four,5128,PCoreSet +D,7,8,8,8,14
+PlantWild,four,5128,PCoreSet-CB +D,4,6,8,9,14
+PlantWild,four,5128,PCB-Conf +D,5,9,9,10,14
+PlantWild,four,5128,Active search +D,4,6,9,10,14
+PlantWild,four,5129,PCoreSet +D,7,10,10,11,17
+PlantWild,four,5129,PCoreSet-CB +D,4,5,9,9,17
+PlantWild,four,5129,PCB-Conf +D,7,11,11,11,17
+PlantWild,four,5129,Active search +D,4,9,12,12,17
+PlantWild,four,5130,PCoreSet +D,7,9,10,10,17
+PlantWild,four,5130,PCoreSet-CB +D,4,5,8,10,17
+PlantWild,four,5130,PCB-Conf +D,5,11,12,12,17
+PlantWild,four,5130,Active search +D,4,6,9,11,17
+PlantWild,four,5131,PCoreSet +D,7,8,10,10,16
+PlantWild,four,5131,PCoreSet-CB +D,4,6,7,9,16
+PlantWild,four,5131,PCB-Conf +D,3,8,9,10,16
+PlantWild,four,5131,Active search +D,3,7,9,11,16
+PlantWild,four,5132,PCoreSet +D,7,11,11,11,18
+PlantWild,four,5132,PCoreSet-CB +D,3,4,8,10,18
+PlantWild,four,5132,PCB-Conf +D,5,12,13,13,18
+PlantWild,four,5132,Active search +D,4,10,12,12,18
+PlantWild,four,5133,PCoreSet +D,7,9,12,13,18
+PlantWild,four,5133,PCoreSet-CB +D,3,7,9,11,18
+PlantWild,four,5133,PCB-Conf +D,4,8,12,12,18
+PlantWild,four,5133,Active search +D,3,8,11,12,18
+PlantWild,four,5134,PCoreSet +D,7,9,9,10,17
+PlantWild,four,5134,PCoreSet-CB +D,5,5,10,10,17
+PlantWild,four,5134,PCB-Conf +D,6,11,12,14,17
+PlantWild,four,5134,Active search +D,5,10,12,15,17
+PlantWild,four,5135,PCoreSet +D,7,8,9,10,16
+PlantWild,four,5135,PCoreSet-CB +D,3,4,6,9,16
+PlantWild,four,5135,PCB-Conf +D,5,9,10,10,16
+PlantWild,four,5135,Active search +D,4,9,10,12,16
+PlantWild,four,5136,PCoreSet +D,7,10,12,13,19
+PlantWild,four,5136,PCoreSet-CB +D,5,7,9,12,19
+PlantWild,four,5136,PCB-Conf +D,5,11,14,14,19
+PlantWild,four,5136,Active search +D,3,9,13,13,19
+PlantWild,four,5137,PCoreSet +D,6,9,11,12,16
+PlantWild,four,5137,PCoreSet-CB +D,3,8,9,12,16
+PlantWild,four,5137,PCB-Conf +D,6,11,12,12,16
+PlantWild,four,5137,Active search +D,3,9,11,12,16
+PlantWild,four,5138,PCoreSet +D,5,6,9,9,16
+PlantWild,four,5138,PCoreSet-CB +D,3,3,8,10,16
+PlantWild,four,5138,PCB-Conf +D,7,12,13,13,16
+PlantWild,four,5138,Active search +D,4,8,11,14,16
+PlantWild,four,5139,PCoreSet +D,5,6,6,6,15
+PlantWild,four,5139,PCoreSet-CB +D,4,6,6,8,15
+PlantWild,four,5139,PCB-Conf +D,6,9,10,10,15
+PlantWild,four,5139,Active search +D,3,8,9,10,15
+PlantWild,one,5100,PCoreSet +D,4,5,7,7,15
+PlantWild,one,5100,PCoreSet-CB +D,4,6,6,6,15
+PlantWild,one,5100,PCB-Conf +D,4,5,7,7,15
+PlantWild,one,5100,Active search +D,4,5,7,8,15
+PlantWild,one,5101,PCoreSet +D,4,6,8,8,18
+PlantWild,one,5101,PCoreSet-CB +D,1,1,4,7,18
+PlantWild,one,5101,PCB-Conf +D,2,5,8,10,18
+PlantWild,one,5101,Active search +D,5,6,9,10,18
+PlantWild,one,5102,PCoreSet +D,4,5,7,8,16
+PlantWild,one,5102,PCoreSet-CB +D,2,6,7,8,16
+PlantWild,one,5102,PCB-Conf +D,5,8,8,8,16
+PlantWild,one,5102,Active search +D,3,6,7,7,16
+PlantWild,one,5103,PCoreSet +D,5,5,6,6,17
+PlantWild,one,5103,PCoreSet-CB +D,0,4,6,6,17
+PlantWild,one,5103,PCB-Conf +D,3,6,6,6,17
+PlantWild,one,5103,Active search +D,5,7,8,8,17
+PlantWild,one,5104,PCoreSet +D,7,10,12,13,19
+PlantWild,one,5104,PCoreSet-CB +D,6,12,13,13,19
+PlantWild,one,5104,PCB-Conf +D,5,9,12,12,19
+PlantWild,one,5104,Active search +D,7,10,12,12,19
+PlantWild,one,5105,PCoreSet +D,5,8,9,10,18
+PlantWild,one,5105,PCoreSet-CB +D,2,8,9,9,18
+PlantWild,one,5105,PCB-Conf +D,6,8,9,9,18
+PlantWild,one,5105,Active search +D,4,8,10,10,18
+PlantWild,one,5106,PCoreSet +D,6,8,8,9,18
+PlantWild,one,5106,PCoreSet-CB +D,2,5,6,9,18
+PlantWild,one,5106,PCB-Conf +D,3,7,9,10,18
+PlantWild,one,5106,Active search +D,4,5,9,9,18
+PlantWild,one,5107,PCoreSet +D,5,7,7,8,17
+PlantWild,one,5107,PCoreSet-CB +D,1,4,6,6,17
+PlantWild,one,5107,PCB-Conf +D,4,5,6,6,17
+PlantWild,one,5107,Active search +D,5,7,9,9,17
+PlantWild,one,5108,PCoreSet +D,4,8,9,9,17
+PlantWild,one,5108,PCoreSet-CB +D,1,3,6,8,17
+PlantWild,one,5108,PCB-Conf +D,2,5,9,9,17
+PlantWild,one,5108,Active search +D,4,8,8,8,17
+PlantWild,one,5109,PCoreSet +D,6,6,6,6,17
+PlantWild,one,5109,PCoreSet-CB +D,1,2,4,6,17
+PlantWild,one,5109,PCB-Conf +D,6,6,7,7,17
+PlantWild,one,5109,Active search +D,5,6,8,9,17
+PlantWild,one,5110,PCoreSet +D,5,6,7,8,19
+PlantWild,one,5110,PCoreSet-CB +D,3,4,6,8,19
+PlantWild,one,5110,PCB-Conf +D,6,10,11,11,19
+PlantWild,one,5110,Active search +D,6,9,11,12,19
+PlantWild,one,5111,PCoreSet +D,7,9,11,12,18
+PlantWild,one,5111,PCoreSet-CB +D,7,9,12,12,18
+PlantWild,one,5111,PCB-Conf +D,5,9,13,13,18
+PlantWild,one,5111,Active search +D,6,9,11,12,18
+PlantWild,one,5112,PCoreSet +D,5,8,11,11,19
+PlantWild,one,5112,PCoreSet-CB +D,2,6,8,10,19
+PlantWild,one,5112,PCB-Conf +D,3,6,8,9,19
+PlantWild,one,5112,Active search +D,5,7,8,8,19
+PlantWild,one,5113,PCoreSet +D,6,7,7,7,16
+PlantWild,one,5113,PCoreSet-CB +D,4,6,7,9,16
+PlantWild,one,5113,PCB-Conf +D,6,8,8,8,16
+PlantWild,one,5113,Active search +D,5,8,9,10,16
+PlantWild,one,5114,PCoreSet +D,6,7,7,7,18
+PlantWild,one,5114,PCoreSet-CB +D,2,6,7,7,18
+PlantWild,one,5114,PCB-Conf +D,4,7,7,7,18
+PlantWild,one,5114,Active search +D,4,6,6,8,18
+PlantWild,one,5115,PCoreSet +D,7,9,10,11,19
+PlantWild,one,5115,PCoreSet-CB +D,3,5,8,9,19
+PlantWild,one,5115,PCB-Conf +D,5,9,11,11,19
+PlantWild,one,5115,Active search +D,7,10,11,12,19
+PlantWild,one,5116,PCoreSet +D,6,10,11,11,20
+PlantWild,one,5116,PCoreSet-CB +D,5,8,9,9,20
+PlantWild,one,5116,PCB-Conf +D,5,9,10,10,20
+PlantWild,one,5116,Active search +D,7,9,9,10,20
+PlantWild,one,5117,PCoreSet +D,3,3,4,5,14
+PlantWild,one,5117,PCoreSet-CB +D,3,4,5,6,14
+PlantWild,one,5117,PCB-Conf +D,4,6,6,6,14
+PlantWild,one,5117,Active search +D,3,4,6,8,14
+PlantWild,one,5118,PCoreSet +D,5,9,9,9,18
+PlantWild,one,5118,PCoreSet-CB +D,2,3,5,9,18
+PlantWild,one,5118,PCB-Conf +D,3,8,8,10,18
+PlantWild,one,5118,Active search +D,5,7,9,10,18
+PlantWild,one,5119,PCoreSet +D,6,7,7,8,17
+PlantWild,one,5119,PCoreSet-CB +D,3,5,8,8,17
+PlantWild,one,5119,PCB-Conf +D,6,9,9,10,17
+PlantWild,one,5119,Active search +D,5,7,9,9,17
+PlantWild,one,5120,PCoreSet +D,7,8,9,10,19
+PlantWild,one,5120,PCoreSet-CB +D,3,6,8,8,19
+PlantWild,one,5120,PCB-Conf +D,5,7,8,8,19
+PlantWild,one,5120,Active search +D,5,8,10,10,19
+PlantWild,one,5121,PCoreSet +D,3,7,8,9,16
+PlantWild,one,5121,PCoreSet-CB +D,5,6,8,10,16
+PlantWild,one,5121,PCB-Conf +D,5,7,9,10,16
+PlantWild,one,5121,Active search +D,5,8,10,12,16
+PlantWild,one,5122,PCoreSet +D,3,5,7,7,15
+PlantWild,one,5122,PCoreSet-CB +D,3,6,7,8,15
+PlantWild,one,5122,PCB-Conf +D,2,7,9,9,15
+PlantWild,one,5122,Active search +D,4,6,8,9,15
+PlantWild,one,5123,PCoreSet +D,4,4,4,5,16
+PlantWild,one,5123,PCoreSet-CB +D,1,2,6,7,16
+PlantWild,one,5123,PCB-Conf +D,4,5,7,7,16
+PlantWild,one,5123,Active search +D,5,5,6,7,16
+PlantWild,one,5124,PCoreSet +D,4,6,7,8,18
+PlantWild,one,5124,PCoreSet-CB +D,3,3,6,10,18
+PlantWild,one,5124,PCB-Conf +D,2,7,9,10,18
+PlantWild,one,5124,Active search +D,4,8,9,9,18
+PlantWild,one,5125,PCoreSet +D,6,9,10,11,18
+PlantWild,one,5125,PCoreSet-CB +D,2,6,8,10,18
+PlantWild,one,5125,PCB-Conf +D,3,8,10,12,18
+PlantWild,one,5125,Active search +D,7,10,13,16,18
+PlantWild,one,5126,PCoreSet +D,5,8,10,10,18
+PlantWild,one,5126,PCoreSet-CB +D,2,3,6,6,18
+PlantWild,one,5126,PCB-Conf +D,4,7,8,8,18
+PlantWild,one,5126,Active search +D,5,7,8,9,18
+PlantWild,one,5127,PCoreSet +D,5,7,7,9,16
+PlantWild,one,5127,PCoreSet-CB +D,5,8,9,9,16
+PlantWild,one,5127,PCB-Conf +D,5,8,9,9,16
+PlantWild,one,5127,Active search +D,4,7,9,11,16
+PlantWild,one,5128,PCoreSet +D,3,6,7,7,14
+PlantWild,one,5128,PCoreSet-CB +D,3,5,8,9,14
+PlantWild,one,5128,PCB-Conf +D,4,7,8,8,14
+PlantWild,one,5128,Active search +D,3,5,7,8,14
+PlantWild,one,5129,PCoreSet +D,5,5,6,8,17
+PlantWild,one,5129,PCoreSet-CB +D,5,7,8,9,17
+PlantWild,one,5129,PCB-Conf +D,5,9,10,10,17
+PlantWild,one,5129,Active search +D,6,8,9,9,17
+PlantWild,one,5130,PCoreSet +D,4,7,7,8,17
+PlantWild,one,5130,PCoreSet-CB +D,1,3,7,8,17
+PlantWild,one,5130,PCB-Conf +D,4,7,7,8,17
+PlantWild,one,5130,Active search +D,3,5,5,5,17
+PlantWild,one,5131,PCoreSet +D,4,5,5,5,16
+PlantWild,one,5131,PCoreSet-CB +D,2,2,3,5,16
+PlantWild,one,5131,PCB-Conf +D,2,4,4,4,16
+PlantWild,one,5131,Active search +D,5,5,5,5,16
+PlantWild,one,5132,PCoreSet +D,6,7,8,8,18
+PlantWild,one,5132,PCoreSet-CB +D,2,2,4,7,18
+PlantWild,one,5132,PCB-Conf +D,2,7,8,8,18
+PlantWild,one,5132,Active search +D,4,6,8,9,18
+PlantWild,one,5133,PCoreSet +D,5,9,10,11,18
+PlantWild,one,5133,PCoreSet-CB +D,3,4,8,8,18
+PlantWild,one,5133,PCB-Conf +D,3,7,8,9,18
+PlantWild,one,5133,Active search +D,6,8,9,9,18
+PlantWild,one,5134,PCoreSet +D,6,7,8,8,17
+PlantWild,one,5134,PCoreSet-CB +D,2,4,6,8,17
+PlantWild,one,5134,PCB-Conf +D,4,8,9,10,17
+PlantWild,one,5134,Active search +D,5,8,11,12,17
+PlantWild,one,5135,PCoreSet +D,3,5,7,7,16
+PlantWild,one,5135,PCoreSet-CB +D,2,5,6,6,16
+PlantWild,one,5135,PCB-Conf +D,2,5,7,7,16
+PlantWild,one,5135,Active search +D,3,5,6,7,16
+PlantWild,one,5136,PCoreSet +D,6,10,10,11,19
+PlantWild,one,5136,PCoreSet-CB +D,4,6,10,11,19
+PlantWild,one,5136,PCB-Conf +D,2,6,11,12,19
+PlantWild,one,5136,Active search +D,7,10,11,11,19
+PlantWild,one,5137,PCoreSet +D,5,7,7,7,16
+PlantWild,one,5137,PCoreSet-CB +D,3,5,9,10,16
+PlantWild,one,5137,PCB-Conf +D,3,10,11,11,16
+PlantWild,one,5137,Active search +D,6,7,8,10,16
+PlantWild,one,5138,PCoreSet +D,4,6,6,7,16
+PlantWild,one,5138,PCoreSet-CB +D,1,3,6,7,16
+PlantWild,one,5138,PCB-Conf +D,4,6,8,8,16
+PlantWild,one,5138,Active search +D,2,7,7,7,16
+PlantWild,one,5139,PCoreSet +D,4,5,5,5,15
+PlantWild,one,5139,PCoreSet-CB +D,3,3,4,4,15
+PlantWild,one,5139,PCB-Conf +D,3,4,4,4,15
+PlantWild,one,5139,Active search +D,4,5,5,6,15
+PlantWild,absent,5100,PCoreSet +D,2,5,6,6,7
+PlantWild,absent,5100,PCoreSet-CB +D,2,3,3,3,7
+PlantWild,absent,5100,PCB-Conf +D,3,5,5,5,7
+PlantWild,absent,5100,Active search +D,2,3,5,6,7
+PlantWild,absent,5101,PCoreSet +D,4,5,6,6,9
+PlantWild,absent,5101,PCoreSet-CB +D,1,1,5,6,9
+PlantWild,absent,5101,PCB-Conf +D,2,5,5,6,9
+PlantWild,absent,5101,Active search +D,4,4,5,7,9
+PlantWild,absent,5102,PCoreSet +D,4,5,5,5,8
+PlantWild,absent,5102,PCoreSet-CB +D,3,4,5,5,8
+PlantWild,absent,5102,PCB-Conf +D,4,5,5,6,8
+PlantWild,absent,5102,Active search +D,2,3,5,5,8
+PlantWild,absent,5103,PCoreSet +D,3,3,3,4,9
+PlantWild,absent,5103,PCoreSet-CB +D,2,3,5,5,9
+PlantWild,absent,5103,PCB-Conf +D,2,3,4,4,9
+PlantWild,absent,5103,Active search +D,5,6,6,6,9
+PlantWild,absent,5104,PCoreSet +D,5,6,6,6,9
+PlantWild,absent,5104,PCoreSet-CB +D,4,5,6,6,9
+PlantWild,absent,5104,PCB-Conf +D,4,6,7,7,9
+PlantWild,absent,5104,Active search +D,5,6,6,7,9
+PlantWild,absent,5105,PCoreSet +D,3,4,4,6,9
+PlantWild,absent,5105,PCoreSet-CB +D,1,2,3,5,9
+PlantWild,absent,5105,PCB-Conf +D,4,4,5,6,9
+PlantWild,absent,5105,Active search +D,3,5,6,6,9
+PlantWild,absent,5106,PCoreSet +D,4,4,5,5,9
+PlantWild,absent,5106,PCoreSet-CB +D,2,4,5,6,9
+PlantWild,absent,5106,PCB-Conf +D,3,6,7,7,9
+PlantWild,absent,5106,Active search +D,4,5,7,8,9
+PlantWild,absent,5107,PCoreSet +D,5,5,5,5,9
+PlantWild,absent,5107,PCoreSet-CB +D,2,4,5,5,9
+PlantWild,absent,5107,PCB-Conf +D,3,5,5,5,9
+PlantWild,absent,5107,Active search +D,3,4,5,6,9
+PlantWild,absent,5108,PCoreSet +D,3,6,6,6,9
+PlantWild,absent,5108,PCoreSet-CB +D,1,3,4,4,9
+PlantWild,absent,5108,PCB-Conf +D,4,5,5,5,9
+PlantWild,absent,5108,Active search +D,2,4,5,5,9
+PlantWild,absent,5109,PCoreSet +D,4,6,6,6,9
+PlantWild,absent,5109,PCoreSet-CB +D,2,5,5,5,9
+PlantWild,absent,5109,PCB-Conf +D,5,8,8,8,9
+PlantWild,absent,5109,Active search +D,4,5,7,8,9
+PlantWild,absent,5110,PCoreSet +D,4,5,5,5,9
+PlantWild,absent,5110,PCoreSet-CB +D,1,3,5,5,9
+PlantWild,absent,5110,PCB-Conf +D,3,4,5,6,9
+PlantWild,absent,5110,Active search +D,4,5,5,6,9
+PlantWild,absent,5111,PCoreSet +D,5,6,6,6,9
+PlantWild,absent,5111,PCoreSet-CB +D,4,4,5,6,9
+PlantWild,absent,5111,PCB-Conf +D,4,6,6,7,9
+PlantWild,absent,5111,Active search +D,4,5,6,6,9
+PlantWild,absent,5112,PCoreSet +D,6,6,7,7,9
+PlantWild,absent,5112,PCoreSet-CB +D,3,5,7,8,9
+PlantWild,absent,5112,PCB-Conf +D,4,6,6,6,9
+PlantWild,absent,5112,Active search +D,4,7,7,8,9
+PlantWild,absent,5113,PCoreSet +D,5,5,5,5,8
+PlantWild,absent,5113,PCoreSet-CB +D,3,4,5,5,8
+PlantWild,absent,5113,PCB-Conf +D,3,5,5,5,8
+PlantWild,absent,5113,Active search +D,5,6,6,6,8
+PlantWild,absent,5114,PCoreSet +D,2,5,5,6,9
+PlantWild,absent,5114,PCoreSet-CB +D,2,4,6,6,9
+PlantWild,absent,5114,PCB-Conf +D,2,4,5,5,9
+PlantWild,absent,5114,Active search +D,2,4,4,6,9
+PlantWild,absent,5115,PCoreSet +D,4,4,4,4,9
+PlantWild,absent,5115,PCoreSet-CB +D,1,2,4,5,9
+PlantWild,absent,5115,PCB-Conf +D,2,4,4,4,9
+PlantWild,absent,5115,Active search +D,4,5,5,5,9
+PlantWild,absent,5116,PCoreSet +D,5,6,6,7,10
+PlantWild,absent,5116,PCoreSet-CB +D,4,6,6,6,10
+PlantWild,absent,5116,PCB-Conf +D,5,7,7,7,10
+PlantWild,absent,5116,Active search +D,5,5,6,7,10
+PlantWild,absent,5117,PCoreSet +D,2,2,3,4,7
+PlantWild,absent,5117,PCoreSet-CB +D,1,2,3,4,7
+PlantWild,absent,5117,PCB-Conf +D,3,5,5,5,7
+PlantWild,absent,5117,Active search +D,2,2,4,6,7
+PlantWild,absent,5118,PCoreSet +D,4,5,5,6,9
+PlantWild,absent,5118,PCoreSet-CB +D,2,4,6,7,9
+PlantWild,absent,5118,PCB-Conf +D,3,4,5,6,9
+PlantWild,absent,5118,Active search +D,4,5,7,7,9
+PlantWild,absent,5119,PCoreSet +D,4,4,5,5,9
+PlantWild,absent,5119,PCoreSet-CB +D,2,6,6,6,9
+PlantWild,absent,5119,PCB-Conf +D,3,6,6,6,9
+PlantWild,absent,5119,Active search +D,3,5,5,5,9
+PlantWild,absent,5120,PCoreSet +D,6,6,6,6,9
+PlantWild,absent,5120,PCoreSet-CB +D,2,4,5,6,9
+PlantWild,absent,5120,PCB-Conf +D,2,6,6,6,9
+PlantWild,absent,5120,Active search +D,3,6,6,6,9
+PlantWild,absent,5121,PCoreSet +D,2,3,3,3,8
+PlantWild,absent,5121,PCoreSet-CB +D,2,3,4,4,8
+PlantWild,absent,5121,PCB-Conf +D,3,4,4,4,8
+PlantWild,absent,5121,Active search +D,2,4,4,4,8
+PlantWild,absent,5122,PCoreSet +D,3,4,5,5,7
+PlantWild,absent,5122,PCoreSet-CB +D,3,4,5,5,7
+PlantWild,absent,5122,PCB-Conf +D,4,5,6,6,7
+PlantWild,absent,5122,Active search +D,3,5,5,7,7
+PlantWild,absent,5123,PCoreSet +D,2,2,3,3,8
+PlantWild,absent,5123,PCoreSet-CB +D,2,2,3,3,8
+PlantWild,absent,5123,PCB-Conf +D,1,3,3,3,8
+PlantWild,absent,5123,Active search +D,2,2,3,3,8
+PlantWild,absent,5124,PCoreSet +D,4,5,5,6,9
+PlantWild,absent,5124,PCoreSet-CB +D,1,3,5,6,9
+PlantWild,absent,5124,PCB-Conf +D,5,6,6,6,9
+PlantWild,absent,5124,Active search +D,3,5,6,6,9
+PlantWild,absent,5125,PCoreSet +D,4,4,4,5,9
+PlantWild,absent,5125,PCoreSet-CB +D,2,3,5,6,9
+PlantWild,absent,5125,PCB-Conf +D,4,6,6,6,9
+PlantWild,absent,5125,Active search +D,4,5,7,8,9
+PlantWild,absent,5126,PCoreSet +D,3,5,5,5,9
+PlantWild,absent,5126,PCoreSet-CB +D,3,3,4,5,9
+PlantWild,absent,5126,PCB-Conf +D,2,4,5,5,9
+PlantWild,absent,5126,Active search +D,3,3,3,4,9
+PlantWild,absent,5127,PCoreSet +D,3,5,5,6,8
+PlantWild,absent,5127,PCoreSet-CB +D,3,5,5,6,8
+PlantWild,absent,5127,PCB-Conf +D,5,5,5,6,8
+PlantWild,absent,5127,Active search +D,3,4,5,5,8
+PlantWild,absent,5128,PCoreSet +D,4,4,4,4,7
+PlantWild,absent,5128,PCoreSet-CB +D,3,3,4,4,7
+PlantWild,absent,5128,PCB-Conf +D,3,4,4,4,7
+PlantWild,absent,5128,Active search +D,3,4,4,4,7
+PlantWild,absent,5129,PCoreSet +D,2,3,3,4,9
+PlantWild,absent,5129,PCoreSet-CB +D,1,4,4,4,9
+PlantWild,absent,5129,PCB-Conf +D,2,5,5,5,9
+PlantWild,absent,5129,Active search +D,4,5,6,6,9
+PlantWild,absent,5130,PCoreSet +D,5,6,6,6,9
+PlantWild,absent,5130,PCoreSet-CB +D,2,4,5,7,9
+PlantWild,absent,5130,PCB-Conf +D,5,8,8,8,9
+PlantWild,absent,5130,Active search +D,4,6,6,7,9
+PlantWild,absent,5131,PCoreSet +D,5,6,6,6,8
+PlantWild,absent,5131,PCoreSet-CB +D,3,4,6,6,8
+PlantWild,absent,5131,PCB-Conf +D,4,6,6,6,8
+PlantWild,absent,5131,Active search +D,5,5,5,6,8
+PlantWild,absent,5132,PCoreSet +D,4,5,5,5,9
+PlantWild,absent,5132,PCoreSet-CB +D,1,2,4,5,9
+PlantWild,absent,5132,PCB-Conf +D,4,5,5,6,9
+PlantWild,absent,5132,Active search +D,3,4,6,6,9
+PlantWild,absent,5133,PCoreSet +D,4,4,5,5,9
+PlantWild,absent,5133,PCoreSet-CB +D,1,3,4,5,9
+PlantWild,absent,5133,PCB-Conf +D,2,5,5,5,9
+PlantWild,absent,5133,Active search +D,4,4,4,4,9
+PlantWild,absent,5134,PCoreSet +D,4,5,5,5,9
+PlantWild,absent,5134,PCoreSet-CB +D,3,5,6,7,9
+PlantWild,absent,5134,PCB-Conf +D,4,7,8,9,9
+PlantWild,absent,5134,Active search +D,3,5,6,8,9
+PlantWild,absent,5135,PCoreSet +D,3,4,5,5,8
+PlantWild,absent,5135,PCoreSet-CB +D,1,2,3,3,8
+PlantWild,absent,5135,PCB-Conf +D,3,4,4,4,8
+PlantWild,absent,5135,Active search +D,2,3,4,5,8
+PlantWild,absent,5136,PCoreSet +D,2,4,4,4,9
+PlantWild,absent,5136,PCoreSet-CB +D,3,4,5,5,9
+PlantWild,absent,5136,PCB-Conf +D,2,3,5,5,9
+PlantWild,absent,5136,Active search +D,4,4,5,5,9
+PlantWild,absent,5137,PCoreSet +D,3,3,4,4,8
+PlantWild,absent,5137,PCoreSet-CB +D,2,5,5,5,8
+PlantWild,absent,5137,PCB-Conf +D,2,5,5,5,8
+PlantWild,absent,5137,Active search +D,5,5,5,6,8
+PlantWild,absent,5138,PCoreSet +D,4,5,5,5,8
+PlantWild,absent,5138,PCoreSet-CB +D,2,3,5,5,8
+PlantWild,absent,5138,PCB-Conf +D,4,6,7,7,8
+PlantWild,absent,5138,Active search +D,2,5,6,6,8
+PlantWild,absent,5139,PCoreSet +D,1,1,2,2,7
+PlantWild,absent,5139,PCoreSet-CB +D,2,2,2,4,7
+PlantWild,absent,5139,PCB-Conf +D,1,3,4,4,7
+PlantWild,absent,5139,Active search +D,2,3,4,4,7
+PlantWild,four,5100,PF-MA +D,5,7,12,13,15
+PlantWild,four,5101,PF-MA +D,1,4,8,12,18
+PlantWild,four,5102,PF-MA +D,3,7,10,12,16
+PlantWild,four,5103,PF-MA +D,5,7,12,14,17
+PlantWild,four,5104,PF-MA +D,4,8,12,15,19
+PlantWild,four,5105,PF-MA +D,2,5,9,12,18
+PlantWild,four,5106,PF-MA +D,2,2,4,8,18
+PlantWild,four,5107,PF-MA +D,5,10,12,13,17
+PlantWild,four,5108,PF-MA +D,1,2,3,8,17
+PlantWild,four,5109,PF-MA +D,1,3,6,8,17
+PlantWild,four,5110,PF-MA +D,3,7,11,14,19
+PlantWild,four,5111,PF-MA +D,2,4,10,13,18
+PlantWild,four,5112,PF-MA +D,5,9,12,13,19
+PlantWild,four,5113,PF-MA +D,5,8,10,11,16
+PlantWild,four,5114,PF-MA +D,2,4,8,11,18
+PlantWild,four,5115,PF-MA +D,2,6,10,12,19
+PlantWild,four,5116,PF-MA +D,1,2,4,7,20
+PlantWild,four,5117,PF-MA +D,4,7,10,11,14
+PlantWild,four,5118,PF-MA +D,3,7,12,14,18
+PlantWild,four,5119,PF-MA +D,5,9,12,13,17
+PlantWild,one,5100,PF-MA +D,4,5,7,8,15
+PlantWild,one,5101,PF-MA +D,0,2,6,9,18
+PlantWild,one,5102,PF-MA +D,2,6,6,7,16
+PlantWild,one,5103,PF-MA +D,3,4,8,9,17
+PlantWild,one,5104,PF-MA +D,2,7,11,12,19
+PlantWild,one,5105,PF-MA +D,0,2,6,9,18
+PlantWild,one,5106,PF-MA +D,1,2,6,9,18
+PlantWild,one,5107,PF-MA +D,4,7,8,9,17
+PlantWild,one,5108,PF-MA +D,1,2,4,9,17
+PlantWild,one,5109,PF-MA +D,0,1,4,8,17
+PlantWild,one,5110,PF-MA +D,2,4,10,12,19
+PlantWild,one,5111,PF-MA +D,1,6,10,12,18
+PlantWild,one,5112,PF-MA +D,1,7,8,8,19
+PlantWild,one,5113,PF-MA +D,4,9,9,9,16
+PlantWild,one,5114,PF-MA +D,0,2,6,8,18
+PlantWild,one,5115,PF-MA +D,1,6,10,11,19
+PlantWild,one,5116,PF-MA +D,0,0,1,6,20
+PlantWild,one,5117,PF-MA +D,0,4,5,9,14
+PlantWild,one,5118,PF-MA +D,1,5,9,12,18
+PlantWild,one,5119,PF-MA +D,3,5,10,10,17
+PlantWild,absent,5100,PF-MA +D,2,3,5,6,7
+PlantWild,absent,5101,PF-MA +D,1,2,4,7,9
+PlantWild,absent,5102,PF-MA +D,2,4,6,6,8
+PlantWild,absent,5103,PF-MA +D,2,4,7,8,9
+PlantWild,absent,5104,PF-MA +D,2,6,7,8,9
+PlantWild,absent,5105,PF-MA +D,0,3,5,6,9
+PlantWild,absent,5106,PF-MA +D,1,2,5,7,9
+PlantWild,absent,5107,PF-MA +D,3,5,5,5,9
+PlantWild,absent,5108,PF-MA +D,0,1,2,5,9
+PlantWild,absent,5109,PF-MA +D,0,1,4,7,9
+PlantWild,absent,5110,PF-MA +D,2,4,5,5,9
+PlantWild,absent,5111,PF-MA +D,1,5,6,6,9
+PlantWild,absent,5112,PF-MA +D,1,5,8,9,9
+PlantWild,absent,5113,PF-MA +D,5,6,6,6,8
+PlantWild,absent,5114,PF-MA +D,1,2,4,6,9
+PlantWild,absent,5115,PF-MA +D,1,4,5,5,9
+PlantWild,absent,5116,PF-MA +D,0,1,2,6,10
+PlantWild,absent,5117,PF-MA +D,0,2,4,5,7
+PlantWild,absent,5118,PF-MA +D,2,4,6,7,9
+PlantWild,absent,5119,PF-MA +D,2,6,6,6,9
+PlantWild,four,5120,PF-MA +D,3,7,11,15,19
+PlantWild,four,5121,PF-MA +D,2,7,11,11,16
+PlantWild,four,5122,PF-MA +D,4,7,11,13,15
+PlantWild,four,5123,PF-MA +D,3,5,10,12,16
+PlantWild,four,5124,PF-MA +D,2,6,9,12,18
+PlantWild,four,5125,PF-MA +D,2,6,10,12,18
+PlantWild,four,5126,PF-MA +D,1,2,4,8,18
+PlantWild,four,5127,PF-MA +D,5,8,12,13,16
+PlantWild,four,5128,PF-MA +D,2,7,10,11,14
+PlantWild,four,5129,PF-MA +D,2,7,9,13,17
+PlantWild,four,5130,PF-MA +D,2,6,10,11,17
+PlantWild,four,5131,PF-MA +D,5,9,10,12,16
+PlantWild,four,5132,PF-MA +D,2,6,10,12,18
+PlantWild,four,5133,PF-MA +D,3,7,10,11,18
+PlantWild,four,5134,PF-MA +D,1,2,4,7,17
+PlantWild,four,5135,PF-MA +D,4,6,9,10,16
+PlantWild,four,5136,PF-MA +D,3,7,10,14,19
+PlantWild,four,5137,PF-MA +D,4,6,9,12,16
+PlantWild,four,5138,PF-MA +D,2,5,7,10,16
+PlantWild,four,5139,PF-MA +D,3,7,10,11,15
+PlantWild,one,5120,PF-MA +D,0,3,8,11,19
+PlantWild,one,5121,PF-MA +D,0,5,8,8,16
+PlantWild,one,5122,PF-MA +D,2,6,9,9,15
+PlantWild,one,5123,PF-MA +D,0,1,5,6,16
+PlantWild,one,5124,PF-MA +D,1,4,9,10,18
+PlantWild,one,5125,PF-MA +D,1,4,10,13,18
+PlantWild,one,5126,PF-MA +D,1,2,4,8,18
+PlantWild,one,5127,PF-MA +D,4,8,9,11,16
+PlantWild,one,5128,PF-MA +D,1,5,7,7,14
+PlantWild,one,5129,PF-MA +D,2,7,9,9,17
+PlantWild,one,5130,PF-MA +D,0,3,6,9,17
+PlantWild,one,5131,PF-MA +D,3,5,5,5,16
+PlantWild,one,5132,PF-MA +D,0,1,6,9,18
+PlantWild,one,5133,PF-MA +D,0,2,7,8,18
+PlantWild,one,5134,PF-MA +D,0,2,5,10,17
+PlantWild,one,5135,PF-MA +D,1,4,6,6,16
+PlantWild,one,5136,PF-MA +D,1,1,5,10,19
+PlantWild,one,5137,PF-MA +D,1,1,5,8,16
+PlantWild,one,5138,PF-MA +D,2,4,7,8,16
+PlantWild,one,5139,PF-MA +D,0,2,6,6,15
+PlantWild,absent,5120,PF-MA +D,2,5,6,6,9
+PlantWild,absent,5121,PF-MA +D,0,4,4,4,8
+PlantWild,absent,5122,PF-MA +D,2,5,6,7,7
+PlantWild,absent,5123,PF-MA +D,1,3,4,4,8
+PlantWild,absent,5124,PF-MA +D,0,2,5,5,9
+PlantWild,absent,5125,PF-MA +D,1,4,6,8,9
+PlantWild,absent,5126,PF-MA +D,1,1,2,4,9
+PlantWild,absent,5127,PF-MA +D,3,4,5,5,8
+PlantWild,absent,5128,PF-MA +D,0,3,4,4,7
+PlantWild,absent,5129,PF-MA +D,2,5,6,6,9
+PlantWild,absent,5130,PF-MA +D,1,3,5,7,9
+PlantWild,absent,5131,PF-MA +D,3,6,6,6,8
+PlantWild,absent,5132,PF-MA +D,0,1,4,6,9
+PlantWild,absent,5133,PF-MA +D,1,2,4,4,9
+PlantWild,absent,5134,PF-MA +D,0,1,1,5,9
+PlantWild,absent,5135,PF-MA +D,2,4,4,4,8
+PlantWild,absent,5136,PF-MA +D,0,1,2,4,9
+PlantWild,absent,5137,PF-MA +D,1,2,5,5,8
+PlantWild,absent,5138,PF-MA +D,2,5,6,6,8
+PlantWild,absent,5139,PF-MA +D,1,2,3,4,7
+PlantDoc,four,5200,PCoreSet +D,6,7,8,10,15
+PlantDoc,four,5200,PCoreSet-CB +D,5,7,10,10,15
+PlantDoc,four,5200,PCB-Conf +D,7,9,10,10,15
+PlantDoc,four,5200,Active search +D,3,7,9,11,15
+PlantDoc,four,5201,PCoreSet +D,7,10,10,11,15
+PlantDoc,four,5201,PCoreSet-CB +D,5,7,9,9,15
+PlantDoc,four,5201,PCB-Conf +D,6,10,10,10,15
+PlantDoc,four,5201,Active search +D,3,7,11,11,15
+PlantDoc,four,5202,PCoreSet +D,4,6,8,9,14
+PlantDoc,four,5202,PCoreSet-CB +D,5,8,11,11,14
+PlantDoc,four,5202,PCB-Conf +D,5,10,10,10,14
+PlantDoc,four,5202,Active search +D,3,6,9,11,14
+PlantDoc,four,5203,PCoreSet +D,6,8,8,8,14
+PlantDoc,four,5203,PCoreSet-CB +D,5,7,8,9,14
+PlantDoc,four,5203,PCB-Conf +D,6,7,8,8,14
+PlantDoc,four,5203,Active search +D,3,7,9,11,14
+PlantDoc,four,5204,PCoreSet +D,7,8,9,10,14
+PlantDoc,four,5204,PCoreSet-CB +D,5,7,11,11,14
+PlantDoc,four,5204,PCB-Conf +D,6,11,11,11,14
+PlantDoc,four,5204,Active search +D,4,8,10,12,14
+PlantDoc,four,5205,PCoreSet +D,7,8,8,10,17
+PlantDoc,four,5205,PCoreSet-CB +D,5,7,10,11,17
+PlantDoc,four,5205,PCB-Conf +D,5,9,10,11,17
+PlantDoc,four,5205,Active search +D,4,7,11,14,17
+PlantDoc,four,5206,PCoreSet +D,6,9,9,10,15
+PlantDoc,four,5206,PCoreSet-CB +D,5,7,10,10,15
+PlantDoc,four,5206,PCB-Conf +D,6,10,10,10,15
+PlantDoc,four,5206,Active search +D,5,9,12,12,15
+PlantDoc,four,5207,PCoreSet +D,5,6,9,10,13
+PlantDoc,four,5207,PCoreSet-CB +D,5,7,10,10,13
+PlantDoc,four,5207,PCB-Conf +D,6,10,11,11,13
+PlantDoc,four,5207,Active search +D,4,6,9,12,13
+PlantDoc,four,5208,PCoreSet +D,7,10,10,10,15
+PlantDoc,four,5208,PCoreSet-CB +D,5,6,9,9,15
+PlantDoc,four,5208,PCB-Conf +D,6,9,9,10,15
+PlantDoc,four,5208,Active search +D,4,8,11,11,15
+PlantDoc,four,5209,PCoreSet +D,7,8,8,10,16
+PlantDoc,four,5209,PCoreSet-CB +D,4,6,9,9,16
+PlantDoc,four,5209,PCB-Conf +D,6,9,9,9,16
+PlantDoc,four,5209,Active search +D,4,7,9,12,16
+PlantDoc,four,5210,PCoreSet +D,7,9,9,9,15
+PlantDoc,four,5210,PCoreSet-CB +D,5,6,9,10,15
+PlantDoc,four,5210,PCB-Conf +D,6,10,10,10,15
+PlantDoc,four,5210,Active search +D,5,8,11,14,15
+PlantDoc,four,5211,PCoreSet +D,7,7,9,9,13
+PlantDoc,four,5211,PCoreSet-CB +D,7,7,7,7,13
+PlantDoc,four,5211,PCB-Conf +D,7,7,7,7,13
+PlantDoc,four,5211,Active search +D,2,6,8,9,13
+PlantDoc,four,5212,PCoreSet +D,5,6,8,9,17
+PlantDoc,four,5212,PCoreSet-CB +D,5,5,11,11,17
+PlantDoc,four,5212,PCB-Conf +D,5,11,12,12,17
+PlantDoc,four,5212,Active search +D,5,9,11,13,17
+PlantDoc,four,5213,PCoreSet +D,4,5,5,6,12
+PlantDoc,four,5213,PCoreSet-CB +D,5,7,9,9,12
+PlantDoc,four,5213,PCB-Conf +D,5,8,9,9,12
+PlantDoc,four,5213,Active search +D,3,5,7,8,12
+PlantDoc,four,5214,PCoreSet +D,3,5,5,6,12
+PlantDoc,four,5214,PCoreSet-CB +D,4,9,9,9,12
+PlantDoc,four,5214,PCB-Conf +D,6,9,9,9,12
+PlantDoc,four,5214,Active search +D,4,7,8,10,12
+PlantDoc,four,5215,PCoreSet +D,6,7,9,10,15
+PlantDoc,four,5215,PCoreSet-CB +D,6,7,9,10,15
+PlantDoc,four,5215,PCB-Conf +D,6,10,10,10,15
+PlantDoc,four,5215,Active search +D,4,8,10,13,15
+PlantDoc,four,5216,PCoreSet +D,7,8,9,9,14
+PlantDoc,four,5216,PCoreSet-CB +D,4,6,9,10,14
+PlantDoc,four,5216,PCB-Conf +D,6,10,10,10,14
+PlantDoc,four,5216,Active search +D,5,8,10,11,14
+PlantDoc,four,5217,PCoreSet +D,6,8,9,9,14
+PlantDoc,four,5217,PCoreSet-CB +D,3,6,7,9,14
+PlantDoc,four,5217,PCB-Conf +D,5,9,10,10,14
+PlantDoc,four,5217,Active search +D,4,7,12,13,14
+PlantDoc,four,5218,PCoreSet +D,6,8,9,11,17
+PlantDoc,four,5218,PCoreSet-CB +D,6,7,11,13,17
+PlantDoc,four,5218,PCB-Conf +D,6,10,13,13,17
+PlantDoc,four,5218,Active search +D,4,9,12,14,17
+PlantDoc,four,5219,PCoreSet +D,7,8,10,10,16
+PlantDoc,four,5219,PCoreSet-CB +D,2,7,9,11,16
+PlantDoc,four,5219,PCB-Conf +D,6,11,12,13,16
+PlantDoc,four,5219,Active search +D,5,8,10,10,16
+PlantDoc,four,5220,PCoreSet +D,5,6,6,7,13
+PlantDoc,four,5220,PCoreSet-CB +D,4,6,6,7,13
+PlantDoc,four,5220,PCB-Conf +D,5,6,6,6,13
+PlantDoc,four,5220,Active search +D,3,5,8,10,13
+PlantDoc,four,5221,PCoreSet +D,7,8,9,9,15
+PlantDoc,four,5221,PCoreSet-CB +D,4,6,10,11,15
+PlantDoc,four,5221,PCB-Conf +D,4,8,9,10,15
+PlantDoc,four,5221,Active search +D,4,8,8,10,15
+PlantDoc,four,5222,PCoreSet +D,5,6,7,8,13
+PlantDoc,four,5222,PCoreSet-CB +D,6,7,7,7,13
+PlantDoc,four,5222,PCB-Conf +D,6,7,7,7,13
+PlantDoc,four,5222,Active search +D,4,8,10,10,13
+PlantDoc,four,5223,PCoreSet +D,5,6,7,9,14
+PlantDoc,four,5223,PCoreSet-CB +D,5,7,10,10,14
+PlantDoc,four,5223,PCB-Conf +D,6,9,9,9,14
+PlantDoc,four,5223,Active search +D,3,7,9,11,14
+PlantDoc,four,5224,PCoreSet +D,5,7,8,9,14
+PlantDoc,four,5224,PCoreSet-CB +D,6,6,9,9,14
+PlantDoc,four,5224,PCB-Conf +D,6,9,9,9,14
+PlantDoc,four,5224,Active search +D,4,7,8,9,14
+PlantDoc,four,5225,PCoreSet +D,7,7,10,11,16
+PlantDoc,four,5225,PCoreSet-CB +D,4,6,9,12,16
+PlantDoc,four,5225,PCB-Conf +D,7,11,11,12,16
+PlantDoc,four,5225,Active search +D,4,8,11,12,16
+PlantDoc,four,5226,PCoreSet +D,7,9,10,10,16
+PlantDoc,four,5226,PCoreSet-CB +D,6,8,12,12,16
+PlantDoc,four,5226,PCB-Conf +D,5,11,12,12,16
+PlantDoc,four,5226,Active search +D,3,7,10,12,16
+PlantDoc,four,5227,PCoreSet +D,5,7,8,8,13
+PlantDoc,four,5227,PCoreSet-CB +D,5,5,8,8,13
+PlantDoc,four,5227,PCB-Conf +D,6,8,8,8,13
+PlantDoc,four,5227,Active search +D,4,7,8,10,13
+PlantDoc,four,5228,PCoreSet +D,4,5,7,7,13
+PlantDoc,four,5228,PCoreSet-CB +D,6,7,9,10,13
+PlantDoc,four,5228,PCB-Conf +D,5,8,9,9,13
+PlantDoc,four,5228,Active search +D,2,6,8,11,13
+PlantDoc,four,5229,PCoreSet +D,6,9,9,11,15
+PlantDoc,four,5229,PCoreSet-CB +D,5,7,9,9,15
+PlantDoc,four,5229,PCB-Conf +D,4,9,9,10,15
+PlantDoc,four,5229,Active search +D,4,8,10,12,15
+PlantDoc,four,5230,PCoreSet +D,6,7,8,9,15
+PlantDoc,four,5230,PCoreSet-CB +D,5,9,10,10,15
+PlantDoc,four,5230,PCB-Conf +D,7,10,10,10,15
+PlantDoc,four,5230,Active search +D,4,7,9,10,15
+PlantDoc,four,5231,PCoreSet +D,6,6,6,8,13
+PlantDoc,four,5231,PCoreSet-CB +D,5,5,8,10,13
+PlantDoc,four,5231,PCB-Conf +D,7,9,9,9,13
+PlantDoc,four,5231,Active search +D,5,7,9,10,13
+PlantDoc,four,5232,PCoreSet +D,6,6,7,8,13
+PlantDoc,four,5232,PCoreSet-CB +D,5,7,8,8,13
+PlantDoc,four,5232,PCB-Conf +D,7,8,8,8,13
+PlantDoc,four,5232,Active search +D,3,6,8,10,13
+PlantDoc,four,5233,PCoreSet +D,7,8,9,11,16
+PlantDoc,four,5233,PCoreSet-CB +D,6,7,11,11,16
+PlantDoc,four,5233,PCB-Conf +D,7,9,11,14,16
+PlantDoc,four,5233,Active search +D,3,7,11,13,16
+PlantDoc,four,5234,PCoreSet +D,6,8,9,9,14
+PlantDoc,four,5234,PCoreSet-CB +D,5,7,8,9,14
+PlantDoc,four,5234,PCB-Conf +D,6,9,9,9,14
+PlantDoc,four,5234,Active search +D,4,8,10,11,14
+PlantDoc,four,5235,PCoreSet +D,7,10,11,11,15
+PlantDoc,four,5235,PCoreSet-CB +D,4,7,9,11,15
+PlantDoc,four,5235,PCB-Conf +D,5,11,11,11,15
+PlantDoc,four,5235,Active search +D,5,8,11,11,15
+PlantDoc,four,5236,PCoreSet +D,5,7,8,10,14
+PlantDoc,four,5236,PCoreSet-CB +D,6,9,10,11,14
+PlantDoc,four,5236,PCB-Conf +D,5,10,10,11,14
+PlantDoc,four,5236,Active search +D,3,8,10,12,14
+PlantDoc,four,5237,PCoreSet +D,7,8,9,10,16
+PlantDoc,four,5237,PCoreSet-CB +D,4,4,10,11,16
+PlantDoc,four,5237,PCB-Conf +D,4,9,10,10,16
+PlantDoc,four,5237,Active search +D,5,8,11,12,16
+PlantDoc,four,5238,PCoreSet +D,6,8,9,9,15
+PlantDoc,four,5238,PCoreSet-CB +D,5,7,7,9,15
+PlantDoc,four,5238,PCB-Conf +D,5,8,9,10,15
+PlantDoc,four,5238,Active search +D,4,7,9,9,15
+PlantDoc,four,5239,PCoreSet +D,6,6,6,7,15
+PlantDoc,four,5239,PCoreSet-CB +D,5,6,9,10,15
+PlantDoc,four,5239,PCB-Conf +D,6,10,11,11,15
+PlantDoc,four,5239,Active search +D,3,7,10,13,15
+PlantDoc,one,5200,PCoreSet +D,4,7,8,9,15
+PlantDoc,one,5200,PCoreSet-CB +D,3,6,8,8,15
+PlantDoc,one,5200,PCB-Conf +D,5,8,8,8,15
+PlantDoc,one,5200,Active search +D,5,8,9,9,15
+PlantDoc,one,5201,PCoreSet +D,6,7,8,9,15
+PlantDoc,one,5201,PCoreSet-CB +D,3,6,9,9,15
+PlantDoc,one,5201,PCB-Conf +D,5,7,7,8,15
+PlantDoc,one,5201,Active search +D,4,8,9,9,15
+PlantDoc,one,5202,PCoreSet +D,4,5,5,6,14
+PlantDoc,one,5202,PCoreSet-CB +D,4,7,8,8,14
+PlantDoc,one,5202,PCB-Conf +D,6,8,9,9,14
+PlantDoc,one,5202,Active search +D,5,7,9,9,14
+PlantDoc,one,5203,PCoreSet +D,5,7,7,7,14
+PlantDoc,one,5203,PCoreSet-CB +D,5,7,7,7,14
+PlantDoc,one,5203,PCB-Conf +D,6,7,7,7,14
+PlantDoc,one,5203,Active search +D,6,8,8,9,14
+PlantDoc,one,5204,PCoreSet +D,7,7,8,9,14
+PlantDoc,one,5204,PCoreSet-CB +D,4,9,10,10,14
+PlantDoc,one,5204,PCB-Conf +D,7,10,10,10,14
+PlantDoc,one,5204,Active search +D,5,11,11,12,14
+PlantDoc,one,5205,PCoreSet +D,6,7,7,8,17
+PlantDoc,one,5205,PCoreSet-CB +D,4,6,6,6,17
+PlantDoc,one,5205,PCB-Conf +D,3,6,7,7,17
+PlantDoc,one,5205,Active search +D,6,8,9,11,17
+PlantDoc,one,5206,PCoreSet +D,4,6,7,8,15
+PlantDoc,one,5206,PCoreSet-CB +D,5,7,8,8,15
+PlantDoc,one,5206,PCB-Conf +D,5,8,8,8,15
+PlantDoc,one,5206,Active search +D,6,9,9,9,15
+PlantDoc,one,5207,PCoreSet +D,4,6,6,6,13
+PlantDoc,one,5207,PCoreSet-CB +D,4,6,7,7,13
+PlantDoc,one,5207,PCB-Conf +D,5,7,8,8,13
+PlantDoc,one,5207,Active search +D,4,5,7,7,13
+PlantDoc,one,5208,PCoreSet +D,6,9,9,10,15
+PlantDoc,one,5208,PCoreSet-CB +D,5,8,8,8,15
+PlantDoc,one,5208,PCB-Conf +D,6,8,8,8,15
+PlantDoc,one,5208,Active search +D,7,9,9,9,15
+PlantDoc,one,5209,PCoreSet +D,7,9,10,10,16
+PlantDoc,one,5209,PCoreSet-CB +D,3,5,8,9,16
+PlantDoc,one,5209,PCB-Conf +D,6,7,9,9,16
+PlantDoc,one,5209,Active search +D,6,6,7,9,16
+PlantDoc,one,5210,PCoreSet +D,4,7,7,7,15
+PlantDoc,one,5210,PCoreSet-CB +D,3,5,8,8,15
+PlantDoc,one,5210,PCB-Conf +D,6,7,7,7,15
+PlantDoc,one,5210,Active search +D,5,8,8,9,15
+PlantDoc,one,5211,PCoreSet +D,4,5,5,5,13
+PlantDoc,one,5211,PCoreSet-CB +D,4,4,4,4,13
+PlantDoc,one,5211,PCB-Conf +D,4,4,4,4,13
+PlantDoc,one,5211,Active search +D,4,5,7,7,13
+PlantDoc,one,5212,PCoreSet +D,7,8,8,9,17
+PlantDoc,one,5212,PCoreSet-CB +D,5,9,9,10,17
+PlantDoc,one,5212,PCB-Conf +D,5,8,9,11,17
+PlantDoc,one,5212,Active search +D,7,8,9,9,17
+PlantDoc,one,5213,PCoreSet +D,3,3,3,4,12
+PlantDoc,one,5213,PCoreSet-CB +D,6,6,6,6,12
+PlantDoc,one,5213,PCB-Conf +D,5,5,6,6,12
+PlantDoc,one,5213,Active search +D,3,4,6,6,12
+PlantDoc,one,5214,PCoreSet +D,2,3,3,4,12
+PlantDoc,one,5214,PCoreSet-CB +D,3,4,4,4,12
+PlantDoc,one,5214,PCB-Conf +D,3,4,4,5,12
+PlantDoc,one,5214,Active search +D,4,6,6,7,12
+PlantDoc,one,5215,PCoreSet +D,4,5,6,7,15
+PlantDoc,one,5215,PCoreSet-CB +D,3,5,8,9,15
+PlantDoc,one,5215,PCB-Conf +D,6,8,8,8,15
+PlantDoc,one,5215,Active search +D,5,8,11,12,15
+PlantDoc,one,5216,PCoreSet +D,4,4,4,6,14
+PlantDoc,one,5216,PCoreSet-CB +D,4,7,7,8,14
+PlantDoc,one,5216,PCB-Conf +D,5,6,7,7,14
+PlantDoc,one,5216,Active search +D,5,8,8,8,14
+PlantDoc,one,5217,PCoreSet +D,5,5,8,8,14
+PlantDoc,one,5217,PCoreSet-CB +D,2,7,7,7,14
+PlantDoc,one,5217,PCB-Conf +D,5,7,7,7,14
+PlantDoc,one,5217,Active search +D,4,7,9,9,14
+PlantDoc,one,5218,PCoreSet +D,6,9,9,10,17
+PlantDoc,one,5218,PCoreSet-CB +D,4,9,9,10,17
+PlantDoc,one,5218,PCB-Conf +D,5,8,10,10,17
+PlantDoc,one,5218,Active search +D,5,8,10,11,17
+PlantDoc,one,5219,PCoreSet +D,7,7,8,8,16
+PlantDoc,one,5219,PCoreSet-CB +D,3,6,7,8,16
+PlantDoc,one,5219,PCB-Conf +D,4,8,8,9,16
+PlantDoc,one,5219,Active search +D,5,7,8,10,16
+PlantDoc,one,5220,PCoreSet +D,5,6,7,7,13
+PlantDoc,one,5220,PCoreSet-CB +D,5,6,6,6,13
+PlantDoc,one,5220,PCB-Conf +D,5,6,6,6,13
+PlantDoc,one,5220,Active search +D,6,8,8,9,13
+PlantDoc,one,5221,PCoreSet +D,5,5,6,6,15
+PlantDoc,one,5221,PCoreSet-CB +D,1,4,6,6,15
+PlantDoc,one,5221,PCB-Conf +D,3,5,6,6,15
+PlantDoc,one,5221,Active search +D,4,5,7,7,15
+PlantDoc,one,5222,PCoreSet +D,3,4,4,4,13
+PlantDoc,one,5222,PCoreSet-CB +D,5,5,5,6,13
+PlantDoc,one,5222,PCB-Conf +D,5,5,5,5,13
+PlantDoc,one,5222,Active search +D,5,6,6,8,13
+PlantDoc,one,5223,PCoreSet +D,4,5,7,7,14
+PlantDoc,one,5223,PCoreSet-CB +D,3,6,8,8,14
+PlantDoc,one,5223,PCB-Conf +D,5,6,7,7,14
+PlantDoc,one,5223,Active search +D,3,6,9,11,14
+PlantDoc,one,5224,PCoreSet +D,5,6,6,6,14
+PlantDoc,one,5224,PCoreSet-CB +D,4,7,7,7,14
+PlantDoc,one,5224,PCB-Conf +D,5,6,6,7,14
+PlantDoc,one,5224,Active search +D,5,8,8,8,14
+PlantDoc,one,5225,PCoreSet +D,6,8,8,9,16
+PlantDoc,one,5225,PCoreSet-CB +D,5,6,7,9,16
+PlantDoc,one,5225,PCB-Conf +D,5,8,8,9,16
+PlantDoc,one,5225,Active search +D,6,8,10,11,16
+PlantDoc,one,5226,PCoreSet +D,7,8,8,9,16
+PlantDoc,one,5226,PCoreSet-CB +D,5,8,9,9,16
+PlantDoc,one,5226,PCB-Conf +D,5,8,9,9,16
+PlantDoc,one,5226,Active search +D,7,9,10,10,16
+PlantDoc,one,5227,PCoreSet +D,4,5,5,5,13
+PlantDoc,one,5227,PCoreSet-CB +D,4,4,6,6,13
+PlantDoc,one,5227,PCB-Conf +D,4,6,6,6,13
+PlantDoc,one,5227,Active search +D,5,6,7,8,13
+PlantDoc,one,5228,PCoreSet +D,2,4,4,6,13
+PlantDoc,one,5228,PCoreSet-CB +D,4,5,6,6,13
+PlantDoc,one,5228,PCB-Conf +D,3,5,6,6,13
+PlantDoc,one,5228,Active search +D,4,4,8,10,13
+PlantDoc,one,5229,PCoreSet +D,6,7,7,8,15
+PlantDoc,one,5229,PCoreSet-CB +D,3,5,7,7,15
+PlantDoc,one,5229,PCB-Conf +D,3,7,7,7,15
+PlantDoc,one,5229,Active search +D,5,8,8,8,15
+PlantDoc,one,5230,PCoreSet +D,4,5,5,6,15
+PlantDoc,one,5230,PCoreSet-CB +D,4,5,6,6,15
+PlantDoc,one,5230,PCB-Conf +D,5,5,5,5,15
+PlantDoc,one,5230,Active search +D,5,7,8,8,15
+PlantDoc,one,5231,PCoreSet +D,5,6,7,7,13
+PlantDoc,one,5231,PCoreSet-CB +D,4,5,6,6,13
+PlantDoc,one,5231,PCB-Conf +D,3,5,6,6,13
+PlantDoc,one,5231,Active search +D,6,6,7,8,13
+PlantDoc,one,5232,PCoreSet +D,3,5,5,5,13
+PlantDoc,one,5232,PCoreSet-CB +D,2,3,4,5,13
+PlantDoc,one,5232,PCB-Conf +D,4,4,4,4,13
+PlantDoc,one,5232,Active search +D,4,4,4,6,13
+PlantDoc,one,5233,PCoreSet +D,5,8,10,10,16
+PlantDoc,one,5233,PCoreSet-CB +D,4,6,7,7,16
+PlantDoc,one,5233,PCB-Conf +D,4,6,6,7,16
+PlantDoc,one,5233,Active search +D,5,6,8,9,16
+PlantDoc,one,5234,PCoreSet +D,4,6,8,9,14
+PlantDoc,one,5234,PCoreSet-CB +D,4,8,9,9,14
+PlantDoc,one,5234,PCB-Conf +D,4,8,8,8,14
+PlantDoc,one,5234,Active search +D,6,7,8,8,14
+PlantDoc,one,5235,PCoreSet +D,7,8,8,8,15
+PlantDoc,one,5235,PCoreSet-CB +D,4,6,8,8,15
+PlantDoc,one,5235,PCB-Conf +D,6,9,9,9,15
+PlantDoc,one,5235,Active search +D,7,9,9,9,15
+PlantDoc,one,5236,PCoreSet +D,3,6,7,8,14
+PlantDoc,one,5236,PCoreSet-CB +D,4,7,8,8,14
+PlantDoc,one,5236,PCB-Conf +D,4,6,7,7,14
+PlantDoc,one,5236,Active search +D,3,6,8,8,14
+PlantDoc,one,5237,PCoreSet +D,7,9,9,9,16
+PlantDoc,one,5237,PCoreSet-CB +D,2,5,8,9,16
+PlantDoc,one,5237,PCB-Conf +D,4,8,9,9,16
+PlantDoc,one,5237,Active search +D,6,9,9,9,16
+PlantDoc,one,5238,PCoreSet +D,5,5,6,6,15
+PlantDoc,one,5238,PCoreSet-CB +D,2,6,7,7,15
+PlantDoc,one,5238,PCB-Conf +D,4,6,7,8,15
+PlantDoc,one,5238,Active search +D,5,6,8,9,15
+PlantDoc,one,5239,PCoreSet +D,5,7,7,7,15
+PlantDoc,one,5239,PCoreSet-CB +D,4,8,9,9,15
+PlantDoc,one,5239,PCB-Conf +D,4,9,9,9,15
+PlantDoc,one,5239,Active search +D,5,8,9,10,15
+PlantDoc,absent,5200,PCoreSet +D,3,3,4,4,7
+PlantDoc,absent,5200,PCoreSet-CB +D,2,3,4,4,7
+PlantDoc,absent,5200,PCB-Conf +D,2,4,4,4,7
+PlantDoc,absent,5200,Active search +D,4,4,4,4,7
+PlantDoc,absent,5201,PCoreSet +D,3,3,3,4,7
+PlantDoc,absent,5201,PCoreSet-CB +D,3,3,3,3,7
+PlantDoc,absent,5201,PCB-Conf +D,3,3,3,3,7
+PlantDoc,absent,5201,Active search +D,3,4,5,5,7
+PlantDoc,absent,5202,PCoreSet +D,2,3,4,4,7
+PlantDoc,absent,5202,PCoreSet-CB +D,3,4,4,5,7
+PlantDoc,absent,5202,PCB-Conf +D,4,4,4,4,7
+PlantDoc,absent,5202,Active search +D,3,3,5,5,7
+PlantDoc,absent,5203,PCoreSet +D,4,4,5,5,7
+PlantDoc,absent,5203,PCoreSet-CB +D,3,4,4,4,7
+PlantDoc,absent,5203,PCB-Conf +D,4,4,4,4,7
+PlantDoc,absent,5203,Active search +D,4,4,5,5,7
+PlantDoc,absent,5204,PCoreSet +D,4,4,5,5,7
+PlantDoc,absent,5204,PCoreSet-CB +D,3,6,6,6,7
+PlantDoc,absent,5204,PCB-Conf +D,5,6,6,6,7
+PlantDoc,absent,5204,Active search +D,3,6,6,6,7
+PlantDoc,absent,5205,PCoreSet +D,5,5,6,7,9
+PlantDoc,absent,5205,PCoreSet-CB +D,4,5,5,5,9
+PlantDoc,absent,5205,PCB-Conf +D,4,5,5,5,9
+PlantDoc,absent,5205,Active search +D,4,6,7,7,9
+PlantDoc,absent,5206,PCoreSet +D,4,4,4,4,7
+PlantDoc,absent,5206,PCoreSet-CB +D,2,4,4,5,7
+PlantDoc,absent,5206,PCB-Conf +D,4,4,4,4,7
+PlantDoc,absent,5206,Active search +D,4,4,4,4,7
+PlantDoc,absent,5207,PCoreSet +D,3,4,4,4,7
+PlantDoc,absent,5207,PCoreSet-CB +D,4,4,4,4,7
+PlantDoc,absent,5207,PCB-Conf +D,4,4,4,4,7
+PlantDoc,absent,5207,Active search +D,4,4,6,7,7
+PlantDoc,absent,5208,PCoreSet +D,4,4,4,5,7
+PlantDoc,absent,5208,PCoreSet-CB +D,3,4,4,4,7
+PlantDoc,absent,5208,PCB-Conf +D,3,4,4,4,7
+PlantDoc,absent,5208,Active search +D,4,5,5,5,7
+PlantDoc,absent,5209,PCoreSet +D,5,6,6,6,8
+PlantDoc,absent,5209,PCoreSet-CB +D,2,4,6,6,8
+PlantDoc,absent,5209,PCB-Conf +D,4,6,6,6,8
+PlantDoc,absent,5209,Active search +D,5,6,6,6,8
+PlantDoc,absent,5210,PCoreSet +D,3,3,3,3,7
+PlantDoc,absent,5210,PCoreSet-CB +D,2,3,3,3,7
+PlantDoc,absent,5210,PCB-Conf +D,2,3,3,3,7
+PlantDoc,absent,5210,Active search +D,4,4,4,4,7
+PlantDoc,absent,5211,PCoreSet +D,1,2,2,2,7
+PlantDoc,absent,5211,PCoreSet-CB +D,1,1,1,1,7
+PlantDoc,absent,5211,PCB-Conf +D,1,1,1,1,7
+PlantDoc,absent,5211,Active search +D,1,3,3,4,7
+PlantDoc,absent,5212,PCoreSet +D,2,2,4,4,9
+PlantDoc,absent,5212,PCoreSet-CB +D,4,5,6,6,9
+PlantDoc,absent,5212,PCB-Conf +D,6,6,6,6,9
+PlantDoc,absent,5212,Active search +D,3,5,6,6,9
+PlantDoc,absent,5213,PCoreSet +D,2,2,4,5,6
+PlantDoc,absent,5213,PCoreSet-CB +D,3,3,3,3,6
+PlantDoc,absent,5213,PCB-Conf +D,3,3,3,3,6
+PlantDoc,absent,5213,Active search +D,3,3,3,3,6
+PlantDoc,absent,5214,PCoreSet +D,2,3,3,3,6
+PlantDoc,absent,5214,PCoreSet-CB +D,3,4,4,4,6
+PlantDoc,absent,5214,PCB-Conf +D,3,4,4,5,6
+PlantDoc,absent,5214,Active search +D,3,5,5,5,6
+PlantDoc,absent,5215,PCoreSet +D,4,5,5,5,7
+PlantDoc,absent,5215,PCoreSet-CB +D,5,5,5,5,7
+PlantDoc,absent,5215,PCB-Conf +D,5,5,5,5,7
+PlantDoc,absent,5215,Active search +D,4,5,5,6,7
+PlantDoc,absent,5216,PCoreSet +D,3,3,3,4,7
+PlantDoc,absent,5216,PCoreSet-CB +D,3,6,6,6,7
+PlantDoc,absent,5216,PCB-Conf +D,4,5,6,6,7
+PlantDoc,absent,5216,Active search +D,3,5,5,5,7
+PlantDoc,absent,5217,PCoreSet +D,1,3,4,4,7
+PlantDoc,absent,5217,PCoreSet-CB +D,2,3,4,4,7
+PlantDoc,absent,5217,PCB-Conf +D,2,3,3,3,7
+PlantDoc,absent,5217,Active search +D,1,2,5,5,7
+PlantDoc,absent,5218,PCoreSet +D,4,6,7,7,9
+PlantDoc,absent,5218,PCoreSet-CB +D,4,6,6,6,9
+PlantDoc,absent,5218,PCB-Conf +D,2,6,6,6,9
+PlantDoc,absent,5218,Active search +D,5,7,7,7,9
+PlantDoc,absent,5219,PCoreSet +D,5,5,6,6,8
+PlantDoc,absent,5219,PCoreSet-CB +D,4,5,6,6,8
+PlantDoc,absent,5219,PCB-Conf +D,4,6,6,6,8
+PlantDoc,absent,5219,Active search +D,3,5,6,7,8
+PlantDoc,absent,5220,PCoreSet +D,4,4,4,5,7
+PlantDoc,absent,5220,PCoreSet-CB +D,4,4,4,4,7
+PlantDoc,absent,5220,PCB-Conf +D,4,4,4,4,7
+PlantDoc,absent,5220,Active search +D,4,5,5,5,7
+PlantDoc,absent,5221,PCoreSet +D,4,4,5,6,7
+PlantDoc,absent,5221,PCoreSet-CB +D,1,5,5,5,7
+PlantDoc,absent,5221,PCB-Conf +D,2,5,5,5,7
+PlantDoc,absent,5221,Active search +D,3,5,6,6,7
+PlantDoc,absent,5222,PCoreSet +D,4,4,5,6,7
+PlantDoc,absent,5222,PCoreSet-CB +D,3,4,4,4,7
+PlantDoc,absent,5222,PCB-Conf +D,3,3,3,3,7
+PlantDoc,absent,5222,Active search +D,3,5,6,7,7
+PlantDoc,absent,5223,PCoreSet +D,3,4,5,6,7
+PlantDoc,absent,5223,PCoreSet-CB +D,2,6,6,6,7
+PlantDoc,absent,5223,PCB-Conf +D,4,6,6,6,7
+PlantDoc,absent,5223,Active search +D,4,6,6,6,7
+PlantDoc,absent,5224,PCoreSet +D,4,4,4,4,7
+PlantDoc,absent,5224,PCoreSet-CB +D,3,5,5,5,7
+PlantDoc,absent,5224,PCB-Conf +D,3,5,5,5,7
+PlantDoc,absent,5224,Active search +D,3,5,5,5,7
+PlantDoc,absent,5225,PCoreSet +D,5,5,5,5,8
+PlantDoc,absent,5225,PCoreSet-CB +D,4,4,6,6,8
+PlantDoc,absent,5225,PCB-Conf +D,4,6,6,6,8
+PlantDoc,absent,5225,Active search +D,4,5,5,5,8
+PlantDoc,absent,5226,PCoreSet +D,4,4,4,4,8
+PlantDoc,absent,5226,PCoreSet-CB +D,4,5,5,6,8
+PlantDoc,absent,5226,PCB-Conf +D,4,5,5,5,8
+PlantDoc,absent,5226,Active search +D,4,6,6,6,8
+PlantDoc,absent,5227,PCoreSet +D,4,4,4,4,7
+PlantDoc,absent,5227,PCoreSet-CB +D,3,4,5,5,7
+PlantDoc,absent,5227,PCB-Conf +D,3,5,5,5,7
+PlantDoc,absent,5227,Active search +D,4,5,5,5,7
+PlantDoc,absent,5228,PCoreSet +D,1,2,2,3,7
+PlantDoc,absent,5228,PCoreSet-CB +D,3,4,4,4,7
+PlantDoc,absent,5228,PCB-Conf +D,2,4,4,4,7
+PlantDoc,absent,5228,Active search +D,2,2,2,3,7
+PlantDoc,absent,5229,PCoreSet +D,3,5,5,5,7
+PlantDoc,absent,5229,PCoreSet-CB +D,2,4,4,4,7
+PlantDoc,absent,5229,PCB-Conf +D,3,4,4,4,7
+PlantDoc,absent,5229,Active search +D,2,5,5,5,7
+PlantDoc,absent,5230,PCoreSet +D,2,2,3,3,7
+PlantDoc,absent,5230,PCoreSet-CB +D,2,2,2,2,7
+PlantDoc,absent,5230,PCB-Conf +D,2,2,2,2,7
+PlantDoc,absent,5230,Active search +D,2,2,2,2,7
+PlantDoc,absent,5231,PCoreSet +D,3,3,4,4,7
+PlantDoc,absent,5231,PCoreSet-CB +D,3,3,4,4,7
+PlantDoc,absent,5231,PCB-Conf +D,4,4,4,4,7
+PlantDoc,absent,5231,Active search +D,3,3,4,4,7
+PlantDoc,absent,5232,PCoreSet +D,3,3,3,3,7
+PlantDoc,absent,5232,PCoreSet-CB +D,2,2,2,3,7
+PlantDoc,absent,5232,PCB-Conf +D,2,2,2,2,7
+PlantDoc,absent,5232,Active search +D,2,2,3,4,7
+PlantDoc,absent,5233,PCoreSet +D,3,4,5,6,8
+PlantDoc,absent,5233,PCoreSet-CB +D,3,4,4,4,8
+PlantDoc,absent,5233,PCB-Conf +D,3,4,4,4,8
+PlantDoc,absent,5233,Active search +D,3,3,3,4,8
+PlantDoc,absent,5234,PCoreSet +D,4,4,4,5,7
+PlantDoc,absent,5234,PCoreSet-CB +D,3,5,5,5,7
+PlantDoc,absent,5234,PCB-Conf +D,4,5,5,5,7
+PlantDoc,absent,5234,Active search +D,4,5,5,5,7
+PlantDoc,absent,5235,PCoreSet +D,3,4,4,4,7
+PlantDoc,absent,5235,PCoreSet-CB +D,1,3,4,4,7
+PlantDoc,absent,5235,PCB-Conf +D,2,4,4,4,7
+PlantDoc,absent,5235,Active search +D,4,4,5,5,7
+PlantDoc,absent,5236,PCoreSet +D,2,3,5,5,7
+PlantDoc,absent,5236,PCoreSet-CB +D,2,4,4,5,7
+PlantDoc,absent,5236,PCB-Conf +D,3,3,5,5,7
+PlantDoc,absent,5236,Active search +D,3,3,4,4,7
+PlantDoc,absent,5237,PCoreSet +D,3,3,5,6,8
+PlantDoc,absent,5237,PCoreSet-CB +D,4,5,5,6,8
+PlantDoc,absent,5237,PCB-Conf +D,3,4,5,7,8
+PlantDoc,absent,5237,Active search +D,3,6,6,7,8
+PlantDoc,absent,5238,PCoreSet +D,1,4,4,4,7
+PlantDoc,absent,5238,PCoreSet-CB +D,2,3,3,3,7
+PlantDoc,absent,5238,PCB-Conf +D,2,3,3,3,7
+PlantDoc,absent,5238,Active search +D,2,5,5,5,7
+PlantDoc,absent,5239,PCoreSet +D,2,2,2,3,7
+PlantDoc,absent,5239,PCoreSet-CB +D,3,3,3,3,7
+PlantDoc,absent,5239,PCB-Conf +D,5,5,5,5,7
+PlantDoc,absent,5239,Active search +D,3,4,4,6,7
+PlantDoc,four,5200,PF-MA +D,1,5,8,11,15
+PlantDoc,four,5201,PF-MA +D,3,7,9,12,15
+PlantDoc,four,5202,PF-MA +D,4,9,11,11,14
+PlantDoc,four,5203,PF-MA +D,1,5,7,10,14
+PlantDoc,four,5204,PF-MA +D,5,10,11,14,14
+PlantDoc,four,5205,PF-MA +D,2,4,8,10,17
+PlantDoc,four,5206,PF-MA +D,3,8,11,12,15
+PlantDoc,four,5207,PF-MA +D,2,6,10,12,13
+PlantDoc,four,5208,PF-MA +D,4,8,10,10,15
+PlantDoc,four,5209,PF-MA +D,3,6,9,12,16
+PlantDoc,four,5210,PF-MA +D,2,7,10,12,15
+PlantDoc,four,5211,PF-MA +D,6,8,9,11,13
+PlantDoc,four,5212,PF-MA +D,2,4,10,12,17
+PlantDoc,four,5213,PF-MA +D,3,7,7,10,12
+PlantDoc,four,5214,PF-MA +D,5,8,9,9,12
+PlantDoc,four,5215,PF-MA +D,3,9,11,13,15
+PlantDoc,four,5216,PF-MA +D,5,8,10,10,14
+PlantDoc,four,5217,PF-MA +D,1,6,8,11,14
+PlantDoc,four,5218,PF-MA +D,3,7,11,12,17
+PlantDoc,four,5219,PF-MA +D,3,4,8,12,16
+PlantDoc,one,5200,PF-MA +D,1,5,8,9,15
+PlantDoc,one,5201,PF-MA +D,2,7,8,9,15
+PlantDoc,one,5202,PF-MA +D,4,8,9,9,14
+PlantDoc,one,5203,PF-MA +D,1,7,8,8,14
+PlantDoc,one,5204,PF-MA +D,3,9,11,11,14
+PlantDoc,one,5205,PF-MA +D,0,6,8,9,17
+PlantDoc,one,5206,PF-MA +D,2,8,9,9,15
+PlantDoc,one,5207,PF-MA +D,2,6,7,9,13
+PlantDoc,one,5208,PF-MA +D,2,8,9,9,15
+PlantDoc,one,5209,PF-MA +D,0,4,8,10,16
+PlantDoc,one,5210,PF-MA +D,2,8,9,9,15
+PlantDoc,one,5211,PF-MA +D,4,5,6,6,13
+PlantDoc,one,5212,PF-MA +D,2,3,9,11,17
+PlantDoc,one,5213,PF-MA +D,3,4,6,6,12
+PlantDoc,one,5214,PF-MA +D,2,4,5,7,12
+PlantDoc,one,5215,PF-MA +D,2,7,9,11,15
+PlantDoc,one,5216,PF-MA +D,2,7,9,9,14
+PlantDoc,one,5217,PF-MA +D,1,5,7,9,14
+PlantDoc,one,5218,PF-MA +D,0,2,9,11,17
+PlantDoc,one,5219,PF-MA +D,1,2,5,8,16
+PlantDoc,absent,5200,PF-MA +D,0,3,4,4,7
+PlantDoc,absent,5201,PF-MA +D,1,3,5,5,7
+PlantDoc,absent,5202,PF-MA +D,3,4,5,5,7
+PlantDoc,absent,5203,PF-MA +D,1,4,5,5,7
+PlantDoc,absent,5204,PF-MA +D,3,6,6,6,7
+PlantDoc,absent,5205,PF-MA +D,1,3,5,7,9
+PlantDoc,absent,5206,PF-MA +D,2,4,4,4,7
+PlantDoc,absent,5207,PF-MA +D,0,4,5,6,7
+PlantDoc,absent,5208,PF-MA +D,1,5,5,5,7
+PlantDoc,absent,5209,PF-MA +D,1,5,6,7,8
+PlantDoc,absent,5210,PF-MA +D,2,4,4,4,7
+PlantDoc,absent,5211,PF-MA +D,1,3,3,4,7
+PlantDoc,absent,5212,PF-MA +D,2,4,6,6,9
+PlantDoc,absent,5213,PF-MA +D,2,3,3,3,6
+PlantDoc,absent,5214,PF-MA +D,2,3,5,5,6
+PlantDoc,absent,5215,PF-MA +D,1,5,5,6,7
+PlantDoc,absent,5216,PF-MA +D,2,5,5,5,7
+PlantDoc,absent,5217,PF-MA +D,1,2,3,4,7
+PlantDoc,absent,5218,PF-MA +D,1,4,8,8,9
+PlantDoc,absent,5219,PF-MA +D,0,3,5,7,8
+PlantDoc,four,5220,PF-MA +D,5,7,9,11,13
+PlantDoc,four,5221,PF-MA +D,1,5,8,10,15
+PlantDoc,four,5222,PF-MA +D,4,7,9,10,13
+PlantDoc,four,5223,PF-MA +D,5,8,11,13,14
+PlantDoc,four,5224,PF-MA +D,4,9,10,10,14
+PlantDoc,four,5225,PF-MA +D,4,7,12,13,16
+PlantDoc,four,5226,PF-MA +D,4,8,10,12,16
+PlantDoc,four,5227,PF-MA +D,2,4,8,10,13
+PlantDoc,four,5228,PF-MA +D,4,6,8,10,13
+PlantDoc,four,5229,PF-MA +D,2,5,9,11,15
+PlantDoc,four,5230,PF-MA +D,2,6,8,10,15
+PlantDoc,four,5231,PF-MA +D,2,6,9,10,13
+PlantDoc,four,5232,PF-MA +D,1,5,8,8,13
+PlantDoc,four,5233,PF-MA +D,3,6,9,11,16
+PlantDoc,four,5234,PF-MA +D,4,8,10,11,14
+PlantDoc,four,5235,PF-MA +D,2,7,10,11,15
+PlantDoc,four,5236,PF-MA +D,3,6,10,12,14
+PlantDoc,four,5237,PF-MA +D,4,6,10,12,16
+PlantDoc,four,5238,PF-MA +D,5,9,11,11,15
+PlantDoc,four,5239,PF-MA +D,4,8,10,13,15
+PlantDoc,one,5220,PF-MA +D,5,8,9,9,13
+PlantDoc,one,5221,PF-MA +D,0,2,6,8,15
+PlantDoc,one,5222,PF-MA +D,5,6,6,8,13
+PlantDoc,one,5223,PF-MA +D,3,7,9,9,14
+PlantDoc,one,5224,PF-MA +D,4,9,9,9,14
+PlantDoc,one,5225,PF-MA +D,0,3,8,10,16
+PlantDoc,one,5226,PF-MA +D,3,9,10,11,16
+PlantDoc,one,5227,PF-MA +D,0,1,6,8,13
+PlantDoc,one,5228,PF-MA +D,4,4,7,7,13
+PlantDoc,one,5229,PF-MA +D,1,5,8,8,15
+PlantDoc,one,5230,PF-MA +D,1,6,7,7,15
+PlantDoc,one,5231,PF-MA +D,0,6,7,8,13
+PlantDoc,one,5232,PF-MA +D,1,4,4,6,13
+PlantDoc,one,5233,PF-MA +D,2,5,7,8,16
+PlantDoc,one,5234,PF-MA +D,4,7,8,8,14
+PlantDoc,one,5235,PF-MA +D,0,7,10,10,15
+PlantDoc,one,5236,PF-MA +D,2,6,8,9,14
+PlantDoc,one,5237,PF-MA +D,2,4,10,10,16
+PlantDoc,one,5238,PF-MA +D,3,7,7,9,15
+PlantDoc,one,5239,PF-MA +D,2,5,9,10,15
+PlantDoc,absent,5220,PF-MA +D,4,5,5,5,7
+PlantDoc,absent,5221,PF-MA +D,0,2,5,6,7
+PlantDoc,absent,5222,PF-MA +D,3,5,6,7,7
+PlantDoc,absent,5223,PF-MA +D,4,6,6,6,7
+PlantDoc,absent,5224,PF-MA +D,4,6,6,6,7
+PlantDoc,absent,5225,PF-MA +D,1,4,5,5,8
+PlantDoc,absent,5226,PF-MA +D,4,6,6,6,8
+PlantDoc,absent,5227,PF-MA +D,1,2,5,5,7
+PlantDoc,absent,5228,PF-MA +D,2,2,2,3,7
+PlantDoc,absent,5229,PF-MA +D,1,4,4,5,7
+PlantDoc,absent,5230,PF-MA +D,1,2,2,2,7
+PlantDoc,absent,5231,PF-MA +D,0,3,3,4,7
+PlantDoc,absent,5232,PF-MA +D,1,2,3,4,7
+PlantDoc,absent,5233,PF-MA +D,1,3,4,5,8
+PlantDoc,absent,5234,PF-MA +D,4,5,5,5,7
+PlantDoc,absent,5235,PF-MA +D,0,4,5,5,7
+PlantDoc,absent,5236,PF-MA +D,2,4,4,5,7
+PlantDoc,absent,5237,PF-MA +D,2,5,8,8,8
+PlantDoc,absent,5238,PF-MA +D,3,5,5,5,7
+PlantDoc,absent,5239,PF-MA +D,2,5,5,6,7
+PlantWild-Fruit,absent,7100,PCoreSet +D,5,7,9,9,11
+PlantWild-Fruit,absent,7100,PCoreSet-CB +D,4,7,8,9,11
+PlantWild-Fruit,absent,7100,PCB-Conf +D,4,7,8,8,11
+PlantWild-Fruit,absent,7100,Active search +D,6,6,7,7,11
+PlantWild-Fruit,absent,7100,PF-MA +D,0,3,8,8,11
+PlantWild-Fruit,absent,7101,PCoreSet +D,5,6,6,7,11
+PlantWild-Fruit,absent,7101,PCoreSet-CB +D,5,8,8,8,11
+PlantWild-Fruit,absent,7101,PCB-Conf +D,3,7,8,8,11
+PlantWild-Fruit,absent,7101,Active search +D,3,7,7,8,11
+PlantWild-Fruit,absent,7101,PF-MA +D,1,3,5,8,11
+PlantWild-Fruit,absent,7102,PCoreSet +D,1,1,2,2,9
+PlantWild-Fruit,absent,7102,PCoreSet-CB +D,1,1,4,5,9
+PlantWild-Fruit,absent,7102,PCB-Conf +D,1,2,3,3,9
+PlantWild-Fruit,absent,7102,Active search +D,3,3,4,5,9
+PlantWild-Fruit,absent,7102,PF-MA +D,2,4,6,6,9
+PlantWild-Fruit,absent,7103,PCoreSet +D,3,5,6,6,9
+PlantWild-Fruit,absent,7103,PCoreSet-CB +D,3,5,5,6,9
+PlantWild-Fruit,absent,7103,PCB-Conf +D,4,7,7,7,9
+PlantWild-Fruit,absent,7103,Active search +D,4,7,8,9,9
+PlantWild-Fruit,absent,7103,PF-MA +D,1,5,7,8,9
+PlantWild-Fruit,absent,7104,PCoreSet +D,5,5,6,6,11
+PlantWild-Fruit,absent,7104,PCoreSet-CB +D,2,4,5,7,11
+PlantWild-Fruit,absent,7104,PCB-Conf +D,0,6,8,8,11
+PlantWild-Fruit,absent,7104,Active search +D,3,5,7,7,11
+PlantWild-Fruit,absent,7104,PF-MA +D,0,1,2,2,11
+PlantWild-Fruit,absent,7105,PCoreSet +D,4,4,5,7,10
+PlantWild-Fruit,absent,7105,PCoreSet-CB +D,4,6,6,7,10
+PlantWild-Fruit,absent,7105,PCB-Conf +D,4,5,6,6,10
+PlantWild-Fruit,absent,7105,Active search +D,4,7,7,7,10
+PlantWild-Fruit,absent,7105,PF-MA +D,2,5,7,9,10
+PlantWild-Fruit,absent,7106,PCoreSet +D,5,7,8,8,10
+PlantWild-Fruit,absent,7106,PCoreSet-CB +D,2,3,6,8,10
+PlantWild-Fruit,absent,7106,PCB-Conf +D,4,6,8,8,10
+PlantWild-Fruit,absent,7106,Active search +D,4,5,6,8,10
+PlantWild-Fruit,absent,7106,PF-MA +D,0,1,2,5,10
+PlantWild-Fruit,absent,7107,PCoreSet +D,4,4,7,7,11
+PlantWild-Fruit,absent,7107,PCoreSet-CB +D,4,6,7,7,11
+PlantWild-Fruit,absent,7107,PCB-Conf +D,5,7,7,7,11
+PlantWild-Fruit,absent,7107,Active search +D,5,7,7,8,11
+PlantWild-Fruit,absent,7107,PF-MA +D,2,5,7,8,11
+PlantWild-Fruit,absent,7108,PCoreSet +D,4,4,5,5,10
+PlantWild-Fruit,absent,7108,PCoreSet-CB +D,3,3,5,5,10
+PlantWild-Fruit,absent,7108,PCB-Conf +D,3,4,5,5,10
+PlantWild-Fruit,absent,7108,Active search +D,4,5,6,6,10
+PlantWild-Fruit,absent,7108,PF-MA +D,0,0,4,6,10
+PlantWild-Fruit,absent,7109,PCoreSet +D,4,6,6,7,11
+PlantWild-Fruit,absent,7109,PCoreSet-CB +D,2,4,6,6,11
+PlantWild-Fruit,absent,7109,PCB-Conf +D,4,6,6,6,11
+PlantWild-Fruit,absent,7109,Active search +D,4,5,5,7,11
+PlantWild-Fruit,absent,7109,PF-MA +D,1,1,4,7,11
+PlantWild-Fruit,absent,7110,PCoreSet +D,2,4,5,5,10
+PlantWild-Fruit,absent,7110,PCoreSet-CB +D,2,4,4,5,10
+PlantWild-Fruit,absent,7110,PCB-Conf +D,1,4,5,5,10
+PlantWild-Fruit,absent,7110,Active search +D,3,6,8,8,10
+PlantWild-Fruit,absent,7110,PF-MA +D,1,1,4,5,10
+PlantWild-Fruit,absent,7111,PCoreSet +D,6,7,8,8,10
+PlantWild-Fruit,absent,7111,PCoreSet-CB +D,1,5,6,8,10
+PlantWild-Fruit,absent,7111,PCB-Conf +D,4,7,8,8,10
+PlantWild-Fruit,absent,7111,Active search +D,3,6,8,8,10
+PlantWild-Fruit,absent,7111,PF-MA +D,0,1,2,4,10
+PlantWild-Fruit,absent,7112,PCoreSet +D,3,3,4,5,10
+PlantWild-Fruit,absent,7112,PCoreSet-CB +D,1,3,5,7,10
+PlantWild-Fruit,absent,7112,PCB-Conf +D,1,3,7,7,10
+PlantWild-Fruit,absent,7112,Active search +D,3,5,7,7,10
+PlantWild-Fruit,absent,7112,PF-MA +D,0,2,4,6,10
+PlantWild-Fruit,absent,7113,PCoreSet +D,4,7,9,9,11
+PlantWild-Fruit,absent,7113,PCoreSet-CB +D,2,4,9,9,11
+PlantWild-Fruit,absent,7113,PCB-Conf +D,3,6,9,10,11
+PlantWild-Fruit,absent,7113,Active search +D,5,9,9,10,11
+PlantWild-Fruit,absent,7113,PF-MA +D,0,0,1,1,11
+PlantWild-Fruit,absent,7114,PCoreSet +D,5,7,7,9,11
+PlantWild-Fruit,absent,7114,PCoreSet-CB +D,2,3,6,7,11
+PlantWild-Fruit,absent,7114,PCB-Conf +D,4,7,8,8,11
+PlantWild-Fruit,absent,7114,Active search +D,4,5,6,8,11
+PlantWild-Fruit,absent,7114,PF-MA +D,2,3,3,7,11
+PlantWild-Fruit,absent,7115,PCoreSet +D,4,5,6,6,11
+PlantWild-Fruit,absent,7115,PCoreSet-CB +D,2,5,7,7,11
+PlantWild-Fruit,absent,7115,PCB-Conf +D,0,2,2,6,11
+PlantWild-Fruit,absent,7115,Active search +D,4,5,6,7,11
+PlantWild-Fruit,absent,7115,PF-MA +D,0,0,1,2,11
+PlantWild-Fruit,absent,7116,PCoreSet +D,5,7,7,7,11
+PlantWild-Fruit,absent,7116,PCoreSet-CB +D,1,2,4,8,11
+PlantWild-Fruit,absent,7116,PCB-Conf +D,4,6,8,8,11
+PlantWild-Fruit,absent,7116,Active search +D,4,7,7,7,11
+PlantWild-Fruit,absent,7116,PF-MA +D,0,0,0,1,11
+PlantWild-Fruit,absent,7117,PCoreSet +D,5,7,7,7,11
+PlantWild-Fruit,absent,7117,PCoreSet-CB +D,4,6,7,7,11
+PlantWild-Fruit,absent,7117,PCB-Conf +D,5,7,7,7,11
+PlantWild-Fruit,absent,7117,Active search +D,5,7,7,7,11
+PlantWild-Fruit,absent,7117,PF-MA +D,0,2,4,8,11
+PlantWild-Fruit,absent,7118,PCoreSet +D,3,5,5,5,9
+PlantWild-Fruit,absent,7118,PCoreSet-CB +D,1,4,6,6,9
+PlantWild-Fruit,absent,7118,PCB-Conf +D,1,4,6,7,9
+PlantWild-Fruit,absent,7118,Active search +D,3,3,5,5,9
+PlantWild-Fruit,absent,7118,PF-MA +D,1,3,4,7,9
+PlantWild-Fruit,absent,7119,PCoreSet +D,2,3,6,8,11
+PlantWild-Fruit,absent,7119,PCoreSet-CB +D,2,7,7,7,11
+PlantWild-Fruit,absent,7119,PCB-Conf +D,1,5,7,8,11
+PlantWild-Fruit,absent,7119,Active search +D,3,7,8,8,11
+PlantWild-Fruit,absent,7119,PF-MA +D,0,2,5,7,11
+PlantWild-Fruit,absent,7120,PCoreSet +D,5,6,6,6,11
+PlantWild-Fruit,absent,7120,PCoreSet-CB +D,2,4,5,6,11
+PlantWild-Fruit,absent,7120,PCB-Conf +D,4,5,5,5,11
+PlantWild-Fruit,absent,7120,Active search +D,3,3,6,7,11
+PlantWild-Fruit,absent,7120,PF-MA +D,0,1,4,7,11
+PlantWild-Fruit,absent,7121,PCoreSet +D,5,6,9,9,11
+PlantWild-Fruit,absent,7121,PCoreSet-CB +D,2,4,6,7,11
+PlantWild-Fruit,absent,7121,PCB-Conf +D,3,7,7,7,11
+PlantWild-Fruit,absent,7121,Active search +D,3,4,7,7,11
+PlantWild-Fruit,absent,7121,PF-MA +D,2,2,5,7,11
+PlantWild-Fruit,absent,7122,PCoreSet +D,4,6,7,9,11
+PlantWild-Fruit,absent,7122,PCoreSet-CB +D,3,5,7,8,11
+PlantWild-Fruit,absent,7122,PCB-Conf +D,2,7,9,9,11
+PlantWild-Fruit,absent,7122,Active search +D,3,6,8,9,11
+PlantWild-Fruit,absent,7122,PF-MA +D,2,5,7,8,11
+PlantWild-Fruit,absent,7123,PCoreSet +D,4,5,7,9,11
+PlantWild-Fruit,absent,7123,PCoreSet-CB +D,4,5,6,7,11
+PlantWild-Fruit,absent,7123,PCB-Conf +D,1,5,8,8,11
+PlantWild-Fruit,absent,7123,Active search +D,4,7,7,7,11
+PlantWild-Fruit,absent,7123,PF-MA +D,1,2,6,9,11
+PlantWild-Fruit,absent,7124,PCoreSet +D,2,3,3,5,10
+PlantWild-Fruit,absent,7124,PCoreSet-CB +D,3,5,6,6,10
+PlantWild-Fruit,absent,7124,PCB-Conf +D,4,5,6,7,10
+PlantWild-Fruit,absent,7124,Active search +D,4,5,7,8,10
+PlantWild-Fruit,absent,7124,PF-MA +D,2,2,4,5,10
+PlantWild-Fruit,absent,7125,PCoreSet +D,4,5,6,7,11
+PlantWild-Fruit,absent,7125,PCoreSet-CB +D,6,8,8,9,11
+PlantWild-Fruit,absent,7125,PCB-Conf +D,4,8,8,8,11
+PlantWild-Fruit,absent,7125,Active search +D,5,7,8,9,11
+PlantWild-Fruit,absent,7125,PF-MA +D,0,1,1,4,11
+PlantWild-Fruit,absent,7126,PCoreSet +D,3,5,5,5,10
+PlantWild-Fruit,absent,7126,PCoreSet-CB +D,1,4,4,4,10
+PlantWild-Fruit,absent,7126,PCB-Conf +D,2,5,5,5,10
+PlantWild-Fruit,absent,7126,Active search +D,3,4,5,6,10
+PlantWild-Fruit,absent,7126,PF-MA +D,0,0,2,4,10
+PlantWild-Fruit,absent,7127,PCoreSet +D,4,5,7,7,11
+PlantWild-Fruit,absent,7127,PCoreSet-CB +D,3,5,5,6,11
+PlantWild-Fruit,absent,7127,PCB-Conf +D,4,6,6,6,11
+PlantWild-Fruit,absent,7127,Active search +D,3,7,8,8,11
+PlantWild-Fruit,absent,7127,PF-MA +D,1,3,7,9,11
+PlantWild-Fruit,absent,7128,PCoreSet +D,6,7,7,7,11
+PlantWild-Fruit,absent,7128,PCoreSet-CB +D,3,6,6,7,11
+PlantWild-Fruit,absent,7128,PCB-Conf +D,3,5,8,9,11
+PlantWild-Fruit,absent,7128,Active search +D,5,7,8,8,11
+PlantWild-Fruit,absent,7128,PF-MA +D,0,0,1,3,11
+PlantWild-Fruit,absent,7129,PCoreSet +D,5,6,7,8,11
+PlantWild-Fruit,absent,7129,PCoreSet-CB +D,1,4,5,6,11
+PlantWild-Fruit,absent,7129,PCB-Conf +D,3,6,7,7,11
+PlantWild-Fruit,absent,7129,Active search +D,5,6,8,8,11
+PlantWild-Fruit,absent,7129,PF-MA +D,2,3,4,8,11
+PlantWild-Fruit,absent,7130,PCoreSet +D,6,7,8,8,11
+PlantWild-Fruit,absent,7130,PCoreSet-CB +D,3,6,8,8,11
+PlantWild-Fruit,absent,7130,PCB-Conf +D,3,7,8,8,11
+PlantWild-Fruit,absent,7130,Active search +D,5,7,9,9,11
+PlantWild-Fruit,absent,7130,PF-MA +D,0,2,4,8,11
+PlantWild-Fruit,absent,7131,PCoreSet +D,3,5,6,8,11
+PlantWild-Fruit,absent,7131,PCoreSet-CB +D,1,3,5,5,11
+PlantWild-Fruit,absent,7131,PCB-Conf +D,1,3,4,5,11
+PlantWild-Fruit,absent,7131,Active search +D,2,4,5,5,11
+PlantWild-Fruit,absent,7131,PF-MA +D,0,2,3,4,11
+PlantWild-Fruit,absent,7132,PCoreSet +D,4,5,6,6,10
+PlantWild-Fruit,absent,7132,PCoreSet-CB +D,4,4,6,6,10
+PlantWild-Fruit,absent,7132,PCB-Conf +D,4,6,6,6,10
+PlantWild-Fruit,absent,7132,Active search +D,4,6,8,8,10
+PlantWild-Fruit,absent,7132,PF-MA +D,1,4,5,7,10
+PlantWild-Fruit,absent,7133,PCoreSet +D,4,5,5,8,11
+PlantWild-Fruit,absent,7133,PCoreSet-CB +D,4,5,6,6,11
+PlantWild-Fruit,absent,7133,PCB-Conf +D,3,6,6,6,11
+PlantWild-Fruit,absent,7133,Active search +D,3,5,6,7,11
+PlantWild-Fruit,absent,7133,PF-MA +D,0,3,6,8,11
+PlantWild-Fruit,absent,7134,PCoreSet +D,4,5,7,7,11
+PlantWild-Fruit,absent,7134,PCoreSet-CB +D,1,4,4,7,11
+PlantWild-Fruit,absent,7134,PCB-Conf +D,2,7,7,7,11
+PlantWild-Fruit,absent,7134,Active search +D,3,6,8,9,11
+PlantWild-Fruit,absent,7134,PF-MA +D,1,1,2,3,11
+PlantWild-Fruit,absent,7135,PCoreSet +D,6,6,7,8,11
+PlantWild-Fruit,absent,7135,PCoreSet-CB +D,3,3,4,7,11
+PlantWild-Fruit,absent,7135,PCB-Conf +D,4,6,8,8,11
+PlantWild-Fruit,absent,7135,Active search +D,3,4,8,8,11
+PlantWild-Fruit,absent,7135,PF-MA +D,1,1,2,5,11
+PlantWild-Fruit,absent,7136,PCoreSet +D,5,8,9,9,11
+PlantWild-Fruit,absent,7136,PCoreSet-CB +D,3,6,6,8,11
+PlantWild-Fruit,absent,7136,PCB-Conf +D,4,7,9,10,11
+PlantWild-Fruit,absent,7136,Active search +D,3,6,9,9,11
+PlantWild-Fruit,absent,7136,PF-MA +D,1,3,6,7,11
+PlantWild-Fruit,absent,7137,PCoreSet +D,3,4,5,6,10
+PlantWild-Fruit,absent,7137,PCoreSet-CB +D,1,5,5,5,10
+PlantWild-Fruit,absent,7137,PCB-Conf +D,2,4,5,5,10
+PlantWild-Fruit,absent,7137,Active search +D,3,6,7,7,10
+PlantWild-Fruit,absent,7137,PF-MA +D,3,6,7,7,10
+PlantWild-Fruit,absent,7138,PCoreSet +D,5,5,5,5,10
+PlantWild-Fruit,absent,7138,PCoreSet-CB +D,4,5,6,6,10
+PlantWild-Fruit,absent,7138,PCB-Conf +D,4,6,6,6,10
+PlantWild-Fruit,absent,7138,Active search +D,4,6,6,6,10
+PlantWild-Fruit,absent,7138,PF-MA +D,0,2,3,6,10
+PlantWild-Fruit,absent,7139,PCoreSet +D,4,6,6,6,11
+PlantWild-Fruit,absent,7139,PCoreSet-CB +D,2,6,6,6,11
+PlantWild-Fruit,absent,7139,PCB-Conf +D,3,6,6,6,11
+PlantWild-Fruit,absent,7139,Active search +D,4,6,6,6,11
+PlantWild-Fruit,absent,7139,PF-MA +D,1,2,5,5,11
+PlantWild-Fruit,four,7100,PCoreSet +D,7,11,14,15,22
+PlantWild-Fruit,four,7100,PCoreSet-CB +D,7,9,12,15,22
+PlantWild-Fruit,four,7100,PCB-Conf +D,7,13,15,15,22
+PlantWild-Fruit,four,7100,Active search +D,5,11,14,16,22
+PlantWild-Fruit,four,7100,PF-MA +D,2,4,8,13,22
+PlantWild-Fruit,four,7101,PCoreSet +D,6,8,12,14,21
+PlantWild-Fruit,four,7101,PCoreSet-CB +D,5,9,10,15,21
+PlantWild-Fruit,four,7101,PCB-Conf +D,5,11,15,16,21
+PlantWild-Fruit,four,7101,Active search +D,3,7,12,15,21
+PlantWild-Fruit,four,7101,PF-MA +D,4,9,13,17,21
+PlantWild-Fruit,four,7102,PCoreSet +D,5,9,9,11,19
+PlantWild-Fruit,four,7102,PCoreSet-CB +D,2,6,9,11,19
+PlantWild-Fruit,four,7102,PCB-Conf +D,4,6,11,14,19
+PlantWild-Fruit,four,7102,Active search +D,5,9,11,12,19
+PlantWild-Fruit,four,7102,PF-MA +D,2,7,10,11,19
+PlantWild-Fruit,four,7103,PCoreSet +D,6,8,11,12,19
+PlantWild-Fruit,four,7103,PCoreSet-CB +D,4,8,9,11,19
+PlantWild-Fruit,four,7103,PCB-Conf +D,5,11,12,13,19
+PlantWild-Fruit,four,7103,Active search +D,5,9,13,16,19
+PlantWild-Fruit,four,7103,PF-MA +D,4,6,9,13,19
+PlantWild-Fruit,four,7104,PCoreSet +D,6,8,12,12,21
+PlantWild-Fruit,four,7104,PCoreSet-CB +D,3,5,8,8,21
+PlantWild-Fruit,four,7104,PCB-Conf +D,5,10,14,16,21
+PlantWild-Fruit,four,7104,Active search +D,4,9,13,15,21
+PlantWild-Fruit,four,7104,PF-MA +D,2,7,11,16,21
+PlantWild-Fruit,four,7105,PCoreSet +D,6,9,11,13,20
+PlantWild-Fruit,four,7105,PCoreSet-CB +D,6,7,12,14,20
+PlantWild-Fruit,four,7105,PCB-Conf +D,6,10,13,13,20
+PlantWild-Fruit,four,7105,Active search +D,5,11,15,17,20
+PlantWild-Fruit,four,7105,PF-MA +D,3,9,14,15,20
+PlantWild-Fruit,four,7106,PCoreSet +D,7,10,12,13,20
+PlantWild-Fruit,four,7106,PCoreSet-CB +D,5,6,9,11,20
+PlantWild-Fruit,four,7106,PCB-Conf +D,6,12,16,16,20
+PlantWild-Fruit,four,7106,Active search +D,3,9,12,14,20
+PlantWild-Fruit,four,7106,PF-MA +D,2,4,7,12,20
+PlantWild-Fruit,four,7107,PCoreSet +D,7,9,12,15,22
+PlantWild-Fruit,four,7107,PCoreSet-CB +D,6,8,12,15,22
+PlantWild-Fruit,four,7107,PCB-Conf +D,6,12,14,15,22
+PlantWild-Fruit,four,7107,Active search +D,4,10,13,17,22
+PlantWild-Fruit,four,7107,PF-MA +D,4,9,14,16,22
+PlantWild-Fruit,four,7108,PCoreSet +D,6,7,9,10,20
+PlantWild-Fruit,four,7108,PCoreSet-CB +D,2,5,7,10,20
+PlantWild-Fruit,four,7108,PCB-Conf +D,4,8,9,9,20
+PlantWild-Fruit,four,7108,Active search +D,4,6,8,12,20
+PlantWild-Fruit,four,7108,PF-MA +D,5,8,11,13,20
+PlantWild-Fruit,four,7109,PCoreSet +D,5,8,13,15,21
+PlantWild-Fruit,four,7109,PCoreSet-CB +D,5,9,11,15,21
+PlantWild-Fruit,four,7109,PCB-Conf +D,5,11,14,15,21
+PlantWild-Fruit,four,7109,Active search +D,4,9,16,17,21
+PlantWild-Fruit,four,7109,PF-MA +D,2,5,9,14,21
+PlantWild-Fruit,four,7110,PCoreSet +D,7,9,11,13,20
+PlantWild-Fruit,four,7110,PCoreSet-CB +D,5,6,9,11,20
+PlantWild-Fruit,four,7110,PCB-Conf +D,5,9,15,15,20
+PlantWild-Fruit,four,7110,Active search +D,6,9,12,16,20
+PlantWild-Fruit,four,7110,PF-MA +D,2,6,10,13,20
+PlantWild-Fruit,four,7111,PCoreSet +D,6,9,12,14,20
+PlantWild-Fruit,four,7111,PCoreSet-CB +D,5,7,10,13,20
+PlantWild-Fruit,four,7111,PCB-Conf +D,5,10,12,13,20
+PlantWild-Fruit,four,7111,Active search +D,4,7,12,14,20
+PlantWild-Fruit,four,7111,PF-MA +D,3,5,8,11,20
+PlantWild-Fruit,four,7112,PCoreSet +D,4,8,9,12,20
+PlantWild-Fruit,four,7112,PCoreSet-CB +D,2,5,8,10,20
+PlantWild-Fruit,four,7112,PCB-Conf +D,5,8,13,15,20
+PlantWild-Fruit,four,7112,Active search +D,5,8,11,14,20
+PlantWild-Fruit,four,7112,PF-MA +D,1,5,8,12,20
+PlantWild-Fruit,four,7113,PCoreSet +D,6,9,11,14,21
+PlantWild-Fruit,four,7113,PCoreSet-CB +D,5,7,9,13,21
+PlantWild-Fruit,four,7113,PCB-Conf +D,4,7,14,15,21
+PlantWild-Fruit,four,7113,Active search +D,4,11,16,19,21
+PlantWild-Fruit,four,7113,PF-MA +D,1,6,8,10,21
+PlantWild-Fruit,four,7114,PCoreSet +D,7,11,14,14,21
+PlantWild-Fruit,four,7114,PCoreSet-CB +D,4,8,12,14,21
+PlantWild-Fruit,four,7114,PCB-Conf +D,6,12,15,16,21
+PlantWild-Fruit,four,7114,Active search +D,4,9,14,17,21
+PlantWild-Fruit,four,7114,PF-MA +D,3,5,10,15,21
+PlantWild-Fruit,four,7115,PCoreSet +D,7,9,10,11,21
+PlantWild-Fruit,four,7115,PCoreSet-CB +D,4,7,8,11,21
+PlantWild-Fruit,four,7115,PCB-Conf +D,4,7,11,12,21
+PlantWild-Fruit,four,7115,Active search +D,6,10,13,13,21
+PlantWild-Fruit,four,7115,PF-MA +D,0,1,3,6,21
+PlantWild-Fruit,four,7116,PCoreSet +D,7,11,14,15,21
+PlantWild-Fruit,four,7116,PCoreSet-CB +D,4,8,10,14,21
+PlantWild-Fruit,four,7116,PCB-Conf +D,5,10,15,17,21
+PlantWild-Fruit,four,7116,Active search +D,5,10,14,16,21
+PlantWild-Fruit,four,7116,PF-MA +D,2,3,4,8,21
+PlantWild-Fruit,four,7117,PCoreSet +D,6,9,12,14,22
+PlantWild-Fruit,four,7117,PCoreSet-CB +D,6,8,12,17,22
+PlantWild-Fruit,four,7117,PCB-Conf +D,6,11,16,16,22
+PlantWild-Fruit,four,7117,Active search +D,3,8,14,16,22
+PlantWild-Fruit,four,7117,PF-MA +D,2,4,8,12,22
+PlantWild-Fruit,four,7118,PCoreSet +D,6,9,10,13,19
+PlantWild-Fruit,four,7118,PCoreSet-CB +D,6,8,9,9,19
+PlantWild-Fruit,four,7118,PCB-Conf +D,5,10,13,14,19
+PlantWild-Fruit,four,7118,Active search +D,4,7,11,15,19
+PlantWild-Fruit,four,7118,PF-MA +D,3,7,9,12,19
+PlantWild-Fruit,four,7119,PCoreSet +D,7,11,12,14,22
+PlantWild-Fruit,four,7119,PCoreSet-CB +D,3,6,9,13,22
+PlantWild-Fruit,four,7119,PCB-Conf +D,6,11,13,15,22
+PlantWild-Fruit,four,7119,Active search +D,4,8,13,15,22
+PlantWild-Fruit,four,7119,PF-MA +D,4,7,13,18,22
+PlantWild-Fruit,four,7120,PCoreSet +D,7,10,12,15,21
+PlantWild-Fruit,four,7120,PCoreSet-CB +D,4,8,12,15,21
+PlantWild-Fruit,four,7120,PCB-Conf +D,7,13,16,16,21
+PlantWild-Fruit,four,7120,Active search +D,5,9,14,16,21
+PlantWild-Fruit,four,7120,PF-MA +D,3,7,12,14,21
+PlantWild-Fruit,four,7121,PCoreSet +D,7,11,14,16,21
+PlantWild-Fruit,four,7121,PCoreSet-CB +D,6,9,14,15,21
+PlantWild-Fruit,four,7121,PCB-Conf +D,5,12,14,14,21
+PlantWild-Fruit,four,7121,Active search +D,3,8,13,16,21
+PlantWild-Fruit,four,7121,PF-MA +D,4,7,9,13,21
+PlantWild-Fruit,four,7122,PCoreSet +D,6,9,12,13,21
+PlantWild-Fruit,four,7122,PCoreSet-CB +D,3,6,9,12,21
+PlantWild-Fruit,four,7122,PCB-Conf +D,5,8,13,14,21
+PlantWild-Fruit,four,7122,Active search +D,4,8,12,15,21
+PlantWild-Fruit,four,7122,PF-MA +D,3,7,11,13,21
+PlantWild-Fruit,four,7123,PCoreSet +D,7,11,12,14,21
+PlantWild-Fruit,four,7123,PCoreSet-CB +D,4,5,11,12,21
+PlantWild-Fruit,four,7123,PCB-Conf +D,5,10,13,15,21
+PlantWild-Fruit,four,7123,Active search +D,3,6,10,15,21
+PlantWild-Fruit,four,7123,PF-MA +D,2,5,11,14,21
+PlantWild-Fruit,four,7124,PCoreSet +D,7,7,10,13,20
+PlantWild-Fruit,four,7124,PCoreSet-CB +D,4,8,10,11,20
+PlantWild-Fruit,four,7124,PCB-Conf +D,6,12,15,15,20
+PlantWild-Fruit,four,7124,Active search +D,3,7,9,13,20
+PlantWild-Fruit,four,7124,PF-MA +D,3,7,13,15,20
+PlantWild-Fruit,four,7125,PCoreSet +D,7,11,14,17,23
+PlantWild-Fruit,four,7125,PCoreSet-CB +D,7,10,12,14,23
+PlantWild-Fruit,four,7125,PCB-Conf +D,7,13,18,20,23
+PlantWild-Fruit,four,7125,Active search +D,4,9,13,16,23
+PlantWild-Fruit,four,7125,PF-MA +D,0,2,6,10,23
+PlantWild-Fruit,four,7126,PCoreSet +D,7,11,11,12,20
+PlantWild-Fruit,four,7126,PCoreSet-CB +D,5,9,10,11,20
+PlantWild-Fruit,four,7126,PCB-Conf +D,6,12,14,16,20
+PlantWild-Fruit,four,7126,Active search +D,5,9,12,15,20
+PlantWild-Fruit,four,7126,PF-MA +D,2,5,9,12,20
+PlantWild-Fruit,four,7127,PCoreSet +D,6,10,12,12,21
+PlantWild-Fruit,four,7127,PCoreSet-CB +D,5,7,13,14,21
+PlantWild-Fruit,four,7127,PCB-Conf +D,5,11,13,14,21
+PlantWild-Fruit,four,7127,Active search +D,4,7,11,12,21
+PlantWild-Fruit,four,7127,PF-MA +D,3,7,11,13,21
+PlantWild-Fruit,four,7128,PCoreSet +D,7,12,13,13,21
+PlantWild-Fruit,four,7128,PCoreSet-CB +D,3,6,9,13,21
+PlantWild-Fruit,four,7128,PCB-Conf +D,6,10,13,13,21
+PlantWild-Fruit,four,7128,Active search +D,4,8,10,14,21
+PlantWild-Fruit,four,7128,PF-MA +D,1,4,7,11,21
+PlantWild-Fruit,four,7129,PCoreSet +D,7,11,14,15,21
+PlantWild-Fruit,four,7129,PCoreSet-CB +D,5,6,8,13,21
+PlantWild-Fruit,four,7129,PCB-Conf +D,7,13,16,16,21
+PlantWild-Fruit,four,7129,Active search +D,5,10,14,16,21
+PlantWild-Fruit,four,7129,PF-MA +D,2,3,6,8,21
+PlantWild-Fruit,four,7130,PCoreSet +D,7,12,13,13,21
+PlantWild-Fruit,four,7130,PCoreSet-CB +D,4,9,11,13,21
+PlantWild-Fruit,four,7130,PCB-Conf +D,5,11,13,14,21
+PlantWild-Fruit,four,7130,Active search +D,5,11,14,17,21
+PlantWild-Fruit,four,7130,PF-MA +D,1,3,6,12,21
+PlantWild-Fruit,four,7131,PCoreSet +D,6,10,14,15,22
+PlantWild-Fruit,four,7131,PCoreSet-CB +D,4,6,9,13,22
+PlantWild-Fruit,four,7131,PCB-Conf +D,6,10,16,16,22
+PlantWild-Fruit,four,7131,Active search +D,5,9,14,16,22
+PlantWild-Fruit,four,7131,PF-MA +D,1,3,7,12,22
+PlantWild-Fruit,four,7132,PCoreSet +D,7,9,10,11,20
+PlantWild-Fruit,four,7132,PCoreSet-CB +D,5,7,9,13,20
+PlantWild-Fruit,four,7132,PCB-Conf +D,7,12,13,13,20
+PlantWild-Fruit,four,7132,Active search +D,6,9,11,13,20
+PlantWild-Fruit,four,7132,PF-MA +D,3,5,8,11,20
+PlantWild-Fruit,four,7133,PCoreSet +D,6,8,9,11,22
+PlantWild-Fruit,four,7133,PCoreSet-CB +D,6,8,11,13,22
+PlantWild-Fruit,four,7133,PCB-Conf +D,5,11,17,17,22
+PlantWild-Fruit,four,7133,Active search +D,4,8,11,15,22
+PlantWild-Fruit,four,7133,PF-MA +D,2,6,10,13,22
+PlantWild-Fruit,four,7134,PCoreSet +D,6,10,14,16,21
+PlantWild-Fruit,four,7134,PCoreSet-CB +D,5,7,10,11,21
+PlantWild-Fruit,four,7134,PCB-Conf +D,7,13,14,15,21
+PlantWild-Fruit,four,7134,Active search +D,5,9,12,17,21
+PlantWild-Fruit,four,7134,PF-MA +D,3,5,10,14,21
+PlantWild-Fruit,four,7135,PCoreSet +D,7,11,12,12,21
+PlantWild-Fruit,four,7135,PCoreSet-CB +D,4,9,9,13,21
+PlantWild-Fruit,four,7135,PCB-Conf +D,5,9,13,14,21
+PlantWild-Fruit,four,7135,Active search +D,3,7,13,14,21
+PlantWild-Fruit,four,7135,PF-MA +D,2,6,8,11,21
+PlantWild-Fruit,four,7136,PCoreSet +D,6,9,12,14,21
+PlantWild-Fruit,four,7136,PCoreSet-CB +D,4,6,11,11,21
+PlantWild-Fruit,four,7136,PCB-Conf +D,4,10,14,15,21
+PlantWild-Fruit,four,7136,Active search +D,4,9,13,16,21
+PlantWild-Fruit,four,7136,PF-MA +D,2,5,8,14,21
+PlantWild-Fruit,four,7137,PCoreSet +D,7,10,11,12,20
+PlantWild-Fruit,four,7137,PCoreSet-CB +D,5,8,10,10,20
+PlantWild-Fruit,four,7137,PCB-Conf +D,4,10,13,15,20
+PlantWild-Fruit,four,7137,Active search +D,5,10,14,15,20
+PlantWild-Fruit,four,7137,PF-MA +D,3,10,14,15,20
+PlantWild-Fruit,four,7138,PCoreSet +D,7,10,11,12,20
+PlantWild-Fruit,four,7138,PCoreSet-CB +D,5,8,11,12,20
+PlantWild-Fruit,four,7138,PCB-Conf +D,7,12,14,15,20
+PlantWild-Fruit,four,7138,Active search +D,4,8,11,15,20
+PlantWild-Fruit,four,7138,PF-MA +D,1,3,4,9,20
+PlantWild-Fruit,four,7139,PCoreSet +D,6,9,11,12,21
+PlantWild-Fruit,four,7139,PCoreSet-CB +D,4,8,8,12,21
+PlantWild-Fruit,four,7139,PCB-Conf +D,5,10,13,13,21
+PlantWild-Fruit,four,7139,Active search +D,4,10,12,13,21
+PlantWild-Fruit,four,7139,PF-MA +D,2,4,9,12,21
+PlantWild-Fruit,one,7100,PCoreSet +D,5,9,11,12,22
+PlantWild-Fruit,one,7100,PCoreSet-CB +D,5,12,14,15,22
+PlantWild-Fruit,one,7100,PCB-Conf +D,7,12,15,15,22
+PlantWild-Fruit,one,7100,Active search +D,7,9,14,15,22
+PlantWild-Fruit,one,7100,PF-MA +D,1,3,10,13,22
+PlantWild-Fruit,one,7101,PCoreSet +D,5,6,10,11,21
+PlantWild-Fruit,one,7101,PCoreSet-CB +D,4,8,9,10,21
+PlantWild-Fruit,one,7101,PCB-Conf +D,2,7,10,10,21
+PlantWild-Fruit,one,7101,Active search +D,5,9,9,10,21
+PlantWild-Fruit,one,7101,PF-MA +D,0,0,4,9,21
+PlantWild-Fruit,one,7102,PCoreSet +D,3,4,5,6,19
+PlantWild-Fruit,one,7102,PCoreSet-CB +D,0,4,7,8,19
+PlantWild-Fruit,one,7102,PCB-Conf +D,1,3,5,7,19
+PlantWild-Fruit,one,7102,Active search +D,4,5,8,8,19
+PlantWild-Fruit,one,7102,PF-MA +D,2,6,8,11,19
+PlantWild-Fruit,one,7103,PCoreSet +D,5,8,9,9,19
+PlantWild-Fruit,one,7103,PCoreSet-CB +D,6,7,8,11,19
+PlantWild-Fruit,one,7103,PCB-Conf +D,3,8,10,12,19
+PlantWild-Fruit,one,7103,Active search +D,6,10,14,15,19
+PlantWild-Fruit,one,7103,PF-MA +D,1,5,9,12,19
+PlantWild-Fruit,one,7104,PCoreSet +D,5,7,9,11,21
+PlantWild-Fruit,one,7104,PCoreSet-CB +D,1,3,6,7,21
+PlantWild-Fruit,one,7104,PCB-Conf +D,4,7,10,11,21
+PlantWild-Fruit,one,7104,Active search +D,4,7,8,11,21
+PlantWild-Fruit,one,7104,PF-MA +D,0,1,3,5,21
+PlantWild-Fruit,one,7105,PCoreSet +D,4,5,6,8,20
+PlantWild-Fruit,one,7105,PCoreSet-CB +D,4,5,8,8,20
+PlantWild-Fruit,one,7105,PCB-Conf +D,4,6,6,6,20
+PlantWild-Fruit,one,7105,Active search +D,5,9,9,10,20
+PlantWild-Fruit,one,7105,PF-MA +D,2,7,10,11,20
+PlantWild-Fruit,one,7106,PCoreSet +D,5,7,8,10,20
+PlantWild-Fruit,one,7106,PCoreSet-CB +D,3,5,7,12,20
+PlantWild-Fruit,one,7106,PCB-Conf +D,3,5,9,11,20
+PlantWild-Fruit,one,7106,Active search +D,3,7,9,11,20
+PlantWild-Fruit,one,7106,PF-MA +D,1,5,9,11,20
+PlantWild-Fruit,one,7107,PCoreSet +D,6,9,10,13,22
+PlantWild-Fruit,one,7107,PCoreSet-CB +D,4,9,11,12,22
+PlantWild-Fruit,one,7107,PCB-Conf +D,5,11,11,11,22
+PlantWild-Fruit,one,7107,Active search +D,7,11,12,13,22
+PlantWild-Fruit,one,7107,PF-MA +D,3,6,12,13,22
+PlantWild-Fruit,one,7108,PCoreSet +D,4,7,8,9,20
+PlantWild-Fruit,one,7108,PCoreSet-CB +D,4,6,9,9,20
+PlantWild-Fruit,one,7108,PCB-Conf +D,4,7,9,9,20
+PlantWild-Fruit,one,7108,Active search +D,6,8,9,9,20
+PlantWild-Fruit,one,7108,PF-MA +D,0,1,6,8,20
+PlantWild-Fruit,one,7109,PCoreSet +D,3,5,8,9,21
+PlantWild-Fruit,one,7109,PCoreSet-CB +D,4,5,11,11,21
+PlantWild-Fruit,one,7109,PCB-Conf +D,4,8,10,11,21
+PlantWild-Fruit,one,7109,Active search +D,5,7,11,14,21
+PlantWild-Fruit,one,7109,PF-MA +D,2,5,11,15,21
+PlantWild-Fruit,one,7110,PCoreSet +D,5,9,11,12,20
+PlantWild-Fruit,one,7110,PCoreSet-CB +D,3,7,10,13,20
+PlantWild-Fruit,one,7110,PCB-Conf +D,5,8,12,13,20
+PlantWild-Fruit,one,7110,Active search +D,7,10,11,12,20
+PlantWild-Fruit,one,7110,PF-MA +D,0,0,0,1,20
+PlantWild-Fruit,one,7111,PCoreSet +D,5,8,9,11,20
+PlantWild-Fruit,one,7111,PCoreSet-CB +D,1,4,8,9,20
+PlantWild-Fruit,one,7111,PCB-Conf +D,3,8,11,13,20
+PlantWild-Fruit,one,7111,Active search +D,5,9,10,11,20
+PlantWild-Fruit,one,7111,PF-MA +D,1,2,4,7,20
+PlantWild-Fruit,one,7112,PCoreSet +D,4,6,9,10,20
+PlantWild-Fruit,one,7112,PCoreSet-CB +D,2,6,8,11,20
+PlantWild-Fruit,one,7112,PCB-Conf +D,4,8,10,12,20
+PlantWild-Fruit,one,7112,Active search +D,5,8,10,13,20
+PlantWild-Fruit,one,7112,PF-MA +D,0,2,5,8,20
+PlantWild-Fruit,one,7113,PCoreSet +D,4,7,10,11,21
+PlantWild-Fruit,one,7113,PCoreSet-CB +D,1,5,8,10,21
+PlantWild-Fruit,one,7113,PCB-Conf +D,3,6,8,12,21
+PlantWild-Fruit,one,7113,Active search +D,4,9,9,10,21
+PlantWild-Fruit,one,7113,PF-MA +D,0,0,0,2,21
+PlantWild-Fruit,one,7114,PCoreSet +D,6,8,9,11,21
+PlantWild-Fruit,one,7114,PCoreSet-CB +D,3,8,11,13,21
+PlantWild-Fruit,one,7114,PCB-Conf +D,3,5,11,13,21
+PlantWild-Fruit,one,7114,Active search +D,7,9,11,14,21
+PlantWild-Fruit,one,7114,PF-MA +D,1,1,3,5,21
+PlantWild-Fruit,one,7115,PCoreSet +D,5,6,9,9,21
+PlantWild-Fruit,one,7115,PCoreSet-CB +D,3,5,7,8,21
+PlantWild-Fruit,one,7115,PCB-Conf +D,2,5,7,9,21
+PlantWild-Fruit,one,7115,Active search +D,5,6,9,10,21
+PlantWild-Fruit,one,7115,PF-MA +D,0,0,1,3,21
+PlantWild-Fruit,one,7116,PCoreSet +D,6,10,11,12,21
+PlantWild-Fruit,one,7116,PCoreSet-CB +D,2,6,8,11,21
+PlantWild-Fruit,one,7116,PCB-Conf +D,6,10,13,13,21
+PlantWild-Fruit,one,7116,Active search +D,4,7,9,12,21
+PlantWild-Fruit,one,7116,PF-MA +D,1,1,3,6,21
+PlantWild-Fruit,one,7117,PCoreSet +D,4,5,10,10,22
+PlantWild-Fruit,one,7117,PCoreSet-CB +D,5,7,10,12,22
+PlantWild-Fruit,one,7117,PCB-Conf +D,4,10,11,11,22
+PlantWild-Fruit,one,7117,Active search +D,5,12,12,14,22
+PlantWild-Fruit,one,7117,PF-MA +D,0,2,6,10,22
+PlantWild-Fruit,one,7118,PCoreSet +D,3,5,8,9,19
+PlantWild-Fruit,one,7118,PCoreSet-CB +D,2,5,8,9,19
+PlantWild-Fruit,one,7118,PCB-Conf +D,3,6,10,11,19
+PlantWild-Fruit,one,7118,Active search +D,5,5,8,10,19
+PlantWild-Fruit,one,7118,PF-MA +D,1,1,2,5,19
+PlantWild-Fruit,one,7119,PCoreSet +D,4,5,8,11,22
+PlantWild-Fruit,one,7119,PCoreSet-CB +D,1,6,10,10,22
+PlantWild-Fruit,one,7119,PCB-Conf +D,3,7,11,12,22
+PlantWild-Fruit,one,7119,Active search +D,5,8,11,13,22
+PlantWild-Fruit,one,7119,PF-MA +D,3,4,8,13,22
+PlantWild-Fruit,one,7120,PCoreSet +D,6,9,12,13,21
+PlantWild-Fruit,one,7120,PCoreSet-CB +D,3,8,10,13,21
+PlantWild-Fruit,one,7120,PCB-Conf +D,4,9,12,12,21
+PlantWild-Fruit,one,7120,Active search +D,7,10,12,13,21
+PlantWild-Fruit,one,7120,PF-MA +D,1,4,11,13,21
+PlantWild-Fruit,one,7121,PCoreSet +D,5,7,8,10,21
+PlantWild-Fruit,one,7121,PCoreSet-CB +D,4,7,7,8,21
+PlantWild-Fruit,one,7121,PCB-Conf +D,3,8,9,10,21
+PlantWild-Fruit,one,7121,Active search +D,6,10,12,13,21
+PlantWild-Fruit,one,7121,PF-MA +D,2,2,3,9,21
+PlantWild-Fruit,one,7122,PCoreSet +D,2,6,9,10,21
+PlantWild-Fruit,one,7122,PCoreSet-CB +D,2,4,7,9,21
+PlantWild-Fruit,one,7122,PCB-Conf +D,2,7,10,12,21
+PlantWild-Fruit,one,7122,Active search +D,4,7,7,10,21
+PlantWild-Fruit,one,7122,PF-MA +D,2,6,9,10,21
+PlantWild-Fruit,one,7123,PCoreSet +D,6,7,8,8,21
+PlantWild-Fruit,one,7123,PCoreSet-CB +D,5,8,10,12,21
+PlantWild-Fruit,one,7123,PCB-Conf +D,5,7,10,12,21
+PlantWild-Fruit,one,7123,Active search +D,5,10,11,12,21
+PlantWild-Fruit,one,7123,PF-MA +D,1,3,8,13,21
+PlantWild-Fruit,one,7124,PCoreSet +D,5,7,10,11,20
+PlantWild-Fruit,one,7124,PCoreSet-CB +D,2,6,9,12,20
+PlantWild-Fruit,one,7124,PCB-Conf +D,2,7,9,12,20
+PlantWild-Fruit,one,7124,Active search +D,6,9,10,11,20
+PlantWild-Fruit,one,7124,PF-MA +D,0,3,4,10,20
+PlantWild-Fruit,one,7125,PCoreSet +D,6,8,10,11,23
+PlantWild-Fruit,one,7125,PCoreSet-CB +D,5,7,12,13,23
+PlantWild-Fruit,one,7125,PCB-Conf +D,5,10,12,14,23
+PlantWild-Fruit,one,7125,Active search +D,6,10,12,15,23
+PlantWild-Fruit,one,7125,PF-MA +D,0,1,2,6,23
+PlantWild-Fruit,one,7126,PCoreSet +D,4,5,8,8,20
+PlantWild-Fruit,one,7126,PCoreSet-CB +D,2,5,7,8,20
+PlantWild-Fruit,one,7126,PCB-Conf +D,4,7,8,8,20
+PlantWild-Fruit,one,7126,Active search +D,4,6,9,9,20
+PlantWild-Fruit,one,7126,PF-MA +D,0,3,5,9,20
+PlantWild-Fruit,one,7127,PCoreSet +D,5,6,6,7,21
+PlantWild-Fruit,one,7127,PCoreSet-CB +D,3,6,7,8,21
+PlantWild-Fruit,one,7127,PCB-Conf +D,5,7,8,8,21
+PlantWild-Fruit,one,7127,Active search +D,4,7,8,10,21
+PlantWild-Fruit,one,7127,PF-MA +D,1,3,7,11,21
+PlantWild-Fruit,one,7128,PCoreSet +D,4,8,10,13,21
+PlantWild-Fruit,one,7128,PCoreSet-CB +D,5,8,10,14,21
+PlantWild-Fruit,one,7128,PCB-Conf +D,4,7,11,13,21
+PlantWild-Fruit,one,7128,Active search +D,3,8,10,12,21
+PlantWild-Fruit,one,7128,PF-MA +D,1,1,4,9,21
+PlantWild-Fruit,one,7129,PCoreSet +D,7,10,11,11,21
+PlantWild-Fruit,one,7129,PCoreSet-CB +D,2,4,7,9,21
+PlantWild-Fruit,one,7129,PCB-Conf +D,4,8,12,12,21
+PlantWild-Fruit,one,7129,Active search +D,5,8,10,11,21
+PlantWild-Fruit,one,7129,PF-MA +D,1,2,2,3,21
+PlantWild-Fruit,one,7130,PCoreSet +D,3,6,10,11,21
+PlantWild-Fruit,one,7130,PCoreSet-CB +D,2,6,9,10,21
+PlantWild-Fruit,one,7130,PCB-Conf +D,3,7,10,10,21
+PlantWild-Fruit,one,7130,Active search +D,6,7,9,9,21
+PlantWild-Fruit,one,7130,PF-MA +D,0,2,7,9,21
+PlantWild-Fruit,one,7131,PCoreSet +D,6,9,11,14,22
+PlantWild-Fruit,one,7131,PCoreSet-CB +D,2,6,10,12,22
+PlantWild-Fruit,one,7131,PCB-Conf +D,5,8,12,12,22
+PlantWild-Fruit,one,7131,Active search +D,3,7,10,11,22
+PlantWild-Fruit,one,7131,PF-MA +D,1,2,5,9,22
+PlantWild-Fruit,one,7132,PCoreSet +D,4,7,9,11,20
+PlantWild-Fruit,one,7132,PCoreSet-CB +D,3,7,11,12,20
+PlantWild-Fruit,one,7132,PCB-Conf +D,5,10,11,12,20
+PlantWild-Fruit,one,7132,Active search +D,4,8,12,14,20
+PlantWild-Fruit,one,7132,PF-MA +D,1,4,9,12,20
+PlantWild-Fruit,one,7133,PCoreSet +D,5,8,8,11,22
+PlantWild-Fruit,one,7133,PCoreSet-CB +D,4,5,6,8,22
+PlantWild-Fruit,one,7133,PCB-Conf +D,4,6,6,7,22
+PlantWild-Fruit,one,7133,Active search +D,4,8,8,10,22
+PlantWild-Fruit,one,7133,PF-MA +D,0,3,7,11,22
+PlantWild-Fruit,one,7134,PCoreSet +D,5,7,9,12,21
+PlantWild-Fruit,one,7134,PCoreSet-CB +D,4,6,10,13,21
+PlantWild-Fruit,one,7134,PCB-Conf +D,3,8,12,13,21
+PlantWild-Fruit,one,7134,Active search +D,2,7,10,14,21
+PlantWild-Fruit,one,7134,PF-MA +D,0,0,0,2,21
+PlantWild-Fruit,one,7135,PCoreSet +D,4,6,7,11,21
+PlantWild-Fruit,one,7135,PCoreSet-CB +D,2,3,5,8,21
+PlantWild-Fruit,one,7135,PCB-Conf +D,3,8,10,10,21
+PlantWild-Fruit,one,7135,Active search +D,5,9,12,12,21
+PlantWild-Fruit,one,7135,PF-MA +D,2,3,4,6,21
+PlantWild-Fruit,one,7136,PCoreSet +D,4,8,10,11,21
+PlantWild-Fruit,one,7136,PCoreSet-CB +D,3,5,9,11,21
+PlantWild-Fruit,one,7136,PCB-Conf +D,5,8,10,12,21
+PlantWild-Fruit,one,7136,Active search +D,4,8,10,12,21
+PlantWild-Fruit,one,7136,PF-MA +D,1,3,6,12,21
+PlantWild-Fruit,one,7137,PCoreSet +D,5,6,8,8,20
+PlantWild-Fruit,one,7137,PCoreSet-CB +D,4,7,9,10,20
+PlantWild-Fruit,one,7137,PCB-Conf +D,2,5,10,10,20
+PlantWild-Fruit,one,7137,Active search +D,4,6,8,11,20
+PlantWild-Fruit,one,7137,PF-MA +D,3,9,9,12,20
+PlantWild-Fruit,one,7138,PCoreSet +D,6,8,9,9,20
+PlantWild-Fruit,one,7138,PCoreSet-CB +D,3,8,10,10,20
+PlantWild-Fruit,one,7138,PCB-Conf +D,6,10,11,11,20
+PlantWild-Fruit,one,7138,Active search +D,6,12,14,14,20
+PlantWild-Fruit,one,7138,PF-MA +D,1,2,3,8,20
+PlantWild-Fruit,one,7139,PCoreSet +D,6,7,8,10,21
+PlantWild-Fruit,one,7139,PCoreSet-CB +D,3,6,8,10,21
+PlantWild-Fruit,one,7139,PCB-Conf +D,3,6,9,9,21
+PlantWild-Fruit,one,7139,Active search +D,5,9,10,10,21
+PlantWild-Fruit,one,7139,PF-MA +D,0,1,4,9,21
+PlantWild-Field,absent,7200,PCoreSet +D,3,3,4,5,18
+PlantWild-Field,absent,7200,PCoreSet-CB +D,1,1,2,5,18
+PlantWild-Field,absent,7200,PCB-Conf +D,1,3,5,7,18
+PlantWild-Field,absent,7200,Active search +D,3,7,7,7,18
+PlantWild-Field,absent,7200,PF-MA +D,2,5,6,6,18
+PlantWild-Field,absent,7201,PCoreSet +D,2,3,3,5,19
+PlantWild-Field,absent,7201,PCoreSet-CB +D,3,4,5,6,19
+PlantWild-Field,absent,7201,PCB-Conf +D,3,6,6,6,19
+PlantWild-Field,absent,7201,Active search +D,1,3,4,4,19
+PlantWild-Field,absent,7201,PF-MA +D,0,1,4,5,19
+PlantWild-Field,absent,7202,PCoreSet +D,2,6,7,8,19
+PlantWild-Field,absent,7202,PCoreSet-CB +D,4,5,6,10,19
+PlantWild-Field,absent,7202,PCB-Conf +D,4,5,5,5,19
+PlantWild-Field,absent,7202,Active search +D,2,5,9,10,19
+PlantWild-Field,absent,7202,PF-MA +D,3,3,5,7,19
+PlantWild-Field,absent,7203,PCoreSet +D,5,8,9,12,19
+PlantWild-Field,absent,7203,PCoreSet-CB +D,3,7,8,11,19
+PlantWild-Field,absent,7203,PCB-Conf +D,2,4,9,12,19
+PlantWild-Field,absent,7203,Active search +D,4,7,8,9,19
+PlantWild-Field,absent,7203,PF-MA +D,2,4,8,9,19
+PlantWild-Field,absent,7204,PCoreSet +D,4,5,7,8,19
+PlantWild-Field,absent,7204,PCoreSet-CB +D,1,4,4,4,19
+PlantWild-Field,absent,7204,PCB-Conf +D,1,5,7,9,19
+PlantWild-Field,absent,7204,Active search +D,3,7,8,9,19
+PlantWild-Field,absent,7204,PF-MA +D,0,1,3,5,19
+PlantWild-Field,absent,7205,PCoreSet +D,3,3,4,4,19
+PlantWild-Field,absent,7205,PCoreSet-CB +D,3,3,4,5,19
+PlantWild-Field,absent,7205,PCB-Conf +D,4,6,8,9,19
+PlantWild-Field,absent,7205,Active search +D,2,4,6,6,19
+PlantWild-Field,absent,7205,PF-MA +D,1,3,5,7,19
+PlantWild-Field,absent,7206,PCoreSet +D,4,7,8,8,19
+PlantWild-Field,absent,7206,PCoreSet-CB +D,4,5,6,9,19
+PlantWild-Field,absent,7206,PCB-Conf +D,2,5,8,9,19
+PlantWild-Field,absent,7206,Active search +D,2,2,3,6,19
+PlantWild-Field,absent,7206,PF-MA +D,0,0,1,2,19
+PlantWild-Field,absent,7207,PCoreSet +D,2,5,8,8,19
+PlantWild-Field,absent,7207,PCoreSet-CB +D,0,3,5,7,19
+PlantWild-Field,absent,7207,PCB-Conf +D,3,4,6,7,19
+PlantWild-Field,absent,7207,Active search +D,3,5,8,8,19
+PlantWild-Field,absent,7207,PF-MA +D,2,6,9,10,19
+PlantWild-Field,absent,7208,PCoreSet +D,3,4,6,8,19
+PlantWild-Field,absent,7208,PCoreSet-CB +D,2,2,3,3,19
+PlantWild-Field,absent,7208,PCB-Conf +D,3,4,5,6,19
+PlantWild-Field,absent,7208,Active search +D,2,2,5,6,19
+PlantWild-Field,absent,7208,PF-MA +D,1,4,4,6,19
+PlantWild-Field,absent,7209,PCoreSet +D,3,6,10,11,19
+PlantWild-Field,absent,7209,PCoreSet-CB +D,1,2,5,7,19
+PlantWild-Field,absent,7209,PCB-Conf +D,3,7,7,9,19
+PlantWild-Field,absent,7209,Active search +D,2,5,9,10,19
+PlantWild-Field,absent,7209,PF-MA +D,1,1,2,4,19
+PlantWild-Field,absent,7210,PCoreSet +D,1,6,6,6,19
+PlantWild-Field,absent,7210,PCoreSet-CB +D,3,4,6,6,19
+PlantWild-Field,absent,7210,PCB-Conf +D,2,4,6,7,19
+PlantWild-Field,absent,7210,Active search +D,4,7,9,9,19
+PlantWild-Field,absent,7210,PF-MA +D,2,3,9,11,19
+PlantWild-Field,absent,7211,PCoreSet +D,3,5,5,7,19
+PlantWild-Field,absent,7211,PCoreSet-CB +D,2,4,8,8,19
+PlantWild-Field,absent,7211,PCB-Conf +D,3,7,9,9,19
+PlantWild-Field,absent,7211,Active search +D,2,5,6,9,19
+PlantWild-Field,absent,7211,PF-MA +D,0,2,7,7,19
+PlantWild-Field,absent,7212,PCoreSet +D,4,6,8,9,18
+PlantWild-Field,absent,7212,PCoreSet-CB +D,2,4,5,5,18
+PlantWild-Field,absent,7212,PCB-Conf +D,1,2,4,7,18
+PlantWild-Field,absent,7212,Active search +D,3,5,5,5,18
+PlantWild-Field,absent,7212,PF-MA +D,0,0,1,2,18
+PlantWild-Field,absent,7213,PCoreSet +D,4,5,6,6,19
+PlantWild-Field,absent,7213,PCoreSet-CB +D,1,5,6,6,19
+PlantWild-Field,absent,7213,PCB-Conf +D,2,3,5,5,19
+PlantWild-Field,absent,7213,Active search +D,4,5,6,9,19
+PlantWild-Field,absent,7213,PF-MA +D,2,2,2,4,19
+PlantWild-Field,absent,7214,PCoreSet +D,4,4,4,4,18
+PlantWild-Field,absent,7214,PCoreSet-CB +D,2,3,4,5,18
+PlantWild-Field,absent,7214,PCB-Conf +D,1,3,5,6,18
+PlantWild-Field,absent,7214,Active search +D,3,5,6,6,18
+PlantWild-Field,absent,7214,PF-MA +D,1,2,2,6,18
+PlantWild-Field,absent,7215,PCoreSet +D,4,4,5,6,19
+PlantWild-Field,absent,7215,PCoreSet-CB +D,1,2,3,4,19
+PlantWild-Field,absent,7215,PCB-Conf +D,2,3,3,7,19
+PlantWild-Field,absent,7215,Active search +D,4,7,7,7,19
+PlantWild-Field,absent,7215,PF-MA +D,1,2,4,6,19
+PlantWild-Field,absent,7216,PCoreSet +D,3,5,6,6,19
+PlantWild-Field,absent,7216,PCoreSet-CB +D,2,3,4,6,19
+PlantWild-Field,absent,7216,PCB-Conf +D,1,2,2,5,19
+PlantWild-Field,absent,7216,Active search +D,1,2,5,7,19
+PlantWild-Field,absent,7216,PF-MA +D,0,4,7,8,19
+PlantWild-Field,absent,7217,PCoreSet +D,3,4,6,8,19
+PlantWild-Field,absent,7217,PCoreSet-CB +D,1,3,4,5,19
+PlantWild-Field,absent,7217,PCB-Conf +D,1,2,4,5,19
+PlantWild-Field,absent,7217,Active search +D,2,4,5,5,19
+PlantWild-Field,absent,7217,PF-MA +D,0,1,3,5,19
+PlantWild-Field,absent,7218,PCoreSet +D,2,5,7,11,18
+PlantWild-Field,absent,7218,PCoreSet-CB +D,3,5,5,5,18
+PlantWild-Field,absent,7218,PCB-Conf +D,2,4,5,7,18
+PlantWild-Field,absent,7218,Active search +D,2,4,8,8,18
+PlantWild-Field,absent,7218,PF-MA +D,3,6,9,10,18
+PlantWild-Field,absent,7219,PCoreSet +D,3,4,5,6,19
+PlantWild-Field,absent,7219,PCoreSet-CB +D,1,3,4,5,19
+PlantWild-Field,absent,7219,PCB-Conf +D,1,3,4,5,19
+PlantWild-Field,absent,7219,Active search +D,4,5,6,7,19
+PlantWild-Field,absent,7219,PF-MA +D,1,1,4,6,19
+PlantWild-Field,absent,7220,PCoreSet +D,3,6,6,7,18
+PlantWild-Field,absent,7220,PCoreSet-CB +D,2,5,6,7,18
+PlantWild-Field,absent,7220,PCB-Conf +D,3,6,7,9,18
+PlantWild-Field,absent,7220,Active search +D,2,6,7,8,18
+PlantWild-Field,absent,7220,PF-MA +D,0,2,5,7,18
+PlantWild-Field,absent,7221,PCoreSet +D,1,4,5,5,19
+PlantWild-Field,absent,7221,PCoreSet-CB +D,0,2,2,5,19
+PlantWild-Field,absent,7221,PCB-Conf +D,1,5,7,8,19
+PlantWild-Field,absent,7221,Active search +D,3,5,7,9,19
+PlantWild-Field,absent,7221,PF-MA +D,3,7,8,9,19
+PlantWild-Field,absent,7222,PCoreSet +D,2,5,5,5,18
+PlantWild-Field,absent,7222,PCoreSet-CB +D,1,1,3,4,18
+PlantWild-Field,absent,7222,PCB-Conf +D,2,3,5,7,18
+PlantWild-Field,absent,7222,Active search +D,1,2,3,4,18
+PlantWild-Field,absent,7222,PF-MA +D,1,2,4,4,18
+PlantWild-Field,absent,7223,PCoreSet +D,3,5,7,8,19
+PlantWild-Field,absent,7223,PCoreSet-CB +D,3,4,5,6,19
+PlantWild-Field,absent,7223,PCB-Conf +D,1,4,5,6,19
+PlantWild-Field,absent,7223,Active search +D,2,5,5,7,19
+PlantWild-Field,absent,7223,PF-MA +D,2,2,3,5,19
+PlantWild-Field,absent,7224,PCoreSet +D,4,5,8,9,18
+PlantWild-Field,absent,7224,PCoreSet-CB +D,1,1,5,7,18
+PlantWild-Field,absent,7224,PCB-Conf +D,1,3,5,7,18
+PlantWild-Field,absent,7224,Active search +D,2,4,6,7,18
+PlantWild-Field,absent,7224,PF-MA +D,2,3,5,7,18
+PlantWild-Field,absent,7225,PCoreSet +D,2,4,5,6,19
+PlantWild-Field,absent,7225,PCoreSet-CB +D,1,2,5,7,19
+PlantWild-Field,absent,7225,PCB-Conf +D,1,2,4,4,19
+PlantWild-Field,absent,7225,Active search +D,0,3,5,8,19
+PlantWild-Field,absent,7225,PF-MA +D,1,5,6,9,19
+PlantWild-Field,absent,7226,PCoreSet +D,1,4,4,6,19
+PlantWild-Field,absent,7226,PCoreSet-CB +D,1,3,5,6,19
+PlantWild-Field,absent,7226,PCB-Conf +D,1,1,3,5,19
+PlantWild-Field,absent,7226,Active search +D,2,4,7,7,19
+PlantWild-Field,absent,7226,PF-MA +D,0,1,4,5,19
+PlantWild-Field,absent,7227,PCoreSet +D,5,7,8,10,19
+PlantWild-Field,absent,7227,PCoreSet-CB +D,3,5,6,7,19
+PlantWild-Field,absent,7227,PCB-Conf +D,3,5,8,8,19
+PlantWild-Field,absent,7227,Active search +D,3,4,6,7,19
+PlantWild-Field,absent,7227,PF-MA +D,2,3,5,7,19
+PlantWild-Field,absent,7228,PCoreSet +D,5,5,6,7,19
+PlantWild-Field,absent,7228,PCoreSet-CB +D,2,3,4,5,19
+PlantWild-Field,absent,7228,PCB-Conf +D,2,4,5,6,19
+PlantWild-Field,absent,7228,Active search +D,2,3,6,7,19
+PlantWild-Field,absent,7228,PF-MA +D,0,0,2,4,19
+PlantWild-Field,absent,7229,PCoreSet +D,2,4,4,5,19
+PlantWild-Field,absent,7229,PCoreSet-CB +D,1,3,4,4,19
+PlantWild-Field,absent,7229,PCB-Conf +D,3,4,4,6,19
+PlantWild-Field,absent,7229,Active search +D,2,3,5,7,19
+PlantWild-Field,absent,7229,PF-MA +D,2,3,4,5,19
+PlantWild-Field,absent,7230,PCoreSet +D,1,3,5,6,18
+PlantWild-Field,absent,7230,PCoreSet-CB +D,2,4,4,5,18
+PlantWild-Field,absent,7230,PCB-Conf +D,1,2,3,5,18
+PlantWild-Field,absent,7230,Active search +D,3,4,6,7,18
+PlantWild-Field,absent,7230,PF-MA +D,1,3,3,5,18
+PlantWild-Field,absent,7231,PCoreSet +D,2,6,6,7,19
+PlantWild-Field,absent,7231,PCoreSet-CB +D,3,4,5,8,19
+PlantWild-Field,absent,7231,PCB-Conf +D,0,5,7,8,19
+PlantWild-Field,absent,7231,Active search +D,2,4,6,8,19
+PlantWild-Field,absent,7231,PF-MA +D,2,4,7,8,19
+PlantWild-Field,absent,7232,PCoreSet +D,2,4,5,7,19
+PlantWild-Field,absent,7232,PCoreSet-CB +D,2,4,6,6,19
+PlantWild-Field,absent,7232,PCB-Conf +D,3,4,5,6,19
+PlantWild-Field,absent,7232,Active search +D,1,4,5,6,19
+PlantWild-Field,absent,7232,PF-MA +D,0,3,5,6,19
+PlantWild-Field,absent,7233,PCoreSet +D,3,3,3,4,19
+PlantWild-Field,absent,7233,PCoreSet-CB +D,2,4,6,6,19
+PlantWild-Field,absent,7233,PCB-Conf +D,0,4,5,7,19
+PlantWild-Field,absent,7233,Active search +D,3,7,10,11,19
+PlantWild-Field,absent,7233,PF-MA +D,0,2,7,11,19
+PlantWild-Field,absent,7234,PCoreSet +D,2,3,3,4,18
+PlantWild-Field,absent,7234,PCoreSet-CB +D,2,2,3,4,18
+PlantWild-Field,absent,7234,PCB-Conf +D,4,5,6,6,18
+PlantWild-Field,absent,7234,Active search +D,1,5,5,6,18
+PlantWild-Field,absent,7234,PF-MA +D,0,0,2,4,18
+PlantWild-Field,absent,7235,PCoreSet +D,4,5,6,6,18
+PlantWild-Field,absent,7235,PCoreSet-CB +D,0,3,3,5,18
+PlantWild-Field,absent,7235,PCB-Conf +D,3,4,5,8,18
+PlantWild-Field,absent,7235,Active search +D,4,6,8,9,18
+PlantWild-Field,absent,7235,PF-MA +D,0,0,3,5,18
+PlantWild-Field,absent,7236,PCoreSet +D,2,3,3,3,19
+PlantWild-Field,absent,7236,PCoreSet-CB +D,3,4,5,5,19
+PlantWild-Field,absent,7236,PCB-Conf +D,1,3,3,5,19
+PlantWild-Field,absent,7236,Active search +D,2,2,5,6,19
+PlantWild-Field,absent,7236,PF-MA +D,2,3,4,6,19
+PlantWild-Field,absent,7237,PCoreSet +D,4,5,5,6,19
+PlantWild-Field,absent,7237,PCoreSet-CB +D,3,4,6,7,19
+PlantWild-Field,absent,7237,PCB-Conf +D,4,6,8,8,19
+PlantWild-Field,absent,7237,Active search +D,4,4,5,6,19
+PlantWild-Field,absent,7237,PF-MA +D,1,4,6,7,19
+PlantWild-Field,absent,7238,PCoreSet +D,4,5,6,7,18
+PlantWild-Field,absent,7238,PCoreSet-CB +D,1,2,5,6,18
+PlantWild-Field,absent,7238,PCB-Conf +D,2,4,6,7,18
+PlantWild-Field,absent,7238,Active search +D,3,6,8,8,18
+PlantWild-Field,absent,7238,PF-MA +D,0,1,4,7,18
+PlantWild-Field,absent,7239,PCoreSet +D,3,4,5,6,19
+PlantWild-Field,absent,7239,PCoreSet-CB +D,2,3,5,7,19
+PlantWild-Field,absent,7239,PCB-Conf +D,1,3,6,7,19
+PlantWild-Field,absent,7239,Active search +D,2,4,6,7,19
+PlantWild-Field,absent,7239,PF-MA +D,3,5,6,7,19
+PlantWild-Field,four,7200,PCoreSet +D,3,6,9,10,36
+PlantWild-Field,four,7200,PCoreSet-CB +D,4,7,10,12,36
+PlantWild-Field,four,7200,PCB-Conf +D,5,8,13,17,36
+PlantWild-Field,four,7200,Active search +D,6,10,13,17,36
+PlantWild-Field,four,7200,PF-MA +D,3,7,12,14,36
+PlantWild-Field,four,7201,PCoreSet +D,5,6,8,11,38
+PlantWild-Field,four,7201,PCoreSet-CB +D,5,7,11,15,38
+PlantWild-Field,four,7201,PCB-Conf +D,4,8,12,15,38
+PlantWild-Field,four,7201,Active search +D,2,5,9,12,38
+PlantWild-Field,four,7201,PF-MA +D,4,7,13,15,38
+PlantWild-Field,four,7202,PCoreSet +D,4,7,8,10,38
+PlantWild-Field,four,7202,PCoreSet-CB +D,2,7,7,10,38
+PlantWild-Field,four,7202,PCB-Conf +D,3,7,11,14,38
+PlantWild-Field,four,7202,Active search +D,3,7,10,14,38
+PlantWild-Field,four,7202,PF-MA +D,4,6,9,13,38
+PlantWild-Field,four,7203,PCoreSet +D,7,8,11,15,38
+PlantWild-Field,four,7203,PCoreSet-CB +D,4,8,10,13,38
+PlantWild-Field,four,7203,PCB-Conf +D,6,11,14,19,38
+PlantWild-Field,four,7203,Active search +D,5,8,12,16,38
+PlantWild-Field,four,7203,PF-MA +D,6,8,14,17,38
+PlantWild-Field,four,7204,PCoreSet +D,7,12,14,15,38
+PlantWild-Field,four,7204,PCoreSet-CB +D,5,8,11,11,38
+PlantWild-Field,four,7204,PCB-Conf +D,5,10,13,18,38
+PlantWild-Field,four,7204,Active search +D,2,7,11,15,38
+PlantWild-Field,four,7204,PF-MA +D,1,4,6,10,38
+PlantWild-Field,four,7205,PCoreSet +D,5,7,9,11,37
+PlantWild-Field,four,7205,PCoreSet-CB +D,5,6,8,10,37
+PlantWild-Field,four,7205,PCB-Conf +D,4,8,15,18,37
+PlantWild-Field,four,7205,Active search +D,2,7,11,13,37
+PlantWild-Field,four,7205,PF-MA +D,2,5,9,12,37
+PlantWild-Field,four,7206,PCoreSet +D,4,9,11,14,37
+PlantWild-Field,four,7206,PCoreSet-CB +D,5,6,8,12,37
+PlantWild-Field,four,7206,PCB-Conf +D,6,11,16,18,37
+PlantWild-Field,four,7206,Active search +D,3,8,13,16,37
+PlantWild-Field,four,7206,PF-MA +D,4,6,8,10,37
+PlantWild-Field,four,7207,PCoreSet +D,5,8,10,16,37
+PlantWild-Field,four,7207,PCoreSet-CB +D,4,7,10,12,37
+PlantWild-Field,four,7207,PCB-Conf +D,5,7,11,15,37
+PlantWild-Field,four,7207,Active search +D,4,8,13,16,37
+PlantWild-Field,four,7207,PF-MA +D,4,6,10,16,37
+PlantWild-Field,four,7208,PCoreSet +D,4,7,10,12,37
+PlantWild-Field,four,7208,PCoreSet-CB +D,5,10,11,11,37
+PlantWild-Field,four,7208,PCB-Conf +D,5,11,14,18,37
+PlantWild-Field,four,7208,Active search +D,3,6,10,14,37
+PlantWild-Field,four,7208,PF-MA +D,2,4,6,10,37
+PlantWild-Field,four,7209,PCoreSet +D,3,8,12,13,38
+PlantWild-Field,four,7209,PCoreSet-CB +D,2,5,8,9,38
+PlantWild-Field,four,7209,PCB-Conf +D,4,5,11,14,38
+PlantWild-Field,four,7209,Active search +D,3,7,11,14,38
+PlantWild-Field,four,7209,PF-MA +D,2,5,9,13,38
+PlantWild-Field,four,7210,PCoreSet +D,4,7,11,13,38
+PlantWild-Field,four,7210,PCoreSet-CB +D,5,7,10,13,38
+PlantWild-Field,four,7210,PCB-Conf +D,5,11,13,17,38
+PlantWild-Field,four,7210,Active search +D,4,9,12,14,38
+PlantWild-Field,four,7210,PF-MA +D,3,7,14,17,38
+PlantWild-Field,four,7211,PCoreSet +D,7,9,13,18,37
+PlantWild-Field,four,7211,PCoreSet-CB +D,4,8,10,13,37
+PlantWild-Field,four,7211,PCB-Conf +D,3,8,14,20,37
+PlantWild-Field,four,7211,Active search +D,3,7,12,16,37
+PlantWild-Field,four,7211,PF-MA +D,2,5,12,17,37
+PlantWild-Field,four,7212,PCoreSet +D,6,10,13,15,36
+PlantWild-Field,four,7212,PCoreSet-CB +D,5,6,8,11,36
+PlantWild-Field,four,7212,PCB-Conf +D,3,5,9,13,36
+PlantWild-Field,four,7212,Active search +D,5,10,12,13,36
+PlantWild-Field,four,7212,PF-MA +D,2,5,9,13,36
+PlantWild-Field,four,7213,PCoreSet +D,6,10,13,15,38
+PlantWild-Field,four,7213,PCoreSet-CB +D,4,8,10,15,38
+PlantWild-Field,four,7213,PCB-Conf +D,4,9,11,15,38
+PlantWild-Field,four,7213,Active search +D,4,8,13,16,38
+PlantWild-Field,four,7213,PF-MA +D,4,5,9,14,38
+PlantWild-Field,four,7214,PCoreSet +D,5,9,10,12,36
+PlantWild-Field,four,7214,PCoreSet-CB +D,4,6,11,13,36
+PlantWild-Field,four,7214,PCB-Conf +D,5,10,14,19,36
+PlantWild-Field,four,7214,Active search +D,5,9,12,16,36
+PlantWild-Field,four,7214,PF-MA +D,3,6,10,13,36
+PlantWild-Field,four,7215,PCoreSet +D,7,10,11,13,37
+PlantWild-Field,four,7215,PCoreSet-CB +D,2,7,9,11,37
+PlantWild-Field,four,7215,PCB-Conf +D,4,6,9,11,37
+PlantWild-Field,four,7215,Active search +D,4,10,15,17,37
+PlantWild-Field,four,7215,PF-MA +D,3,6,10,15,37
+PlantWild-Field,four,7216,PCoreSet +D,4,8,11,13,37
+PlantWild-Field,four,7216,PCoreSet-CB +D,6,7,10,14,37
+PlantWild-Field,four,7216,PCB-Conf +D,4,9,11,14,37
+PlantWild-Field,four,7216,Active search +D,4,8,10,14,37
+PlantWild-Field,four,7216,PF-MA +D,3,8,12,15,37
+PlantWild-Field,four,7217,PCoreSet +D,7,11,13,15,37
+PlantWild-Field,four,7217,PCoreSet-CB +D,5,6,7,12,37
+PlantWild-Field,four,7217,PCB-Conf +D,3,8,12,17,37
+PlantWild-Field,four,7217,Active search +D,4,9,11,14,37
+PlantWild-Field,four,7217,PF-MA +D,4,9,14,17,37
+PlantWild-Field,four,7218,PCoreSet +D,5,9,12,15,36
+PlantWild-Field,four,7218,PCoreSet-CB +D,4,5,9,12,36
+PlantWild-Field,four,7218,PCB-Conf +D,2,7,12,15,36
+PlantWild-Field,four,7218,Active search +D,3,7,10,14,36
+PlantWild-Field,four,7218,PF-MA +D,3,7,14,17,36
+PlantWild-Field,four,7219,PCoreSet +D,5,8,11,12,37
+PlantWild-Field,four,7219,PCoreSet-CB +D,3,7,9,11,37
+PlantWild-Field,four,7219,PCB-Conf +D,3,7,10,14,37
+PlantWild-Field,four,7219,Active search +D,4,9,13,16,37
+PlantWild-Field,four,7219,PF-MA +D,4,9,11,17,37
+PlantWild-Field,four,7220,PCoreSet +D,6,9,11,12,36
+PlantWild-Field,four,7220,PCoreSet-CB +D,4,6,9,12,36
+PlantWild-Field,four,7220,PCB-Conf +D,4,10,14,15,36
+PlantWild-Field,four,7220,Active search +D,4,7,12,14,36
+PlantWild-Field,four,7220,PF-MA +D,1,5,7,14,36
+PlantWild-Field,four,7221,PCoreSet +D,6,8,12,15,37
+PlantWild-Field,four,7221,PCoreSet-CB +D,5,7,7,9,37
+PlantWild-Field,four,7221,PCB-Conf +D,6,10,12,18,37
+PlantWild-Field,four,7221,Active search +D,5,10,15,16,37
+PlantWild-Field,four,7221,PF-MA +D,3,8,13,17,37
+PlantWild-Field,four,7222,PCoreSet +D,5,8,10,12,36
+PlantWild-Field,four,7222,PCoreSet-CB +D,3,5,9,10,36
+PlantWild-Field,four,7222,PCB-Conf +D,5,9,12,17,36
+PlantWild-Field,four,7222,Active search +D,4,8,11,14,36
+PlantWild-Field,four,7222,PF-MA +D,2,7,11,15,36
+PlantWild-Field,four,7223,PCoreSet +D,6,9,11,14,37
+PlantWild-Field,four,7223,PCoreSet-CB +D,5,7,8,12,37
+PlantWild-Field,four,7223,PCB-Conf +D,5,9,14,19,37
+PlantWild-Field,four,7223,Active search +D,4,7,10,13,37
+PlantWild-Field,four,7223,PF-MA +D,5,8,13,15,37
+PlantWild-Field,four,7224,PCoreSet +D,6,8,10,13,36
+PlantWild-Field,four,7224,PCoreSet-CB +D,4,6,7,9,36
+PlantWild-Field,four,7224,PCB-Conf +D,3,7,9,11,36
+PlantWild-Field,four,7224,Active search +D,4,9,14,15,36
+PlantWild-Field,four,7224,PF-MA +D,3,5,9,14,36
+PlantWild-Field,four,7225,PCoreSet +D,5,7,10,14,37
+PlantWild-Field,four,7225,PCoreSet-CB +D,5,7,10,12,37
+PlantWild-Field,four,7225,PCB-Conf +D,6,9,11,16,37
+PlantWild-Field,four,7225,Active search +D,3,5,10,14,37
+PlantWild-Field,four,7225,PF-MA +D,4,8,14,17,37
+PlantWild-Field,four,7226,PCoreSet +D,6,10,11,13,37
+PlantWild-Field,four,7226,PCoreSet-CB +D,2,6,9,13,37
+PlantWild-Field,four,7226,PCB-Conf +D,2,6,9,11,37
+PlantWild-Field,four,7226,Active search +D,3,5,9,11,37
+PlantWild-Field,four,7226,PF-MA +D,2,5,8,12,37
+PlantWild-Field,four,7227,PCoreSet +D,7,10,15,18,37
+PlantWild-Field,four,7227,PCoreSet-CB +D,5,8,12,13,37
+PlantWild-Field,four,7227,PCB-Conf +D,4,8,12,17,37
+PlantWild-Field,four,7227,Active search +D,3,8,12,15,37
+PlantWild-Field,four,7227,PF-MA +D,4,9,12,15,37
+PlantWild-Field,four,7228,PCoreSet +D,7,9,12,14,38
+PlantWild-Field,four,7228,PCoreSet-CB +D,4,6,7,11,38
+PlantWild-Field,four,7228,PCB-Conf +D,5,7,13,16,38
+PlantWild-Field,four,7228,Active search +D,4,8,12,14,38
+PlantWild-Field,four,7228,PF-MA +D,3,7,10,13,38
+PlantWild-Field,four,7229,PCoreSet +D,5,6,10,12,37
+PlantWild-Field,four,7229,PCoreSet-CB +D,3,5,7,9,37
+PlantWild-Field,four,7229,PCB-Conf +D,2,4,8,12,37
+PlantWild-Field,four,7229,Active search +D,3,8,10,14,37
+PlantWild-Field,four,7229,PF-MA +D,2,4,6,9,37
+PlantWild-Field,four,7230,PCoreSet +D,3,7,12,13,36
+PlantWild-Field,four,7230,PCoreSet-CB +D,4,6,8,9,36
+PlantWild-Field,four,7230,PCB-Conf +D,1,5,9,12,36
+PlantWild-Field,four,7230,Active search +D,2,6,10,15,36
+PlantWild-Field,four,7230,PF-MA +D,2,5,7,12,36
+PlantWild-Field,four,7231,PCoreSet +D,5,8,12,16,37
+PlantWild-Field,four,7231,PCoreSet-CB +D,5,7,12,15,37
+PlantWild-Field,four,7231,PCB-Conf +D,5,9,13,19,37
+PlantWild-Field,four,7231,Active search +D,3,7,10,14,37
+PlantWild-Field,four,7231,PF-MA +D,2,7,12,16,37
+PlantWild-Field,four,7232,PCoreSet +D,4,6,9,14,38
+PlantWild-Field,four,7232,PCoreSet-CB +D,4,7,11,14,38
+PlantWild-Field,four,7232,PCB-Conf +D,2,6,12,14,38
+PlantWild-Field,four,7232,Active search +D,3,8,13,16,38
+PlantWild-Field,four,7232,PF-MA +D,2,5,12,17,38
+PlantWild-Field,four,7233,PCoreSet +D,4,6,8,12,37
+PlantWild-Field,four,7233,PCoreSet-CB +D,3,7,10,13,37
+PlantWild-Field,four,7233,PCB-Conf +D,3,7,10,13,37
+PlantWild-Field,four,7233,Active search +D,3,9,12,15,37
+PlantWild-Field,four,7233,PF-MA +D,4,9,13,14,37
+PlantWild-Field,four,7234,PCoreSet +D,7,8,8,13,36
+PlantWild-Field,four,7234,PCoreSet-CB +D,3,6,8,11,36
+PlantWild-Field,four,7234,PCB-Conf +D,4,8,11,13,36
+PlantWild-Field,four,7234,Active search +D,4,8,13,16,36
+PlantWild-Field,four,7234,PF-MA +D,0,1,5,9,36
+PlantWild-Field,four,7235,PCoreSet +D,6,7,10,11,36
+PlantWild-Field,four,7235,PCoreSet-CB +D,2,4,7,10,36
+PlantWild-Field,four,7235,PCB-Conf +D,3,7,11,15,36
+PlantWild-Field,four,7235,Active search +D,3,7,10,14,36
+PlantWild-Field,four,7235,PF-MA +D,3,5,11,15,36
+PlantWild-Field,four,7236,PCoreSet +D,5,9,10,11,37
+PlantWild-Field,four,7236,PCoreSet-CB +D,3,5,8,11,37
+PlantWild-Field,four,7236,PCB-Conf +D,2,6,7,11,37
+PlantWild-Field,four,7236,Active search +D,3,5,10,15,37
+PlantWild-Field,four,7236,PF-MA +D,3,8,10,14,37
+PlantWild-Field,four,7237,PCoreSet +D,7,10,14,14,37
+PlantWild-Field,four,7237,PCoreSet-CB +D,3,9,10,14,37
+PlantWild-Field,four,7237,PCB-Conf +D,6,11,14,17,37
+PlantWild-Field,four,7237,Active search +D,4,10,14,17,37
+PlantWild-Field,four,7237,PF-MA +D,3,8,13,16,37
+PlantWild-Field,four,7238,PCoreSet +D,6,8,8,12,36
+PlantWild-Field,four,7238,PCoreSet-CB +D,2,5,7,12,36
+PlantWild-Field,four,7238,PCB-Conf +D,5,11,15,20,36
+PlantWild-Field,four,7238,Active search +D,4,8,11,14,36
+PlantWild-Field,four,7238,PF-MA +D,2,5,10,14,36
+PlantWild-Field,four,7239,PCoreSet +D,6,10,11,14,37
+PlantWild-Field,four,7239,PCoreSet-CB +D,5,7,12,13,37
+PlantWild-Field,four,7239,PCB-Conf +D,4,5,8,11,37
+PlantWild-Field,four,7239,Active search +D,2,6,9,12,37
+PlantWild-Field,four,7239,PF-MA +D,3,6,11,14,37
+PlantWild-Field,one,7200,PCoreSet +D,3,4,4,5,36
+PlantWild-Field,one,7200,PCoreSet-CB +D,1,3,5,6,36
+PlantWild-Field,one,7200,PCB-Conf +D,0,2,4,7,36
+PlantWild-Field,one,7200,Active search +D,4,7,9,9,36
+PlantWild-Field,one,7200,PF-MA +D,2,4,7,8,36
+PlantWild-Field,one,7201,PCoreSet +D,3,6,9,11,38
+PlantWild-Field,one,7201,PCoreSet-CB +D,5,7,7,8,38
+PlantWild-Field,one,7201,PCB-Conf +D,2,3,4,7,38
+PlantWild-Field,one,7201,Active search +D,2,2,5,6,38
+PlantWild-Field,one,7201,PF-MA +D,1,2,5,5,38
+PlantWild-Field,one,7202,PCoreSet +D,2,4,8,10,38
+PlantWild-Field,one,7202,PCoreSet-CB +D,4,5,7,11,38
+PlantWild-Field,one,7202,PCB-Conf +D,2,4,7,9,38
+PlantWild-Field,one,7202,Active search +D,3,7,10,12,38
+PlantWild-Field,one,7202,PF-MA +D,3,3,5,6,38
+PlantWild-Field,one,7203,PCoreSet +D,5,6,8,8,38
+PlantWild-Field,one,7203,PCoreSet-CB +D,3,6,9,10,38
+PlantWild-Field,one,7203,PCB-Conf +D,2,4,7,10,38
+PlantWild-Field,one,7203,Active search +D,4,7,8,8,38
+PlantWild-Field,one,7203,PF-MA +D,2,3,7,10,38
+PlantWild-Field,one,7204,PCoreSet +D,2,3,7,9,38
+PlantWild-Field,one,7204,PCoreSet-CB +D,2,4,8,8,38
+PlantWild-Field,one,7204,PCB-Conf +D,2,5,8,10,38
+PlantWild-Field,one,7204,Active search +D,2,6,9,11,38
+PlantWild-Field,one,7204,PF-MA +D,1,3,6,9,38
+PlantWild-Field,one,7205,PCoreSet +D,3,3,5,5,37
+PlantWild-Field,one,7205,PCoreSet-CB +D,2,3,5,5,37
+PlantWild-Field,one,7205,PCB-Conf +D,4,5,6,6,37
+PlantWild-Field,one,7205,Active search +D,1,2,5,6,37
+PlantWild-Field,one,7205,PF-MA +D,1,3,4,6,37
+PlantWild-Field,one,7206,PCoreSet +D,4,7,8,9,37
+PlantWild-Field,one,7206,PCoreSet-CB +D,3,6,7,8,37
+PlantWild-Field,one,7206,PCB-Conf +D,3,5,7,11,37
+PlantWild-Field,one,7206,Active search +D,5,7,9,10,37
+PlantWild-Field,one,7206,PF-MA +D,1,1,2,3,37
+PlantWild-Field,one,7207,PCoreSet +D,3,5,7,7,37
+PlantWild-Field,one,7207,PCoreSet-CB +D,1,1,4,7,37
+PlantWild-Field,one,7207,PCB-Conf +D,3,4,6,7,37
+PlantWild-Field,one,7207,Active search +D,3,6,8,8,37
+PlantWild-Field,one,7207,PF-MA +D,2,4,6,10,37
+PlantWild-Field,one,7208,PCoreSet +D,4,6,8,8,37
+PlantWild-Field,one,7208,PCoreSet-CB +D,1,2,4,8,37
+PlantWild-Field,one,7208,PCB-Conf +D,1,5,8,10,37
+PlantWild-Field,one,7208,Active search +D,3,4,7,8,37
+PlantWild-Field,one,7208,PF-MA +D,2,4,5,7,37
+PlantWild-Field,one,7209,PCoreSet +D,3,7,8,11,38
+PlantWild-Field,one,7209,PCoreSet-CB +D,2,5,5,7,38
+PlantWild-Field,one,7209,PCB-Conf +D,2,5,6,9,38
+PlantWild-Field,one,7209,Active search +D,3,3,6,9,38
+PlantWild-Field,one,7209,PF-MA +D,1,1,2,6,38
+PlantWild-Field,one,7210,PCoreSet +D,1,2,3,3,38
+PlantWild-Field,one,7210,PCoreSet-CB +D,3,4,5,7,38
+PlantWild-Field,one,7210,PCB-Conf +D,2,3,7,8,38
+PlantWild-Field,one,7210,Active search +D,3,4,7,9,38
+PlantWild-Field,one,7210,PF-MA +D,1,2,4,7,38
+PlantWild-Field,one,7211,PCoreSet +D,6,7,10,12,37
+PlantWild-Field,one,7211,PCoreSet-CB +D,4,7,8,10,37
+PlantWild-Field,one,7211,PCB-Conf +D,4,8,10,13,37
+PlantWild-Field,one,7211,Active search +D,5,8,11,13,37
+PlantWild-Field,one,7211,PF-MA +D,1,3,9,13,37
+PlantWild-Field,one,7212,PCoreSet +D,4,5,7,7,36
+PlantWild-Field,one,7212,PCoreSet-CB +D,4,5,7,8,36
+PlantWild-Field,one,7212,PCB-Conf +D,2,3,4,6,36
+PlantWild-Field,one,7212,Active search +D,3,4,4,6,36
+PlantWild-Field,one,7212,PF-MA +D,1,1,2,5,36
+PlantWild-Field,one,7213,PCoreSet +D,5,9,9,9,38
+PlantWild-Field,one,7213,PCoreSet-CB +D,3,6,7,7,38
+PlantWild-Field,one,7213,PCB-Conf +D,2,7,8,9,38
+PlantWild-Field,one,7213,Active search +D,5,7,8,9,38
+PlantWild-Field,one,7213,PF-MA +D,0,1,2,4,38
+PlantWild-Field,one,7214,PCoreSet +D,5,5,5,6,36
+PlantWild-Field,one,7214,PCoreSet-CB +D,4,5,8,9,36
+PlantWild-Field,one,7214,PCB-Conf +D,3,5,6,9,36
+PlantWild-Field,one,7214,Active search +D,4,6,9,9,36
+PlantWild-Field,one,7214,PF-MA +D,2,3,4,9,36
+PlantWild-Field,one,7215,PCoreSet +D,3,3,4,4,37
+PlantWild-Field,one,7215,PCoreSet-CB +D,2,5,7,9,37
+PlantWild-Field,one,7215,PCB-Conf +D,1,2,5,7,37
+PlantWild-Field,one,7215,Active search +D,1,4,6,9,37
+PlantWild-Field,one,7215,PF-MA +D,3,5,7,9,37
+PlantWild-Field,one,7216,PCoreSet +D,3,7,7,8,37
+PlantWild-Field,one,7216,PCoreSet-CB +D,2,3,7,7,37
+PlantWild-Field,one,7216,PCB-Conf +D,3,3,3,6,37
+PlantWild-Field,one,7216,Active search +D,1,4,7,11,37
+PlantWild-Field,one,7216,PF-MA +D,1,6,10,13,37
+PlantWild-Field,one,7217,PCoreSet +D,7,8,10,11,37
+PlantWild-Field,one,7217,PCoreSet-CB +D,2,3,7,9,37
+PlantWild-Field,one,7217,PCB-Conf +D,3,5,7,8,37
+PlantWild-Field,one,7217,Active search +D,5,6,9,9,37
+PlantWild-Field,one,7217,PF-MA +D,0,2,3,8,37
+PlantWild-Field,one,7218,PCoreSet +D,3,5,6,7,36
+PlantWild-Field,one,7218,PCoreSet-CB +D,3,3,4,6,36
+PlantWild-Field,one,7218,PCB-Conf +D,1,5,10,10,36
+PlantWild-Field,one,7218,Active search +D,3,5,9,11,36
+PlantWild-Field,one,7218,PF-MA +D,3,5,9,11,36
+PlantWild-Field,one,7219,PCoreSet +D,3,4,5,6,37
+PlantWild-Field,one,7219,PCoreSet-CB +D,3,5,7,8,37
+PlantWild-Field,one,7219,PCB-Conf +D,2,4,7,8,37
+PlantWild-Field,one,7219,Active search +D,4,5,8,9,37
+PlantWild-Field,one,7219,PF-MA +D,0,2,5,6,37
+PlantWild-Field,one,7220,PCoreSet +D,4,5,7,8,36
+PlantWild-Field,one,7220,PCoreSet-CB +D,4,6,8,9,36
+PlantWild-Field,one,7220,PCB-Conf +D,3,8,12,13,36
+PlantWild-Field,one,7220,Active search +D,3,8,10,11,36
+PlantWild-Field,one,7220,PF-MA +D,0,2,7,10,36
+PlantWild-Field,one,7221,PCoreSet +D,1,3,5,5,37
+PlantWild-Field,one,7221,PCoreSet-CB +D,1,2,4,6,37
+PlantWild-Field,one,7221,PCB-Conf +D,2,6,8,9,37
+PlantWild-Field,one,7221,Active search +D,3,7,9,10,37
+PlantWild-Field,one,7221,PF-MA +D,0,2,6,9,37
+PlantWild-Field,one,7222,PCoreSet +D,3,5,5,6,36
+PlantWild-Field,one,7222,PCoreSet-CB +D,1,1,3,5,36
+PlantWild-Field,one,7222,PCB-Conf +D,2,3,6,7,36
+PlantWild-Field,one,7222,Active search +D,3,4,6,7,36
+PlantWild-Field,one,7222,PF-MA +D,1,4,6,7,36
+PlantWild-Field,one,7223,PCoreSet +D,4,5,6,7,37
+PlantWild-Field,one,7223,PCoreSet-CB +D,3,6,7,9,37
+PlantWild-Field,one,7223,PCB-Conf +D,2,6,7,9,37
+PlantWild-Field,one,7223,Active search +D,3,6,8,9,37
+PlantWild-Field,one,7223,PF-MA +D,2,3,5,8,37
+PlantWild-Field,one,7224,PCoreSet +D,4,7,7,9,36
+PlantWild-Field,one,7224,PCoreSet-CB +D,1,6,8,9,36
+PlantWild-Field,one,7224,PCB-Conf +D,2,4,5,7,36
+PlantWild-Field,one,7224,Active search +D,3,7,9,11,36
+PlantWild-Field,one,7224,PF-MA +D,2,3,7,9,36
+PlantWild-Field,one,7225,PCoreSet +D,2,6,7,8,37
+PlantWild-Field,one,7225,PCoreSet-CB +D,1,4,6,8,37
+PlantWild-Field,one,7225,PCB-Conf +D,3,6,8,9,37
+PlantWild-Field,one,7225,Active search +D,1,4,6,10,37
+PlantWild-Field,one,7225,PF-MA +D,3,5,8,10,37
+PlantWild-Field,one,7226,PCoreSet +D,4,6,8,12,37
+PlantWild-Field,one,7226,PCoreSet-CB +D,2,6,10,12,37
+PlantWild-Field,one,7226,PCB-Conf +D,1,3,5,7,37
+PlantWild-Field,one,7226,Active search +D,2,4,8,11,37
+PlantWild-Field,one,7226,PF-MA +D,2,3,6,8,37
+PlantWild-Field,one,7227,PCoreSet +D,5,9,11,12,37
+PlantWild-Field,one,7227,PCoreSet-CB +D,4,7,9,11,37
+PlantWild-Field,one,7227,PCB-Conf +D,4,7,11,12,37
+PlantWild-Field,one,7227,Active search +D,4,8,10,12,37
+PlantWild-Field,one,7227,PF-MA +D,3,5,9,11,37
+PlantWild-Field,one,7228,PCoreSet +D,5,8,8,9,38
+PlantWild-Field,one,7228,PCoreSet-CB +D,4,5,6,7,38
+PlantWild-Field,one,7228,PCB-Conf +D,2,5,6,8,38
+PlantWild-Field,one,7228,Active search +D,2,4,6,7,38
+PlantWild-Field,one,7228,PF-MA +D,0,1,2,5,38
+PlantWild-Field,one,7229,PCoreSet +D,2,4,5,7,37
+PlantWild-Field,one,7229,PCoreSet-CB +D,3,4,4,6,37
+PlantWild-Field,one,7229,PCB-Conf +D,4,5,6,6,37
+PlantWild-Field,one,7229,Active search +D,3,4,5,8,37
+PlantWild-Field,one,7229,PF-MA +D,1,2,2,3,37
+PlantWild-Field,one,7230,PCoreSet +D,1,2,3,5,36
+PlantWild-Field,one,7230,PCoreSet-CB +D,1,5,6,7,36
+PlantWild-Field,one,7230,PCB-Conf +D,1,2,3,6,36
+PlantWild-Field,one,7230,Active search +D,2,4,7,9,36
+PlantWild-Field,one,7230,PF-MA +D,2,2,4,7,36
+PlantWild-Field,one,7231,PCoreSet +D,2,5,8,9,37
+PlantWild-Field,one,7231,PCoreSet-CB +D,3,5,7,11,37
+PlantWild-Field,one,7231,PCB-Conf +D,2,5,7,11,37
+PlantWild-Field,one,7231,Active search +D,2,5,9,11,37
+PlantWild-Field,one,7231,PF-MA +D,2,4,8,12,37
+PlantWild-Field,one,7232,PCoreSet +D,4,7,9,10,38
+PlantWild-Field,one,7232,PCoreSet-CB +D,3,5,8,8,38
+PlantWild-Field,one,7232,PCB-Conf +D,5,6,9,10,38
+PlantWild-Field,one,7232,Active search +D,2,7,11,12,38
+PlantWild-Field,one,7232,PF-MA +D,1,6,8,11,38
+PlantWild-Field,one,7233,PCoreSet +D,1,4,5,6,37
+PlantWild-Field,one,7233,PCoreSet-CB +D,1,2,4,5,37
+PlantWild-Field,one,7233,PCB-Conf +D,0,2,3,4,37
+PlantWild-Field,one,7233,Active search +D,3,7,10,11,37
+PlantWild-Field,one,7233,PF-MA +D,0,1,7,10,37
+PlantWild-Field,one,7234,PCoreSet +D,2,3,4,4,36
+PlantWild-Field,one,7234,PCoreSet-CB +D,2,4,4,5,36
+PlantWild-Field,one,7234,PCB-Conf +D,2,5,5,6,36
+PlantWild-Field,one,7234,Active search +D,3,5,6,8,36
+PlantWild-Field,one,7234,PF-MA +D,0,0,1,5,36
+PlantWild-Field,one,7235,PCoreSet +D,4,6,6,6,36
+PlantWild-Field,one,7235,PCoreSet-CB +D,2,3,5,7,36
+PlantWild-Field,one,7235,PCB-Conf +D,2,5,6,6,36
+PlantWild-Field,one,7235,Active search +D,4,7,8,10,36
+PlantWild-Field,one,7235,PF-MA +D,0,1,2,4,36
+PlantWild-Field,one,7236,PCoreSet +D,3,3,4,4,37
+PlantWild-Field,one,7236,PCoreSet-CB +D,1,5,6,7,37
+PlantWild-Field,one,7236,PCB-Conf +D,1,3,4,6,37
+PlantWild-Field,one,7236,Active search +D,2,2,5,7,37
+PlantWild-Field,one,7236,PF-MA +D,1,3,3,5,37
+PlantWild-Field,one,7237,PCoreSet +D,5,8,9,11,37
+PlantWild-Field,one,7237,PCoreSet-CB +D,3,7,8,9,37
+PlantWild-Field,one,7237,PCB-Conf +D,4,8,9,10,37
+PlantWild-Field,one,7237,Active search +D,5,7,9,13,37
+PlantWild-Field,one,7237,PF-MA +D,2,6,10,13,37
+PlantWild-Field,one,7238,PCoreSet +D,5,5,7,7,36
+PlantWild-Field,one,7238,PCoreSet-CB +D,3,4,6,8,36
+PlantWild-Field,one,7238,PCB-Conf +D,2,5,7,9,36
+PlantWild-Field,one,7238,Active search +D,1,4,5,7,36
+PlantWild-Field,one,7238,PF-MA +D,0,2,3,8,36
+PlantWild-Field,one,7239,PCoreSet +D,4,5,6,7,37
+PlantWild-Field,one,7239,PCoreSet-CB +D,3,6,8,10,37
+PlantWild-Field,one,7239,PCB-Conf +D,2,3,5,7,37
+PlantWild-Field,one,7239,Active search +D,3,4,4,6,37
+PlantWild-Field,one,7239,PF-MA +D,3,4,6,9,37

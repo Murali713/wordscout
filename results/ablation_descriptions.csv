@@ -1,0 +1,2881 @@
+photo_set,case,seed,rule,found_7,found_14,found_21,found_28,unseen_classes_in_pool
+PlantCity,four,5000,complete,6,11,12,16,29
+PlantCity,four,5000,without M3 (Q),6,9,10,14,29
+PlantCity,four,5001,complete,6,9,13,18,29
+PlantCity,four,5001,without M3 (Q),6,9,10,13,29
+PlantCity,four,5002,complete,6,12,14,15,30
+PlantCity,four,5002,without M3 (Q),5,9,12,17,30
+PlantCity,four,5003,complete,7,12,16,20,30
+PlantCity,four,5003,without M3 (Q),6,10,14,17,30
+PlantCity,four,5004,complete,6,13,16,19,30
+PlantCity,four,5004,without M3 (Q),7,12,16,17,30
+PlantCity,four,5005,complete,6,11,13,17,30
+PlantCity,four,5005,without M3 (Q),4,10,14,16,30
+PlantCity,four,5006,complete,5,9,14,16,30
+PlantCity,four,5006,without M3 (Q),4,8,12,15,30
+PlantCity,four,5007,complete,6,11,15,17,30
+PlantCity,four,5007,without M3 (Q),6,12,16,19,30
+PlantCity,four,5008,complete,6,9,13,16,29
+PlantCity,four,5008,without M3 (Q),5,9,12,14,29
+PlantCity,four,5009,complete,6,12,16,18,29
+PlantCity,four,5009,without M3 (Q),7,11,14,17,29
+PlantCity,four,5010,complete,5,9,14,18,29
+PlantCity,four,5010,without M3 (Q),4,10,14,18,29
+PlantCity,four,5011,complete,6,12,14,16,29
+PlantCity,four,5011,without M3 (Q),6,12,15,18,29
+PlantCity,four,5012,complete,6,8,12,13,30
+PlantCity,four,5012,without M3 (Q),6,9,11,14,30
+PlantCity,four,5013,complete,7,10,14,16,29
+PlantCity,four,5013,without M3 (Q),5,9,14,16,29
+PlantCity,four,5014,complete,6,12,17,19,29
+PlantCity,four,5014,without M3 (Q),6,10,13,18,29
+PlantCity,four,5015,complete,7,11,15,20,30
+PlantCity,four,5015,without M3 (Q),7,11,13,19,30
+PlantCity,four,5016,complete,7,12,13,14,29
+PlantCity,four,5016,without M3 (Q),7,12,14,17,29
+PlantCity,four,5017,complete,6,10,15,21,30
+PlantCity,four,5017,without M3 (Q),4,10,14,16,30
+PlantCity,four,5018,complete,7,11,15,18,30
+PlantCity,four,5018,without M3 (Q),6,11,15,18,30
+PlantCity,four,5019,complete,7,13,16,20,30
+PlantCity,four,5019,without M3 (Q),6,10,14,17,30
+PlantCity,four,5020,complete,6,11,16,20,30
+PlantCity,four,5020,without M3 (Q),5,9,14,16,30
+PlantCity,four,5021,complete,6,13,15,18,30
+PlantCity,four,5021,without M3 (Q),6,10,12,15,30
+PlantCity,four,5022,complete,7,12,17,23,29
+PlantCity,four,5022,without M3 (Q),6,11,15,18,29
+PlantCity,four,5023,complete,7,12,17,19,30
+PlantCity,four,5023,without M3 (Q),5,9,15,18,30
+PlantCity,four,5024,complete,7,13,15,17,29
+PlantCity,four,5024,without M3 (Q),5,8,13,17,29
+PlantCity,four,5025,complete,7,12,15,18,30
+PlantCity,four,5025,without M3 (Q),6,12,15,20,30
+PlantCity,four,5026,complete,6,13,17,21,29
+PlantCity,four,5026,without M3 (Q),4,8,13,17,29
+PlantCity,four,5027,complete,7,13,18,23,30
+PlantCity,four,5027,without M3 (Q),5,11,14,20,30
+PlantCity,four,5028,complete,6,11,13,15,30
+PlantCity,four,5028,without M3 (Q),6,12,14,19,30
+PlantCity,four,5029,complete,5,9,13,16,30
+PlantCity,four,5029,without M3 (Q),5,8,12,16,30
+PlantCity,four,5030,complete,4,8,11,13,30
+PlantCity,four,5030,without M3 (Q),4,9,13,16,30
+PlantCity,four,5031,complete,7,12,16,18,30
+PlantCity,four,5031,without M3 (Q),6,13,16,18,30
+PlantCity,four,5032,complete,7,13,17,20,29
+PlantCity,four,5032,without M3 (Q),7,11,14,17,29
+PlantCity,four,5033,complete,7,12,15,19,29
+PlantCity,four,5033,without M3 (Q),5,9,12,14,29
+PlantCity,four,5034,complete,7,12,17,19,30
+PlantCity,four,5034,without M3 (Q),7,10,14,19,30
+PlantCity,four,5035,complete,5,9,13,16,29
+PlantCity,four,5035,without M3 (Q),5,8,12,15,29
+PlantCity,four,5036,complete,6,11,14,18,30
+PlantCity,four,5036,without M3 (Q),5,9,11,13,30
+PlantCity,four,5037,complete,6,11,15,17,29
+PlantCity,four,5037,without M3 (Q),6,10,14,15,29
+PlantCity,four,5038,complete,6,11,14,17,29
+PlantCity,four,5038,without M3 (Q),5,10,12,15,29
+PlantCity,four,5039,complete,6,11,14,18,29
+PlantCity,four,5039,without M3 (Q),5,10,12,15,29
+PlantCity,one,5000,complete,6,8,10,10,29
+PlantCity,one,5000,without M3 (Q),4,5,7,9,29
+PlantCity,one,5001,complete,6,9,11,13,29
+PlantCity,one,5001,without M3 (Q),5,7,10,13,29
+PlantCity,one,5002,complete,5,8,10,12,30
+PlantCity,one,5002,without M3 (Q),5,7,9,11,30
+PlantCity,one,5003,complete,6,8,9,11,30
+PlantCity,one,5003,without M3 (Q),6,9,11,12,30
+PlantCity,one,5004,complete,5,7,10,12,30
+PlantCity,one,5004,without M3 (Q),7,11,11,14,30
+PlantCity,one,5005,complete,6,7,10,11,30
+PlantCity,one,5005,without M3 (Q),5,7,10,11,30
+PlantCity,one,5006,complete,4,7,11,12,30
+PlantCity,one,5006,without M3 (Q),6,7,10,10,30
+PlantCity,one,5007,complete,7,11,12,14,30
+PlantCity,one,5007,without M3 (Q),7,12,14,14,30
+PlantCity,one,5008,complete,6,8,10,14,29
+PlantCity,one,5008,without M3 (Q),6,8,9,12,29
+PlantCity,one,5009,complete,5,5,8,11,29
+PlantCity,one,5009,without M3 (Q),5,7,11,14,29
+PlantCity,one,5010,complete,3,8,11,12,29
+PlantCity,one,5010,without M3 (Q),3,6,7,8,29
+PlantCity,one,5011,complete,3,5,8,9,29
+PlantCity,one,5011,without M3 (Q),5,6,7,8,29
+PlantCity,one,5012,complete,5,7,11,13,30
+PlantCity,one,5012,without M3 (Q),4,8,10,12,30
+PlantCity,one,5013,complete,4,6,10,14,29
+PlantCity,one,5013,without M3 (Q),5,8,11,12,29
+PlantCity,one,5014,complete,3,9,14,15,29
+PlantCity,one,5014,without M3 (Q),4,7,11,13,29
+PlantCity,one,5015,complete,6,10,14,16,30
+PlantCity,one,5015,without M3 (Q),7,11,13,17,30
+PlantCity,one,5016,complete,5,7,8,10,29
+PlantCity,one,5016,without M3 (Q),6,9,11,12,29
+PlantCity,one,5017,complete,7,12,16,17,30
+PlantCity,one,5017,without M3 (Q),5,11,15,17,30
+PlantCity,one,5018,complete,5,11,14,14,30
+PlantCity,one,5018,without M3 (Q),6,11,11,13,30
+PlantCity,one,5019,complete,3,8,10,14,30
+PlantCity,one,5019,without M3 (Q),4,8,11,15,30
+PlantCity,one,5020,complete,5,9,13,13,30
+PlantCity,one,5020,without M3 (Q),4,7,11,11,30
+PlantCity,one,5021,complete,6,10,11,11,30
+PlantCity,one,5021,without M3 (Q),6,8,10,12,30
+PlantCity,one,5022,complete,7,9,14,15,29
+PlantCity,one,5022,without M3 (Q),6,13,15,17,29
+PlantCity,one,5023,complete,5,9,12,15,30
+PlantCity,one,5023,without M3 (Q),5,10,13,15,30
+PlantCity,one,5024,complete,5,6,10,13,29
+PlantCity,one,5024,without M3 (Q),6,10,14,16,29
+PlantCity,one,5025,complete,6,10,14,16,30
+PlantCity,one,5025,without M3 (Q),5,9,14,17,30
+PlantCity,one,5026,complete,5,10,14,15,29
+PlantCity,one,5026,without M3 (Q),5,8,11,13,29
+PlantCity,one,5027,complete,6,9,12,15,30
+PlantCity,one,5027,without M3 (Q),7,8,12,15,30
+PlantCity,one,5028,complete,5,8,10,13,30
+PlantCity,one,5028,without M3 (Q),5,9,10,12,30
+PlantCity,one,5029,complete,5,8,10,12,30
+PlantCity,one,5029,without M3 (Q),5,8,12,14,30
+PlantCity,one,5030,complete,5,8,10,12,30
+PlantCity,one,5030,without M3 (Q),5,9,12,14,30
+PlantCity,one,5031,complete,7,12,14,15,30
+PlantCity,one,5031,without M3 (Q),6,10,13,14,30
+PlantCity,one,5032,complete,5,8,8,9,29
+PlantCity,one,5032,without M3 (Q),4,7,10,11,29
+PlantCity,one,5033,complete,5,8,9,11,29
+PlantCity,one,5033,without M3 (Q),6,9,10,13,29
+PlantCity,one,5034,complete,5,9,12,13,30
+PlantCity,one,5034,without M3 (Q),6,11,13,16,30
+PlantCity,one,5035,complete,4,7,8,10,29
+PlantCity,one,5035,without M3 (Q),3,7,10,12,29
+PlantCity,one,5036,complete,6,8,11,13,30
+PlantCity,one,5036,without M3 (Q),3,8,11,13,30
+PlantCity,one,5037,complete,6,8,11,12,29
+PlantCity,one,5037,without M3 (Q),6,9,12,13,29
+PlantCity,one,5038,complete,6,8,11,11,29
+PlantCity,one,5038,without M3 (Q),5,8,9,10,29
+PlantCity,one,5039,complete,6,7,9,13,29
+PlantCity,one,5039,without M3 (Q),4,7,9,11,29
+PlantCity,absent,5000,complete,4,5,8,8,15
+PlantCity,absent,5000,without M3 (Q),3,3,6,7,15
+PlantCity,absent,5001,complete,5,7,8,9,15
+PlantCity,absent,5001,without M3 (Q),2,6,6,7,15
+PlantCity,absent,5002,complete,4,6,6,7,15
+PlantCity,absent,5002,without M3 (Q),4,5,6,8,15
+PlantCity,absent,5003,complete,5,8,9,10,15
+PlantCity,absent,5003,without M3 (Q),4,8,9,11,15
+PlantCity,absent,5004,complete,4,6,7,8,15
+PlantCity,absent,5004,without M3 (Q),4,6,7,9,15
+PlantCity,absent,5005,complete,3,5,8,8,15
+PlantCity,absent,5005,without M3 (Q),4,6,7,8,15
+PlantCity,absent,5006,complete,3,4,5,5,15
+PlantCity,absent,5006,without M3 (Q),3,4,5,7,15
+PlantCity,absent,5007,complete,5,9,10,11,15
+PlantCity,absent,5007,without M3 (Q),5,10,10,10,15
+PlantCity,absent,5008,complete,5,5,7,8,15
+PlantCity,absent,5008,without M3 (Q),4,6,7,8,15
+PlantCity,absent,5009,complete,4,5,7,8,15
+PlantCity,absent,5009,without M3 (Q),5,8,9,9,15
+PlantCity,absent,5010,complete,4,6,7,7,15
+PlantCity,absent,5010,without M3 (Q),2,5,5,7,15
+PlantCity,absent,5011,complete,2,4,6,8,15
+PlantCity,absent,5011,without M3 (Q),3,5,7,7,15
+PlantCity,absent,5012,complete,3,5,6,8,15
+PlantCity,absent,5012,without M3 (Q),3,4,4,8,15
+PlantCity,absent,5013,complete,5,7,9,9,15
+PlantCity,absent,5013,without M3 (Q),4,5,5,8,15
+PlantCity,absent,5014,complete,4,7,12,12,15
+PlantCity,absent,5014,without M3 (Q),3,7,10,10,15
+PlantCity,absent,5015,complete,5,8,10,10,15
+PlantCity,absent,5015,without M3 (Q),5,7,7,8,15
+PlantCity,absent,5016,complete,6,7,8,8,15
+PlantCity,absent,5016,without M3 (Q),5,6,8,9,15
+PlantCity,absent,5017,complete,5,6,8,9,15
+PlantCity,absent,5017,without M3 (Q),3,7,8,9,15
+PlantCity,absent,5018,complete,4,5,7,8,15
+PlantCity,absent,5018,without M3 (Q),3,4,6,8,15
+PlantCity,absent,5019,complete,5,7,8,8,15
+PlantCity,absent,5019,without M3 (Q),4,6,8,9,15
+PlantCity,absent,5020,complete,4,6,8,9,15
+PlantCity,absent,5020,without M3 (Q),3,4,5,7,15
+PlantCity,absent,5021,complete,5,5,6,6,15
+PlantCity,absent,5021,without M3 (Q),4,5,6,8,15
+PlantCity,absent,5022,complete,4,7,8,10,15
+PlantCity,absent,5022,without M3 (Q),4,7,9,9,15
+PlantCity,absent,5023,complete,4,6,8,10,15
+PlantCity,absent,5023,without M3 (Q),2,5,7,9,15
+PlantCity,absent,5024,complete,3,4,6,7,15
+PlantCity,absent,5024,without M3 (Q),4,5,9,11,15
+PlantCity,absent,5025,complete,6,7,10,11,15
+PlantCity,absent,5025,without M3 (Q),4,7,10,11,15
+PlantCity,absent,5026,complete,3,7,9,11,15
+PlantCity,absent,5026,without M3 (Q),3,5,7,8,15
+PlantCity,absent,5027,complete,7,8,8,10,15
+PlantCity,absent,5027,without M3 (Q),4,6,9,11,15
+PlantCity,absent,5028,complete,4,6,8,9,15
+PlantCity,absent,5028,without M3 (Q),5,8,11,11,15
+PlantCity,absent,5029,complete,3,5,8,9,15
+PlantCity,absent,5029,without M3 (Q),6,6,8,9,15
+PlantCity,absent,5030,complete,4,6,6,7,15
+PlantCity,absent,5030,without M3 (Q),4,6,7,9,15
+PlantCity,absent,5031,complete,7,8,9,9,15
+PlantCity,absent,5031,without M3 (Q),5,7,11,11,15
+PlantCity,absent,5032,complete,4,6,7,8,15
+PlantCity,absent,5032,without M3 (Q),4,7,8,9,15
+PlantCity,absent,5033,complete,5,7,9,9,15
+PlantCity,absent,5033,without M3 (Q),6,6,8,9,15
+PlantCity,absent,5034,complete,3,6,7,8,15
+PlantCity,absent,5034,without M3 (Q),4,7,9,9,15
+PlantCity,absent,5035,complete,3,5,5,6,15
+PlantCity,absent,5035,without M3 (Q),3,5,5,5,15
+PlantCity,absent,5036,complete,5,7,8,8,15
+PlantCity,absent,5036,without M3 (Q),3,5,8,8,15
+PlantCity,absent,5037,complete,4,5,6,6,15
+PlantCity,absent,5037,without M3 (Q),4,4,5,5,15
+PlantCity,absent,5038,complete,3,6,7,9,15
+PlantCity,absent,5038,without M3 (Q),5,7,7,8,15
+PlantCity,absent,5039,complete,5,6,7,9,15
+PlantCity,absent,5039,without M3 (Q),3,5,7,8,15
+PlantCity,four,5000,names only,4,9,11,15,29
+PlantCity,four,5001,names only,4,8,9,11,29
+PlantCity,four,5002,names only,6,13,15,18,30
+PlantCity,four,5003,names only,6,11,15,18,30
+PlantCity,four,5004,names only,5,8,12,15,30
+PlantCity,four,5005,names only,4,9,11,13,30
+PlantCity,four,5006,names only,5,10,14,17,30
+PlantCity,four,5007,names only,7,13,16,18,30
+PlantCity,four,5008,names only,4,8,12,14,29
+PlantCity,four,5009,names only,5,10,14,18,29
+PlantCity,four,5010,names only,4,8,11,13,29
+PlantCity,four,5011,names only,6,9,13,17,29
+PlantCity,four,5012,names only,4,8,12,15,30
+PlantCity,four,5013,names only,4,9,12,17,29
+PlantCity,four,5014,names only,5,10,15,17,29
+PlantCity,four,5015,names only,6,8,13,17,30
+PlantCity,four,5016,names only,6,9,13,14,29
+PlantCity,four,5017,names only,5,10,14,17,30
+PlantCity,four,5018,names only,6,12,15,19,30
+PlantCity,four,5019,names only,6,11,16,18,30
+PlantCity,four,5020,names only,5,10,16,20,30
+PlantCity,four,5021,names only,5,8,12,15,30
+PlantCity,four,5022,names only,7,13,17,20,29
+PlantCity,four,5023,names only,5,10,14,18,30
+PlantCity,four,5024,names only,5,9,12,16,29
+PlantCity,four,5025,names only,7,13,15,18,30
+PlantCity,four,5026,names only,4,10,14,18,29
+PlantCity,four,5027,names only,5,10,14,19,30
+PlantCity,four,5028,names only,6,9,15,16,30
+PlantCity,four,5029,names only,3,8,13,16,30
+PlantCity,four,5030,names only,5,8,12,16,30
+PlantCity,four,5031,names only,6,11,16,19,30
+PlantCity,four,5032,names only,6,12,16,20,29
+PlantCity,four,5033,names only,6,9,15,19,29
+PlantCity,four,5034,names only,7,12,16,19,30
+PlantCity,four,5035,names only,5,9,14,16,29
+PlantCity,four,5036,names only,5,10,13,17,30
+PlantCity,four,5037,names only,5,10,14,16,29
+PlantCity,four,5038,names only,5,8,11,14,29
+PlantCity,four,5039,names only,5,8,12,12,29
+PlantCity,one,5000,names only,4,6,8,8,29
+PlantCity,one,5001,names only,4,6,8,10,29
+PlantCity,one,5002,names only,4,6,6,8,30
+PlantCity,one,5003,names only,5,8,8,9,30
+PlantCity,one,5004,names only,4,8,11,12,30
+PlantCity,one,5005,names only,4,7,9,12,30
+PlantCity,one,5006,names only,4,4,6,10,30
+PlantCity,one,5007,names only,6,10,14,15,30
+PlantCity,one,5008,names only,5,7,8,11,29
+PlantCity,one,5009,names only,4,5,6,8,29
+PlantCity,one,5010,names only,1,4,7,8,29
+PlantCity,one,5011,names only,4,7,9,10,29
+PlantCity,one,5012,names only,4,7,11,11,30
+PlantCity,one,5013,names only,5,8,11,12,29
+PlantCity,one,5014,names only,4,6,6,8,29
+PlantCity,one,5015,names only,5,9,10,12,30
+PlantCity,one,5016,names only,3,7,9,10,29
+PlantCity,one,5017,names only,5,7,10,12,30
+PlantCity,one,5018,names only,6,9,13,14,30
+PlantCity,one,5019,names only,4,6,9,10,30
+PlantCity,one,5020,names only,4,7,9,10,30
+PlantCity,one,5021,names only,5,7,9,12,30
+PlantCity,one,5022,names only,7,10,10,12,29
+PlantCity,one,5023,names only,3,5,7,8,30
+PlantCity,one,5024,names only,3,5,6,7,29
+PlantCity,one,5025,names only,6,10,12,14,30
+PlantCity,one,5026,names only,4,9,13,15,29
+PlantCity,one,5027,names only,6,11,15,18,30
+PlantCity,one,5028,names only,5,10,11,12,30
+PlantCity,one,5029,names only,3,8,10,11,30
+PlantCity,one,5030,names only,5,7,8,9,30
+PlantCity,one,5031,names only,7,9,10,11,30
+PlantCity,one,5032,names only,5,7,8,8,29
+PlantCity,one,5033,names only,2,3,4,5,29
+PlantCity,one,5034,names only,7,9,12,13,30
+PlantCity,one,5035,names only,3,7,8,11,29
+PlantCity,one,5036,names only,5,7,10,12,30
+PlantCity,one,5037,names only,5,8,9,10,29
+PlantCity,one,5038,names only,4,8,8,9,29
+PlantCity,one,5039,names only,4,6,8,10,29
+PlantCity,absent,5000,names only,2,5,6,8,15
+PlantCity,absent,5001,names only,3,6,8,8,15
+PlantCity,absent,5002,names only,3,5,5,6,15
+PlantCity,absent,5003,names only,4,7,9,10,15
+PlantCity,absent,5004,names only,3,4,6,9,15
+PlantCity,absent,5005,names only,5,6,6,7,15
+PlantCity,absent,5006,names only,4,4,6,8,15
+PlantCity,absent,5007,names only,5,8,9,10,15
+PlantCity,absent,5008,names only,4,5,6,9,15
+PlantCity,absent,5009,names only,4,6,7,8,15
+PlantCity,absent,5010,names only,1,5,7,7,15
+PlantCity,absent,5011,names only,2,4,7,8,15
+PlantCity,absent,5012,names only,3,3,5,7,15
+PlantCity,absent,5013,names only,2,4,4,5,15
+PlantCity,absent,5014,names only,4,7,9,9,15
+PlantCity,absent,5015,names only,4,5,7,8,15
+PlantCity,absent,5016,names only,3,6,7,7,15
+PlantCity,absent,5017,names only,3,6,6,6,15
+PlantCity,absent,5018,names only,4,5,6,8,15
+PlantCity,absent,5019,names only,5,7,8,9,15
+PlantCity,absent,5020,names only,3,6,9,10,15
+PlantCity,absent,5021,names only,4,6,7,9,15
+PlantCity,absent,5022,names only,6,9,10,11,15
+PlantCity,absent,5023,names only,2,4,6,7,15
+PlantCity,absent,5024,names only,2,3,3,4,15
+PlantCity,absent,5025,names only,5,9,10,11,15
+PlantCity,absent,5026,names only,3,6,8,9,15
+PlantCity,absent,5027,names only,6,9,11,12,15
+PlantCity,absent,5028,names only,4,6,10,11,15
+PlantCity,absent,5029,names only,3,6,7,8,15
+PlantCity,absent,5030,names only,3,4,6,6,15
+PlantCity,absent,5031,names only,6,9,9,9,15
+PlantCity,absent,5032,names only,5,6,7,9,15
+PlantCity,absent,5033,names only,2,2,5,6,15
+PlantCity,absent,5034,names only,5,7,9,10,15
+PlantCity,absent,5035,names only,3,4,4,6,15
+PlantCity,absent,5036,names only,4,5,6,6,15
+PlantCity,absent,5037,names only,5,5,5,5,15
+PlantCity,absent,5038,names only,2,5,8,8,15
+PlantCity,absent,5039,names only,5,6,7,8,15
+PlantCity,four,5000,without causal agent,6,10,12,15,29
+PlantCity,four,5001,without causal agent,5,8,13,14,29
+PlantCity,four,5002,without causal agent,3,9,13,18,30
+PlantCity,four,5003,without causal agent,6,10,13,14,30
+PlantCity,four,5004,without causal agent,7,11,14,16,30
+PlantCity,four,5005,without causal agent,7,11,13,16,30
+PlantCity,four,5006,without causal agent,4,11,14,16,30
+PlantCity,four,5007,without causal agent,5,10,14,15,30
+PlantCity,four,5008,without causal agent,4,10,12,14,29
+PlantCity,four,5009,without causal agent,6,10,14,17,29
+PlantCity,four,5010,without causal agent,6,7,11,14,29
+PlantCity,four,5011,without causal agent,4,8,12,14,29
+PlantCity,four,5012,without causal agent,6,9,13,14,30
+PlantCity,four,5013,without causal agent,6,11,14,16,29
+PlantCity,four,5014,without causal agent,7,13,17,20,29
+PlantCity,four,5015,without causal agent,6,12,16,18,30
+PlantCity,four,5016,without causal agent,6,12,15,17,29
+PlantCity,four,5017,without causal agent,3,8,13,18,30
+PlantCity,four,5018,without causal agent,7,11,15,18,30
+PlantCity,four,5019,without causal agent,6,12,16,19,30
+PlantCity,four,5020,without causal agent,6,13,17,20,30
+PlantCity,four,5021,without causal agent,6,11,13,15,30
+PlantCity,four,5022,without causal agent,5,12,17,19,29
+PlantCity,four,5023,without causal agent,6,10,15,19,30
+PlantCity,four,5024,without causal agent,7,11,14,17,29
+PlantCity,four,5025,without causal agent,6,12,16,20,30
+PlantCity,four,5026,without causal agent,5,12,17,20,29
+PlantCity,four,5027,without causal agent,5,10,15,20,30
+PlantCity,four,5028,without causal agent,5,11,15,17,30
+PlantCity,four,5029,without causal agent,4,9,13,17,30
+PlantCity,four,5030,without causal agent,3,8,11,13,30
+PlantCity,four,5031,without causal agent,7,12,16,21,30
+PlantCity,four,5032,without causal agent,6,11,16,19,29
+PlantCity,four,5033,without causal agent,6,11,16,19,29
+PlantCity,four,5034,without causal agent,7,12,16,18,30
+PlantCity,four,5035,without causal agent,5,10,15,18,29
+PlantCity,four,5036,without causal agent,6,13,15,16,30
+PlantCity,four,5037,without causal agent,5,10,12,16,29
+PlantCity,four,5038,without causal agent,5,10,14,17,29
+PlantCity,four,5039,without causal agent,5,8,12,14,29
+PlantCity,one,5000,without causal agent,4,8,9,10,29
+PlantCity,one,5001,without causal agent,5,8,10,11,29
+PlantCity,one,5002,without causal agent,2,5,8,9,30
+PlantCity,one,5003,without causal agent,5,7,7,9,30
+PlantCity,one,5004,without causal agent,6,8,11,12,30
+PlantCity,one,5005,without causal agent,5,7,10,12,30
+PlantCity,one,5006,without causal agent,5,7,9,12,30
+PlantCity,one,5007,without causal agent,4,9,12,14,30
+PlantCity,one,5008,without causal agent,6,7,8,11,29
+PlantCity,one,5009,without causal agent,3,6,7,8,29
+PlantCity,one,5010,without causal agent,3,4,7,10,29
+PlantCity,one,5011,without causal agent,3,4,8,9,29
+PlantCity,one,5012,without causal agent,6,9,11,12,30
+PlantCity,one,5013,without causal agent,5,8,12,13,29
+PlantCity,one,5014,without causal agent,5,9,12,13,29
+PlantCity,one,5015,without causal agent,6,11,14,14,30
+PlantCity,one,5016,without causal agent,4,6,9,10,29
+PlantCity,one,5017,without causal agent,6,8,11,13,30
+PlantCity,one,5018,without causal agent,5,7,12,15,30
+PlantCity,one,5019,without causal agent,4,8,11,11,30
+PlantCity,one,5020,without causal agent,6,10,11,12,30
+PlantCity,one,5021,without causal agent,6,8,10,10,30
+PlantCity,one,5022,without causal agent,6,10,12,12,29
+PlantCity,one,5023,without causal agent,5,9,11,14,30
+PlantCity,one,5024,without causal agent,3,7,11,14,29
+PlantCity,one,5025,without causal agent,6,11,14,14,30
+PlantCity,one,5026,without causal agent,4,11,13,14,29
+PlantCity,one,5027,without causal agent,5,10,14,16,30
+PlantCity,one,5028,without causal agent,5,10,11,11,30
+PlantCity,one,5029,without causal agent,4,7,10,12,30
+PlantCity,one,5030,without causal agent,4,6,7,8,30
+PlantCity,one,5031,without causal agent,7,9,12,13,30
+PlantCity,one,5032,without causal agent,4,7,8,10,29
+PlantCity,one,5033,without causal agent,3,4,6,8,29
+PlantCity,one,5034,without causal agent,6,7,9,11,30
+PlantCity,one,5035,without causal agent,4,6,8,9,29
+PlantCity,one,5036,without causal agent,6,10,11,13,30
+PlantCity,one,5037,without causal agent,2,5,7,10,29
+PlantCity,one,5038,without causal agent,4,7,8,12,29
+PlantCity,one,5039,without causal agent,5,7,9,10,29
+PlantCity,absent,5000,without causal agent,4,7,9,9,15
+PlantCity,absent,5001,without causal agent,4,6,9,9,15
+PlantCity,absent,5002,without causal agent,3,5,6,6,15
+PlantCity,absent,5003,without causal agent,4,7,8,8,15
+PlantCity,absent,5004,without causal agent,4,7,8,10,15
+PlantCity,absent,5005,without causal agent,4,6,8,9,15
+PlantCity,absent,5006,without causal agent,3,5,5,8,15
+PlantCity,absent,5007,without causal agent,3,6,8,9,15
+PlantCity,absent,5008,without causal agent,4,5,5,6,15
+PlantCity,absent,5009,without causal agent,5,6,8,9,15
+PlantCity,absent,5010,without causal agent,4,6,7,8,15
+PlantCity,absent,5011,without causal agent,2,5,5,7,15
+PlantCity,absent,5012,without causal agent,5,7,8,9,15
+PlantCity,absent,5013,without causal agent,4,7,9,9,15
+PlantCity,absent,5014,without causal agent,5,9,9,10,15
+PlantCity,absent,5015,without causal agent,5,8,8,9,15
+PlantCity,absent,5016,without causal agent,5,6,6,6,15
+PlantCity,absent,5017,without causal agent,4,5,6,8,15
+PlantCity,absent,5018,without causal agent,3,4,4,6,15
+PlantCity,absent,5019,without causal agent,4,6,7,7,15
+PlantCity,absent,5020,without causal agent,5,8,9,9,15
+PlantCity,absent,5021,without causal agent,4,5,6,6,15
+PlantCity,absent,5022,without causal agent,5,7,7,8,15
+PlantCity,absent,5023,without causal agent,4,7,8,8,15
+PlantCity,absent,5024,without causal agent,1,4,5,6,15
+PlantCity,absent,5025,without causal agent,5,8,9,10,15
+PlantCity,absent,5026,without causal agent,3,5,7,8,15
+PlantCity,absent,5027,without causal agent,5,9,10,11,15
+PlantCity,absent,5028,without causal agent,5,6,6,7,15
+PlantCity,absent,5029,without causal agent,4,5,7,7,15
+PlantCity,absent,5030,without causal agent,3,5,5,6,15
+PlantCity,absent,5031,without causal agent,7,8,9,10,15
+PlantCity,absent,5032,without causal agent,3,4,5,6,15
+PlantCity,absent,5033,without causal agent,4,5,6,7,15
+PlantCity,absent,5034,without causal agent,4,7,8,8,15
+PlantCity,absent,5035,without causal agent,3,5,6,7,15
+PlantCity,absent,5036,without causal agent,5,6,6,6,15
+PlantCity,absent,5037,without causal agent,2,3,4,4,15
+PlantCity,absent,5038,without causal agent,3,5,6,7,15
+PlantCity,absent,5039,without causal agent,6,6,7,8,15
+PlantCity,four,5000,without symptoms,4,9,12,16,29
+PlantCity,four,5001,without symptoms,6,9,13,15,29
+PlantCity,four,5002,without symptoms,6,12,15,17,30
+PlantCity,four,5003,without symptoms,7,13,15,18,30
+PlantCity,four,5004,without symptoms,6,11,11,14,30
+PlantCity,four,5005,without symptoms,5,11,13,14,30
+PlantCity,four,5006,without symptoms,6,7,12,15,30
+PlantCity,four,5007,without symptoms,7,12,16,19,30
+PlantCity,four,5008,without symptoms,7,11,14,16,29
+PlantCity,four,5009,without symptoms,5,11,16,20,29
+PlantCity,four,5010,without symptoms,4,9,12,16,29
+PlantCity,four,5011,without symptoms,6,11,15,16,29
+PlantCity,four,5012,without symptoms,5,8,9,12,30
+PlantCity,four,5013,without symptoms,7,10,12,15,29
+PlantCity,four,5014,without symptoms,5,10,14,18,29
+PlantCity,four,5015,without symptoms,7,12,17,20,30
+PlantCity,four,5016,without symptoms,5,9,12,13,29
+PlantCity,four,5017,without symptoms,6,10,14,16,30
+PlantCity,four,5018,without symptoms,6,12,15,17,30
+PlantCity,four,5019,without symptoms,6,12,16,17,30
+PlantCity,four,5020,without symptoms,6,10,13,16,30
+PlantCity,four,5021,without symptoms,7,11,14,15,30
+PlantCity,four,5022,without symptoms,7,13,17,21,29
+PlantCity,four,5023,without symptoms,6,12,15,17,30
+PlantCity,four,5024,without symptoms,4,9,10,15,29
+PlantCity,four,5025,without symptoms,7,11,17,18,30
+PlantCity,four,5026,without symptoms,7,13,17,19,29
+PlantCity,four,5027,without symptoms,6,11,15,17,30
+PlantCity,four,5028,without symptoms,6,10,14,16,30
+PlantCity,four,5029,without symptoms,5,11,13,18,30
+PlantCity,four,5030,without symptoms,5,9,16,18,30
+PlantCity,four,5031,without symptoms,7,13,16,20,30
+PlantCity,four,5032,without symptoms,6,11,14,16,29
+PlantCity,four,5033,without symptoms,7,11,15,16,29
+PlantCity,four,5034,without symptoms,6,12,17,22,30
+PlantCity,four,5035,without symptoms,5,9,12,14,29
+PlantCity,four,5036,without symptoms,5,9,11,14,30
+PlantCity,four,5037,without symptoms,6,10,13,14,29
+PlantCity,four,5038,without symptoms,7,12,13,15,29
+PlantCity,four,5039,without symptoms,6,10,10,13,29
+PlantCity,one,5000,without symptoms,4,6,7,9,29
+PlantCity,one,5001,without symptoms,5,8,10,11,29
+PlantCity,one,5002,without symptoms,4,6,8,10,30
+PlantCity,one,5003,without symptoms,7,9,9,11,30
+PlantCity,one,5004,without symptoms,4,8,8,11,30
+PlantCity,one,5005,without symptoms,4,8,10,12,30
+PlantCity,one,5006,without symptoms,4,5,7,9,30
+PlantCity,one,5007,without symptoms,7,10,12,13,30
+PlantCity,one,5008,without symptoms,5,8,10,11,29
+PlantCity,one,5009,without symptoms,4,7,8,10,29
+PlantCity,one,5010,without symptoms,3,7,9,11,29
+PlantCity,one,5011,without symptoms,4,6,7,12,29
+PlantCity,one,5012,without symptoms,3,7,8,10,30
+PlantCity,one,5013,without symptoms,5,8,10,12,29
+PlantCity,one,5014,without symptoms,3,9,10,11,29
+PlantCity,one,5015,without symptoms,6,10,13,15,30
+PlantCity,one,5016,without symptoms,6,6,7,8,29
+PlantCity,one,5017,without symptoms,7,11,13,14,30
+PlantCity,one,5018,without symptoms,6,11,13,13,30
+PlantCity,one,5019,without symptoms,5,6,10,12,30
+PlantCity,one,5020,without symptoms,6,9,10,13,30
+PlantCity,one,5021,without symptoms,5,8,10,11,30
+PlantCity,one,5022,without symptoms,5,9,13,13,29
+PlantCity,one,5023,without symptoms,6,7,9,12,30
+PlantCity,one,5024,without symptoms,6,8,9,11,29
+PlantCity,one,5025,without symptoms,6,8,14,15,30
+PlantCity,one,5026,without symptoms,5,7,10,15,29
+PlantCity,one,5027,without symptoms,6,9,12,15,30
+PlantCity,one,5028,without symptoms,6,7,9,11,30
+PlantCity,one,5029,without symptoms,5,11,12,13,30
+PlantCity,one,5030,without symptoms,5,9,12,12,30
+PlantCity,one,5031,without symptoms,7,10,11,12,30
+PlantCity,one,5032,without symptoms,6,9,11,12,29
+PlantCity,one,5033,without symptoms,7,7,9,10,29
+PlantCity,one,5034,without symptoms,5,8,10,11,30
+PlantCity,one,5035,without symptoms,4,6,9,10,29
+PlantCity,one,5036,without symptoms,6,7,8,11,30
+PlantCity,one,5037,without symptoms,6,8,10,11,29
+PlantCity,one,5038,without symptoms,5,8,9,11,29
+PlantCity,one,5039,without symptoms,5,8,8,9,29
+PlantCity,absent,5000,without symptoms,3,5,7,9,15
+PlantCity,absent,5001,without symptoms,3,7,7,9,15
+PlantCity,absent,5002,without symptoms,4,6,6,7,15
+PlantCity,absent,5003,without symptoms,6,8,10,10,15
+PlantCity,absent,5004,without symptoms,4,4,9,10,15
+PlantCity,absent,5005,without symptoms,3,5,8,8,15
+PlantCity,absent,5006,without symptoms,4,5,5,5,15
+PlantCity,absent,5007,without symptoms,6,8,9,10,15
+PlantCity,absent,5008,without symptoms,5,6,8,9,15
+PlantCity,absent,5009,without symptoms,5,8,8,9,15
+PlantCity,absent,5010,without symptoms,2,7,7,8,15
+PlantCity,absent,5011,without symptoms,2,4,5,7,15
+PlantCity,absent,5012,without symptoms,2,4,4,7,15
+PlantCity,absent,5013,without symptoms,4,4,4,7,15
+PlantCity,absent,5014,without symptoms,4,8,9,9,15
+PlantCity,absent,5015,without symptoms,4,7,9,9,15
+PlantCity,absent,5016,without symptoms,5,6,6,8,15
+PlantCity,absent,5017,without symptoms,4,7,9,9,15
+PlantCity,absent,5018,without symptoms,3,6,7,8,15
+PlantCity,absent,5019,without symptoms,4,7,7,8,15
+PlantCity,absent,5020,without symptoms,4,5,7,10,15
+PlantCity,absent,5021,without symptoms,5,5,6,6,15
+PlantCity,absent,5022,without symptoms,4,6,8,10,15
+PlantCity,absent,5023,without symptoms,4,5,8,9,15
+PlantCity,absent,5024,without symptoms,3,5,6,6,15
+PlantCity,absent,5025,without symptoms,6,9,12,12,15
+PlantCity,absent,5026,without symptoms,3,6,8,10,15
+PlantCity,absent,5027,without symptoms,5,9,11,11,15
+PlantCity,absent,5028,without symptoms,4,7,8,9,15
+PlantCity,absent,5029,without symptoms,4,6,8,10,15
+PlantCity,absent,5030,without symptoms,3,5,7,8,15
+PlantCity,absent,5031,without symptoms,4,7,8,8,15
+PlantCity,absent,5032,without symptoms,6,8,8,9,15
+PlantCity,absent,5033,without symptoms,5,6,8,9,15
+PlantCity,absent,5034,without symptoms,4,7,8,10,15
+PlantCity,absent,5035,without symptoms,3,6,6,6,15
+PlantCity,absent,5036,without symptoms,3,5,5,6,15
+PlantCity,absent,5037,without symptoms,5,5,6,6,15
+PlantCity,absent,5038,without symptoms,4,7,7,7,15
+PlantCity,absent,5039,without symptoms,5,6,7,9,15
+PlantCity,four,5000,symptoms only,7,8,11,11,29
+PlantCity,four,5001,symptoms only,4,9,12,15,29
+PlantCity,four,5002,symptoms only,5,9,11,14,30
+PlantCity,four,5003,symptoms only,6,10,13,15,30
+PlantCity,four,5004,symptoms only,5,9,11,12,30
+PlantCity,four,5005,symptoms only,5,9,11,12,30
+PlantCity,four,5006,symptoms only,4,7,10,13,30
+PlantCity,four,5007,symptoms only,5,8,10,13,30
+PlantCity,four,5008,symptoms only,5,9,12,14,29
+PlantCity,four,5009,symptoms only,5,8,11,12,29
+PlantCity,four,5010,symptoms only,4,8,9,12,29
+PlantCity,four,5011,symptoms only,5,8,9,10,29
+PlantCity,four,5012,symptoms only,6,10,12,13,30
+PlantCity,four,5013,symptoms only,5,9,10,13,29
+PlantCity,four,5014,symptoms only,5,8,10,12,29
+PlantCity,four,5015,symptoms only,7,14,17,18,30
+PlantCity,four,5016,symptoms only,7,10,13,14,29
+PlantCity,four,5017,symptoms only,5,8,11,14,30
+PlantCity,four,5018,symptoms only,5,8,10,11,30
+PlantCity,four,5019,symptoms only,5,10,12,15,30
+PlantCity,four,5020,symptoms only,4,11,14,16,30
+PlantCity,four,5021,symptoms only,5,8,10,13,30
+PlantCity,four,5022,symptoms only,5,8,8,11,29
+PlantCity,four,5023,symptoms only,5,8,9,13,30
+PlantCity,four,5024,symptoms only,3,6,9,12,29
+PlantCity,four,5025,symptoms only,7,10,11,12,30
+PlantCity,four,5026,symptoms only,4,11,14,20,29
+PlantCity,four,5027,symptoms only,5,11,13,16,30
+PlantCity,four,5028,symptoms only,6,11,15,17,30
+PlantCity,four,5029,symptoms only,7,11,15,16,30
+PlantCity,four,5030,symptoms only,6,8,9,11,30
+PlantCity,four,5031,symptoms only,5,10,13,13,30
+PlantCity,four,5032,symptoms only,4,6,8,9,29
+PlantCity,four,5033,symptoms only,5,8,11,15,29
+PlantCity,four,5034,symptoms only,6,9,11,12,30
+PlantCity,four,5035,symptoms only,5,9,11,13,29
+PlantCity,four,5036,symptoms only,5,9,12,12,30
+PlantCity,four,5037,symptoms only,5,7,11,14,29
+PlantCity,four,5038,symptoms only,6,9,12,12,29
+PlantCity,four,5039,symptoms only,5,8,10,13,29
+PlantCity,one,5000,symptoms only,5,7,8,9,29
+PlantCity,one,5001,symptoms only,3,8,8,9,29
+PlantCity,one,5002,symptoms only,2,4,6,7,30
+PlantCity,one,5003,symptoms only,4,6,6,8,30
+PlantCity,one,5004,symptoms only,3,6,8,9,30
+PlantCity,one,5005,symptoms only,3,6,8,10,30
+PlantCity,one,5006,symptoms only,3,5,7,9,30
+PlantCity,one,5007,symptoms only,5,6,8,8,30
+PlantCity,one,5008,symptoms only,6,8,8,9,29
+PlantCity,one,5009,symptoms only,3,5,6,7,29
+PlantCity,one,5010,symptoms only,3,4,4,4,29
+PlantCity,one,5011,symptoms only,3,6,6,6,29
+PlantCity,one,5012,symptoms only,6,9,9,11,30
+PlantCity,one,5013,symptoms only,3,6,7,10,29
+PlantCity,one,5014,symptoms only,3,6,8,9,29
+PlantCity,one,5015,symptoms only,5,7,8,12,30
+PlantCity,one,5016,symptoms only,2,4,5,6,29
+PlantCity,one,5017,symptoms only,5,6,9,9,30
+PlantCity,one,5018,symptoms only,3,5,6,6,30
+PlantCity,one,5019,symptoms only,4,7,8,10,30
+PlantCity,one,5020,symptoms only,3,6,6,6,30
+PlantCity,one,5021,symptoms only,4,6,7,9,30
+PlantCity,one,5022,symptoms only,2,4,5,6,29
+PlantCity,one,5023,symptoms only,6,8,10,10,30
+PlantCity,one,5024,symptoms only,3,5,7,9,29
+PlantCity,one,5025,symptoms only,6,8,10,11,30
+PlantCity,one,5026,symptoms only,3,7,10,10,29
+PlantCity,one,5027,symptoms only,5,8,9,9,30
+PlantCity,one,5028,symptoms only,3,5,6,7,30
+PlantCity,one,5029,symptoms only,5,7,8,8,30
+PlantCity,one,5030,symptoms only,3,4,4,5,30
+PlantCity,one,5031,symptoms only,4,6,6,7,30
+PlantCity,one,5032,symptoms only,4,5,5,5,29
+PlantCity,one,5033,symptoms only,4,5,6,7,29
+PlantCity,one,5034,symptoms only,4,6,8,8,30
+PlantCity,one,5035,symptoms only,4,8,10,12,29
+PlantCity,one,5036,symptoms only,4,7,8,8,30
+PlantCity,one,5037,symptoms only,3,4,5,6,29
+PlantCity,one,5038,symptoms only,4,7,8,8,29
+PlantCity,one,5039,symptoms only,4,4,5,5,29
+PlantCity,absent,5000,symptoms only,4,5,6,6,15
+PlantCity,absent,5001,symptoms only,3,3,6,6,15
+PlantCity,absent,5002,symptoms only,1,6,6,6,15
+PlantCity,absent,5003,symptoms only,2,4,5,5,15
+PlantCity,absent,5004,symptoms only,4,5,5,5,15
+PlantCity,absent,5005,symptoms only,1,7,8,8,15
+PlantCity,absent,5006,symptoms only,1,2,3,5,15
+PlantCity,absent,5007,symptoms only,3,3,3,4,15
+PlantCity,absent,5008,symptoms only,5,5,5,5,15
+PlantCity,absent,5009,symptoms only,5,6,6,6,15
+PlantCity,absent,5010,symptoms only,2,4,4,5,15
+PlantCity,absent,5011,symptoms only,3,4,4,5,15
+PlantCity,absent,5012,symptoms only,4,7,8,9,15
+PlantCity,absent,5013,symptoms only,4,5,6,7,15
+PlantCity,absent,5014,symptoms only,2,6,7,7,15
+PlantCity,absent,5015,symptoms only,3,7,8,8,15
+PlantCity,absent,5016,symptoms only,5,5,6,6,15
+PlantCity,absent,5017,symptoms only,5,6,6,6,15
+PlantCity,absent,5018,symptoms only,2,2,4,4,15
+PlantCity,absent,5019,symptoms only,4,5,5,5,15
+PlantCity,absent,5020,symptoms only,3,6,8,8,15
+PlantCity,absent,5021,symptoms only,3,3,3,3,15
+PlantCity,absent,5022,symptoms only,1,1,3,3,15
+PlantCity,absent,5023,symptoms only,3,4,6,6,15
+PlantCity,absent,5024,symptoms only,1,3,3,4,15
+PlantCity,absent,5025,symptoms only,5,7,9,9,15
+PlantCity,absent,5026,symptoms only,2,2,5,7,15
+PlantCity,absent,5027,symptoms only,2,7,8,8,15
+PlantCity,absent,5028,symptoms only,3,7,7,7,15
+PlantCity,absent,5029,symptoms only,2,3,3,4,15
+PlantCity,absent,5030,symptoms only,4,6,6,7,15
+PlantCity,absent,5031,symptoms only,3,4,5,6,15
+PlantCity,absent,5032,symptoms only,2,3,3,3,15
+PlantCity,absent,5033,symptoms only,4,4,4,5,15
+PlantCity,absent,5034,symptoms only,4,4,5,7,15
+PlantCity,absent,5035,symptoms only,2,4,6,6,15
+PlantCity,absent,5036,symptoms only,4,5,5,5,15
+PlantCity,absent,5037,symptoms only,1,1,1,1,15
+PlantCity,absent,5038,symptoms only,2,3,3,4,15
+PlantCity,absent,5039,symptoms only,5,5,5,5,15
+PlantCity,four,5000,causal agent only,7,7,8,10,29
+PlantCity,four,5001,causal agent only,5,8,10,13,29
+PlantCity,four,5002,causal agent only,6,8,10,11,30
+PlantCity,four,5003,causal agent only,7,12,14,14,30
+PlantCity,four,5004,causal agent only,7,10,11,14,30
+PlantCity,four,5005,causal agent only,4,8,11,13,30
+PlantCity,four,5006,causal agent only,6,7,9,11,30
+PlantCity,four,5007,causal agent only,6,10,12,14,30
+PlantCity,four,5008,causal agent only,7,10,12,14,29
+PlantCity,four,5009,causal agent only,6,10,13,14,29
+PlantCity,four,5010,causal agent only,5,10,11,13,29
+PlantCity,four,5011,causal agent only,5,7,8,9,29
+PlantCity,four,5012,causal agent only,5,6,8,10,30
+PlantCity,four,5013,causal agent only,4,6,8,8,29
+PlantCity,four,5014,causal agent only,6,9,11,12,29
+PlantCity,four,5015,causal agent only,6,10,11,12,30
+PlantCity,four,5016,causal agent only,5,7,7,8,29
+PlantCity,four,5017,causal agent only,6,10,13,14,30
+PlantCity,four,5018,causal agent only,6,10,11,12,30
+PlantCity,four,5019,causal agent only,7,10,10,12,30
+PlantCity,four,5020,causal agent only,6,11,11,13,30
+PlantCity,four,5021,causal agent only,6,9,9,11,30
+PlantCity,four,5022,causal agent only,7,12,17,17,29
+PlantCity,four,5023,causal agent only,6,9,11,14,30
+PlantCity,four,5024,causal agent only,5,6,8,9,29
+PlantCity,four,5025,causal agent only,7,11,11,12,30
+PlantCity,four,5026,causal agent only,6,9,13,15,29
+PlantCity,four,5027,causal agent only,6,9,12,13,30
+PlantCity,four,5028,causal agent only,6,9,10,12,30
+PlantCity,four,5029,causal agent only,5,8,11,13,30
+PlantCity,four,5030,causal agent only,6,9,12,13,30
+PlantCity,four,5031,causal agent only,7,10,12,13,30
+PlantCity,four,5032,causal agent only,7,10,12,15,29
+PlantCity,four,5033,causal agent only,5,8,9,11,29
+PlantCity,four,5034,causal agent only,6,9,13,15,30
+PlantCity,four,5035,causal agent only,6,7,11,12,29
+PlantCity,four,5036,causal agent only,5,10,11,12,30
+PlantCity,four,5037,causal agent only,7,10,12,14,29
+PlantCity,four,5038,causal agent only,6,11,13,15,29
+PlantCity,four,5039,causal agent only,6,10,13,15,29
+PlantCity,one,5000,causal agent only,4,7,7,8,29
+PlantCity,one,5001,causal agent only,3,6,8,8,29
+PlantCity,one,5002,causal agent only,5,6,6,7,30
+PlantCity,one,5003,causal agent only,6,8,8,9,30
+PlantCity,one,5004,causal agent only,5,6,7,10,30
+PlantCity,one,5005,causal agent only,2,2,5,6,30
+PlantCity,one,5006,causal agent only,4,5,7,8,30
+PlantCity,one,5007,causal agent only,5,8,9,9,30
+PlantCity,one,5008,causal agent only,6,10,12,13,29
+PlantCity,one,5009,causal agent only,4,5,8,9,29
+PlantCity,one,5010,causal agent only,3,6,7,9,29
+PlantCity,one,5011,causal agent only,3,5,7,10,29
+PlantCity,one,5012,causal agent only,2,3,4,5,30
+PlantCity,one,5013,causal agent only,1,2,4,4,29
+PlantCity,one,5014,causal agent only,4,7,8,9,29
+PlantCity,one,5015,causal agent only,4,6,6,6,30
+PlantCity,one,5016,causal agent only,3,3,3,3,29
+PlantCity,one,5017,causal agent only,6,9,11,12,30
+PlantCity,one,5018,causal agent only,4,5,6,6,30
+PlantCity,one,5019,causal agent only,5,6,8,10,30
+PlantCity,one,5020,causal agent only,6,7,8,8,30
+PlantCity,one,5021,causal agent only,3,6,7,10,30
+PlantCity,one,5022,causal agent only,6,6,7,8,29
+PlantCity,one,5023,causal agent only,4,6,8,9,30
+PlantCity,one,5024,causal agent only,4,5,6,8,29
+PlantCity,one,5025,causal agent only,5,7,8,8,30
+PlantCity,one,5026,causal agent only,5,5,6,6,29
+PlantCity,one,5027,causal agent only,5,6,9,10,30
+PlantCity,one,5028,causal agent only,4,4,4,7,30
+PlantCity,one,5029,causal agent only,4,7,8,10,30
+PlantCity,one,5030,causal agent only,3,6,6,9,30
+PlantCity,one,5031,causal agent only,4,6,9,10,30
+PlantCity,one,5032,causal agent only,4,7,8,8,29
+PlantCity,one,5033,causal agent only,4,5,5,7,29
+PlantCity,one,5034,causal agent only,5,7,9,9,30
+PlantCity,one,5035,causal agent only,3,4,5,6,29
+PlantCity,one,5036,causal agent only,5,8,8,8,30
+PlantCity,one,5037,causal agent only,6,11,12,12,29
+PlantCity,one,5038,causal agent only,5,9,10,10,29
+PlantCity,one,5039,causal agent only,4,6,7,9,29
+PlantCity,absent,5000,causal agent only,3,3,3,4,15
+PlantCity,absent,5001,causal agent only,3,3,3,5,15
+PlantCity,absent,5002,causal agent only,5,6,6,6,15
+PlantCity,absent,5003,causal agent only,6,6,6,6,15
+PlantCity,absent,5004,causal agent only,4,5,5,6,15
+PlantCity,absent,5005,causal agent only,1,2,3,4,15
+PlantCity,absent,5006,causal agent only,3,4,4,6,15
+PlantCity,absent,5007,causal agent only,4,5,5,5,15
+PlantCity,absent,5008,causal agent only,5,6,7,7,15
+PlantCity,absent,5009,causal agent only,3,5,5,5,15
+PlantCity,absent,5010,causal agent only,2,3,5,6,15
+PlantCity,absent,5011,causal agent only,2,2,5,5,15
+PlantCity,absent,5012,causal agent only,1,1,2,2,15
+PlantCity,absent,5013,causal agent only,3,3,3,4,15
+PlantCity,absent,5014,causal agent only,5,7,7,7,15
+PlantCity,absent,5015,causal agent only,3,4,5,5,15
+PlantCity,absent,5016,causal agent only,3,4,4,4,15
+PlantCity,absent,5017,causal agent only,4,7,7,8,15
+PlantCity,absent,5018,causal agent only,2,3,4,5,15
+PlantCity,absent,5019,causal agent only,3,4,4,4,15
+PlantCity,absent,5020,causal agent only,5,6,7,7,15
+PlantCity,absent,5021,causal agent only,3,4,5,6,15
+PlantCity,absent,5022,causal agent only,3,5,6,6,15
+PlantCity,absent,5023,causal agent only,3,4,7,7,15
+PlantCity,absent,5024,causal agent only,2,2,2,2,15
+PlantCity,absent,5025,causal agent only,6,8,8,9,15
+PlantCity,absent,5026,causal agent only,5,6,7,8,15
+PlantCity,absent,5027,causal agent only,4,4,5,7,15
+PlantCity,absent,5028,causal agent only,2,2,3,4,15
+PlantCity,absent,5029,causal agent only,3,4,4,6,15
+PlantCity,absent,5030,causal agent only,3,4,4,5,15
+PlantCity,absent,5031,causal agent only,4,4,4,4,15
+PlantCity,absent,5032,causal agent only,3,5,6,6,15
+PlantCity,absent,5033,causal agent only,3,4,5,6,15
+PlantCity,absent,5034,causal agent only,4,4,5,5,15
+PlantCity,absent,5035,causal agent only,4,4,4,4,15
+PlantCity,absent,5036,causal agent only,3,5,5,6,15
+PlantCity,absent,5037,causal agent only,5,7,7,7,15
+PlantCity,absent,5038,causal agent only,4,5,5,5,15
+PlantCity,absent,5039,causal agent only,3,4,6,7,15
+PlantCity,four,5000,without local views,7,12,17,19,29
+PlantCity,four,5001,without local views,6,9,14,18,29
+PlantCity,four,5002,without local views,5,10,14,16,30
+PlantCity,four,5003,without local views,7,11,17,20,30
+PlantCity,four,5004,without local views,7,13,14,15,30
+PlantCity,four,5005,without local views,6,11,14,17,30
+PlantCity,four,5006,without local views,6,11,13,15,30
+PlantCity,four,5007,without local views,7,12,17,19,30
+PlantCity,four,5008,without local views,6,9,12,16,29
+PlantCity,four,5009,without local views,7,13,15,19,29
+PlantCity,four,5010,without local views,6,9,14,15,29
+PlantCity,four,5011,without local views,7,12,16,18,29
+PlantCity,four,5012,without local views,6,11,13,15,30
+PlantCity,four,5013,without local views,6,9,12,15,29
+PlantCity,four,5014,without local views,6,10,14,18,29
+PlantCity,four,5015,without local views,7,13,17,21,30
+PlantCity,four,5016,without local views,7,10,12,14,29
+PlantCity,four,5017,without local views,7,10,16,20,30
+PlantCity,four,5018,without local views,7,12,15,19,30
+PlantCity,four,5019,without local views,7,12,14,17,30
+PlantCity,four,5020,without local views,6,11,16,21,30
+PlantCity,four,5021,without local views,6,12,15,16,30
+PlantCity,four,5022,without local views,6,12,18,19,29
+PlantCity,four,5023,without local views,7,10,12,16,30
+PlantCity,four,5024,without local views,7,12,13,14,29
+PlantCity,four,5025,without local views,7,13,17,22,30
+PlantCity,four,5026,without local views,6,13,16,21,29
+PlantCity,four,5027,without local views,7,10,14,15,30
+PlantCity,four,5028,without local views,5,10,13,15,30
+PlantCity,four,5029,without local views,6,11,16,20,30
+PlantCity,four,5030,without local views,4,8,10,13,30
+PlantCity,four,5031,without local views,7,12,16,18,30
+PlantCity,four,5032,without local views,7,12,16,19,29
+PlantCity,four,5033,without local views,6,12,15,18,29
+PlantCity,four,5034,without local views,6,10,15,18,30
+PlantCity,four,5035,without local views,6,9,14,18,29
+PlantCity,four,5036,without local views,7,11,16,17,30
+PlantCity,four,5037,without local views,6,11,13,16,29
+PlantCity,four,5038,without local views,6,10,15,19,29
+PlantCity,four,5039,without local views,6,10,12,15,29
+PlantCity,one,5000,without local views,6,9,10,11,29
+PlantCity,one,5001,without local views,5,9,11,14,29
+PlantCity,one,5002,without local views,4,6,9,9,30
+PlantCity,one,5003,without local views,6,8,8,9,30
+PlantCity,one,5004,without local views,5,7,10,12,30
+PlantCity,one,5005,without local views,6,7,9,12,30
+PlantCity,one,5006,without local views,5,7,9,10,30
+PlantCity,one,5007,without local views,6,10,13,13,30
+PlantCity,one,5008,without local views,6,10,11,15,29
+PlantCity,one,5009,without local views,5,6,7,10,29
+PlantCity,one,5010,without local views,3,7,10,11,29
+PlantCity,one,5011,without local views,3,4,6,10,29
+PlantCity,one,5012,without local views,4,7,9,12,30
+PlantCity,one,5013,without local views,1,4,9,12,29
+PlantCity,one,5014,without local views,4,10,13,14,29
+PlantCity,one,5015,without local views,6,9,10,13,30
+PlantCity,one,5016,without local views,5,6,8,9,29
+PlantCity,one,5017,without local views,7,11,12,14,30
+PlantCity,one,5018,without local views,6,7,10,13,30
+PlantCity,one,5019,without local views,3,7,9,10,30
+PlantCity,one,5020,without local views,5,8,11,12,30
+PlantCity,one,5021,without local views,5,10,11,12,30
+PlantCity,one,5022,without local views,5,9,11,13,29
+PlantCity,one,5023,without local views,5,8,12,13,30
+PlantCity,one,5024,without local views,4,7,10,11,29
+PlantCity,one,5025,without local views,5,8,12,14,30
+PlantCity,one,5026,without local views,5,10,14,14,29
+PlantCity,one,5027,without local views,6,8,11,12,30
+PlantCity,one,5028,without local views,5,7,9,10,30
+PlantCity,one,5029,without local views,6,8,10,10,30
+PlantCity,one,5030,without local views,5,9,11,11,30
+PlantCity,one,5031,without local views,7,12,15,17,30
+PlantCity,one,5032,without local views,5,8,8,10,29
+PlantCity,one,5033,without local views,4,8,9,11,29
+PlantCity,one,5034,without local views,5,9,11,11,30
+PlantCity,one,5035,without local views,4,6,8,8,29
+PlantCity,one,5036,without local views,6,8,9,12,30
+PlantCity,one,5037,without local views,6,8,11,13,29
+PlantCity,one,5038,without local views,5,8,8,11,29
+PlantCity,one,5039,without local views,6,7,8,9,29
+PlantCity,absent,5000,without local views,5,6,6,8,15
+PlantCity,absent,5001,without local views,4,6,7,8,15
+PlantCity,absent,5002,without local views,3,6,6,7,15
+PlantCity,absent,5003,without local views,5,6,7,8,15
+PlantCity,absent,5004,without local views,4,5,7,8,15
+PlantCity,absent,5005,without local views,4,5,8,10,15
+PlantCity,absent,5006,without local views,3,4,4,5,15
+PlantCity,absent,5007,without local views,5,9,11,11,15
+PlantCity,absent,5008,without local views,5,6,7,9,15
+PlantCity,absent,5009,without local views,5,6,8,9,15
+PlantCity,absent,5010,without local views,4,7,8,8,15
+PlantCity,absent,5011,without local views,2,4,6,8,15
+PlantCity,absent,5012,without local views,3,4,8,9,15
+PlantCity,absent,5013,without local views,4,6,7,7,15
+PlantCity,absent,5014,without local views,4,8,10,11,15
+PlantCity,absent,5015,without local views,5,7,8,10,15
+PlantCity,absent,5016,without local views,6,7,7,9,15
+PlantCity,absent,5017,without local views,5,7,8,8,15
+PlantCity,absent,5018,without local views,4,4,5,7,15
+PlantCity,absent,5019,without local views,5,7,7,8,15
+PlantCity,absent,5020,without local views,4,6,7,7,15
+PlantCity,absent,5021,without local views,5,5,5,6,15
+PlantCity,absent,5022,without local views,3,5,7,9,15
+PlantCity,absent,5023,without local views,3,5,8,8,15
+PlantCity,absent,5024,without local views,3,4,5,5,15
+PlantCity,absent,5025,without local views,6,7,8,10,15
+PlantCity,absent,5026,without local views,3,8,9,10,15
+PlantCity,absent,5027,without local views,6,7,7,9,15
+PlantCity,absent,5028,without local views,4,6,9,10,15
+PlantCity,absent,5029,without local views,3,6,9,9,15
+PlantCity,absent,5030,without local views,4,6,6,6,15
+PlantCity,absent,5031,without local views,6,9,9,9,15
+PlantCity,absent,5032,without local views,4,6,8,9,15
+PlantCity,absent,5033,without local views,4,7,9,10,15
+PlantCity,absent,5034,without local views,3,6,7,7,15
+PlantCity,absent,5035,without local views,4,5,6,6,15
+PlantCity,absent,5036,without local views,5,8,9,9,15
+PlantCity,absent,5037,without local views,5,5,6,6,15
+PlantCity,absent,5038,without local views,3,6,8,9,15
+PlantCity,absent,5039,without local views,5,7,8,9,15
+PlantWild,four,5100,complete,6,11,14,15,15
+PlantWild,four,5100,without M3 (Q),4,9,11,12,15
+PlantWild,four,5101,complete,7,12,13,13,18
+PlantWild,four,5101,without M3 (Q),6,10,13,14,18
+PlantWild,four,5102,complete,5,10,12,12,16
+PlantWild,four,5102,without M3 (Q),4,6,11,13,16
+PlantWild,four,5103,complete,7,12,13,14,17
+PlantWild,four,5103,without M3 (Q),5,10,11,14,17
+PlantWild,four,5104,complete,7,13,14,14,19
+PlantWild,four,5104,without M3 (Q),6,10,14,15,19
+PlantWild,four,5105,complete,7,12,13,14,18
+PlantWild,four,5105,without M3 (Q),6,8,12,13,18
+PlantWild,four,5106,complete,7,13,13,14,18
+PlantWild,four,5106,without M3 (Q),5,10,14,16,18
+PlantWild,four,5107,complete,7,13,15,15,17
+PlantWild,four,5107,without M3 (Q),5,10,13,14,17
+PlantWild,four,5108,complete,7,10,12,13,17
+PlantWild,four,5108,without M3 (Q),5,9,12,16,17
+PlantWild,four,5109,complete,7,11,12,14,17
+PlantWild,four,5109,without M3 (Q),6,9,12,12,17
+PlantWild,four,5110,complete,6,13,15,16,19
+PlantWild,four,5110,without M3 (Q),6,10,13,16,19
+PlantWild,four,5111,complete,7,13,14,15,18
+PlantWild,four,5111,without M3 (Q),7,11,14,14,18
+PlantWild,four,5112,complete,7,12,13,16,19
+PlantWild,four,5112,without M3 (Q),5,8,12,13,19
+PlantWild,four,5113,complete,7,11,12,13,16
+PlantWild,four,5113,without M3 (Q),6,10,12,12,16
+PlantWild,four,5114,complete,7,10,13,14,18
+PlantWild,four,5114,without M3 (Q),5,9,11,13,18
+PlantWild,four,5115,complete,7,11,12,12,19
+PlantWild,four,5115,without M3 (Q),6,11,13,14,19
+PlantWild,four,5116,complete,7,12,14,16,20
+PlantWild,four,5116,without M3 (Q),6,10,14,16,20
+PlantWild,four,5117,complete,6,11,12,12,14
+PlantWild,four,5117,without M3 (Q),5,8,10,11,14
+PlantWild,four,5118,complete,7,14,15,16,18
+PlantWild,four,5118,without M3 (Q),7,11,12,13,18
+PlantWild,four,5119,complete,7,12,14,16,17
+PlantWild,four,5119,without M3 (Q),5,12,15,15,17
+PlantWild,four,5120,complete,7,14,14,16,19
+PlantWild,four,5120,without M3 (Q),6,11,14,15,19
+PlantWild,four,5121,complete,7,11,12,13,16
+PlantWild,four,5121,without M3 (Q),6,7,11,11,16
+PlantWild,four,5122,complete,5,9,12,14,15
+PlantWild,four,5122,without M3 (Q),4,8,9,11,15
+PlantWild,four,5123,complete,7,12,12,13,16
+PlantWild,four,5123,without M3 (Q),6,10,12,13,16
+PlantWild,four,5124,complete,7,12,14,15,18
+PlantWild,four,5124,without M3 (Q),6,11,13,14,18
+PlantWild,four,5125,complete,7,13,16,17,18
+PlantWild,four,5125,without M3 (Q),7,9,11,14,18
+PlantWild,four,5126,complete,7,11,14,16,18
+PlantWild,four,5126,without M3 (Q),7,11,12,13,18
+PlantWild,four,5127,complete,6,12,13,13,16
+PlantWild,four,5127,without M3 (Q),5,8,12,14,16
+PlantWild,four,5128,complete,6,10,10,11,14
+PlantWild,four,5128,without M3 (Q),5,7,10,11,14
+PlantWild,four,5129,complete,7,11,12,14,17
+PlantWild,four,5129,without M3 (Q),5,9,10,12,17
+PlantWild,four,5130,complete,7,11,12,14,17
+PlantWild,four,5130,without M3 (Q),6,9,11,12,17
+PlantWild,four,5131,complete,7,10,11,13,16
+PlantWild,four,5131,without M3 (Q),6,8,9,11,16
+PlantWild,four,5132,complete,7,12,12,13,18
+PlantWild,four,5132,without M3 (Q),7,11,12,14,18
+PlantWild,four,5133,complete,7,11,14,15,18
+PlantWild,four,5133,without M3 (Q),5,10,11,11,18
+PlantWild,four,5134,complete,7,10,13,14,17
+PlantWild,four,5134,without M3 (Q),6,10,11,12,17
+PlantWild,four,5135,complete,7,10,12,12,16
+PlantWild,four,5135,without M3 (Q),6,9,10,12,16
+PlantWild,four,5136,complete,7,14,14,16,19
+PlantWild,four,5136,without M3 (Q),5,11,14,14,19
+PlantWild,four,5137,complete,7,13,15,15,16
+PlantWild,four,5137,without M3 (Q),6,11,14,16,16
+PlantWild,four,5138,complete,7,12,13,13,16
+PlantWild,four,5138,without M3 (Q),5,10,12,13,16
+PlantWild,four,5139,complete,6,9,9,10,15
+PlantWild,four,5139,without M3 (Q),3,9,10,12,15
+PlantWild,one,5100,complete,4,6,8,10,15
+PlantWild,one,5100,without M3 (Q),2,3,4,5,15
+PlantWild,one,5101,complete,6,7,9,11,18
+PlantWild,one,5101,without M3 (Q),4,4,6,8,18
+PlantWild,one,5102,complete,3,7,9,9,16
+PlantWild,one,5102,without M3 (Q),3,5,6,8,16
+PlantWild,one,5103,complete,5,6,8,10,17
+PlantWild,one,5103,without M3 (Q),4,5,5,7,17
+PlantWild,one,5104,complete,6,11,11,11,19
+PlantWild,one,5104,without M3 (Q),5,10,11,12,19
+PlantWild,one,5105,complete,5,9,10,12,18
+PlantWild,one,5105,without M3 (Q),3,4,6,7,18
+PlantWild,one,5106,complete,5,8,10,10,18
+PlantWild,one,5106,without M3 (Q),4,8,11,11,18
+PlantWild,one,5107,complete,5,7,9,9,17
+PlantWild,one,5107,without M3 (Q),4,6,8,8,17
+PlantWild,one,5108,complete,4,8,8,9,17
+PlantWild,one,5108,without M3 (Q),4,6,7,9,17
+PlantWild,one,5109,complete,5,8,9,10,17
+PlantWild,one,5109,without M3 (Q),4,5,7,7,17
+PlantWild,one,5110,complete,5,10,12,12,19
+PlantWild,one,5110,without M3 (Q),5,8,10,10,19
+PlantWild,one,5111,complete,7,12,12,12,18
+PlantWild,one,5111,without M3 (Q),6,8,8,10,18
+PlantWild,one,5112,complete,6,7,9,10,19
+PlantWild,one,5112,without M3 (Q),2,3,7,7,19
+PlantWild,one,5113,complete,7,9,9,9,16
+PlantWild,one,5113,without M3 (Q),4,8,9,10,16
+PlantWild,one,5114,complete,5,6,7,9,18
+PlantWild,one,5114,without M3 (Q),4,5,6,6,18
+PlantWild,one,5115,complete,7,10,11,11,19
+PlantWild,one,5115,without M3 (Q),7,8,10,10,19
+PlantWild,one,5116,complete,7,8,9,9,20
+PlantWild,one,5116,without M3 (Q),6,9,12,13,20
+PlantWild,one,5117,complete,4,6,7,8,14
+PlantWild,one,5117,without M3 (Q),2,6,7,8,14
+PlantWild,one,5118,complete,5,7,10,10,18
+PlantWild,one,5118,without M3 (Q),5,7,9,10,18
+PlantWild,one,5119,complete,6,10,10,10,17
+PlantWild,one,5119,without M3 (Q),4,7,8,9,17
+PlantWild,one,5120,complete,7,9,10,10,19
+PlantWild,one,5120,without M3 (Q),5,7,9,9,19
+PlantWild,one,5121,complete,6,9,10,12,16
+PlantWild,one,5121,without M3 (Q),2,3,5,7,16
+PlantWild,one,5122,complete,4,8,9,9,15
+PlantWild,one,5122,without M3 (Q),3,6,7,8,15
+PlantWild,one,5123,complete,5,6,7,7,16
+PlantWild,one,5123,without M3 (Q),3,5,6,6,16
+PlantWild,one,5124,complete,5,8,9,9,18
+PlantWild,one,5124,without M3 (Q),6,8,8,10,18
+PlantWild,one,5125,complete,7,11,14,15,18
+PlantWild,one,5125,without M3 (Q),7,9,11,12,18
+PlantWild,one,5126,complete,7,9,10,10,18
+PlantWild,one,5126,without M3 (Q),3,5,5,6,18
+PlantWild,one,5127,complete,4,7,8,8,16
+PlantWild,one,5127,without M3 (Q),4,7,8,10,16
+PlantWild,one,5128,complete,5,8,9,9,14
+PlantWild,one,5128,without M3 (Q),4,5,6,7,14
+PlantWild,one,5129,complete,6,8,9,9,17
+PlantWild,one,5129,without M3 (Q),3,5,5,6,17
+PlantWild,one,5130,complete,5,5,6,7,17
+PlantWild,one,5130,without M3 (Q),4,5,5,6,17
+PlantWild,one,5131,complete,4,5,7,7,16
+PlantWild,one,5131,without M3 (Q),4,5,5,5,16
+PlantWild,one,5132,complete,5,9,10,10,18
+PlantWild,one,5132,without M3 (Q),4,7,7,8,18
+PlantWild,one,5133,complete,6,6,7,8,18
+PlantWild,one,5133,without M3 (Q),5,7,7,7,18
+PlantWild,one,5134,complete,6,9,12,12,17
+PlantWild,one,5134,without M3 (Q),4,8,11,12,17
+PlantWild,one,5135,complete,4,6,7,7,16
+PlantWild,one,5135,without M3 (Q),4,6,7,8,16
+PlantWild,one,5136,complete,7,10,10,11,19
+PlantWild,one,5136,without M3 (Q),3,8,10,10,19
+PlantWild,one,5137,complete,6,9,12,12,16
+PlantWild,one,5137,without M3 (Q),4,7,9,9,16
+PlantWild,one,5138,complete,5,6,9,9,16
+PlantWild,one,5138,without M3 (Q),2,5,6,7,16
+PlantWild,one,5139,complete,5,5,5,5,15
+PlantWild,one,5139,without M3 (Q),1,4,6,6,15
+PlantWild,absent,5100,complete,2,4,5,6,7
+PlantWild,absent,5100,without M3 (Q),2,2,4,4,7
+PlantWild,absent,5101,complete,5,6,6,6,9
+PlantWild,absent,5101,without M3 (Q),4,5,5,5,9
+PlantWild,absent,5102,complete,3,5,5,6,8
+PlantWild,absent,5102,without M3 (Q),2,4,5,6,8
+PlantWild,absent,5103,complete,5,5,6,6,9
+PlantWild,absent,5103,without M3 (Q),4,4,5,5,9
+PlantWild,absent,5104,complete,6,6,7,7,9
+PlantWild,absent,5104,without M3 (Q),5,6,6,6,9
+PlantWild,absent,5105,complete,4,5,6,8,9
+PlantWild,absent,5105,without M3 (Q),2,3,4,5,9
+PlantWild,absent,5106,complete,5,7,7,8,9
+PlantWild,absent,5106,without M3 (Q),4,7,8,8,9
+PlantWild,absent,5107,complete,4,5,5,6,9
+PlantWild,absent,5107,without M3 (Q),3,4,5,5,9
+PlantWild,absent,5108,complete,4,5,5,6,9
+PlantWild,absent,5108,without M3 (Q),2,4,6,7,9
+PlantWild,absent,5109,complete,5,6,7,8,9
+PlantWild,absent,5109,without M3 (Q),5,6,6,6,9
+PlantWild,absent,5110,complete,5,5,6,6,9
+PlantWild,absent,5110,without M3 (Q),4,5,6,6,9
+PlantWild,absent,5111,complete,4,6,7,7,9
+PlantWild,absent,5111,without M3 (Q),3,5,7,7,9
+PlantWild,absent,5112,complete,6,7,9,9,9
+PlantWild,absent,5112,without M3 (Q),3,5,6,7,9
+PlantWild,absent,5113,complete,5,6,6,6,8
+PlantWild,absent,5113,without M3 (Q),5,6,6,6,8
+PlantWild,absent,5114,complete,2,5,6,6,9
+PlantWild,absent,5114,without M3 (Q),2,3,4,5,9
+PlantWild,absent,5115,complete,4,4,4,4,9
+PlantWild,absent,5115,without M3 (Q),3,4,4,5,9
+PlantWild,absent,5116,complete,5,5,6,7,10
+PlantWild,absent,5116,without M3 (Q),4,5,6,6,10
+PlantWild,absent,5117,complete,3,5,5,6,7
+PlantWild,absent,5117,without M3 (Q),2,4,5,7,7
+PlantWild,absent,5118,complete,5,7,8,8,9
+PlantWild,absent,5118,without M3 (Q),4,4,6,6,9
+PlantWild,absent,5119,complete,4,5,5,6,9
+PlantWild,absent,5119,without M3 (Q),2,6,6,6,9
+PlantWild,absent,5120,complete,5,6,6,6,9
+PlantWild,absent,5120,without M3 (Q),4,5,5,5,9
+PlantWild,absent,5121,complete,3,4,4,4,8
+PlantWild,absent,5121,without M3 (Q),2,2,2,4,8
+PlantWild,absent,5122,complete,5,6,7,7,7
+PlantWild,absent,5122,without M3 (Q),4,5,5,5,7
+PlantWild,absent,5123,complete,2,3,3,4,8
+PlantWild,absent,5123,without M3 (Q),1,2,3,3,8
+PlantWild,absent,5124,complete,5,6,7,7,9
+PlantWild,absent,5124,without M3 (Q),5,6,6,6,9
+PlantWild,absent,5125,complete,5,6,8,8,9
+PlantWild,absent,5125,without M3 (Q),2,4,5,5,9
+PlantWild,absent,5126,complete,3,5,6,6,9
+PlantWild,absent,5126,without M3 (Q),3,4,4,5,9
+PlantWild,absent,5127,complete,4,5,6,6,8
+PlantWild,absent,5127,without M3 (Q),3,5,5,5,8
+PlantWild,absent,5128,complete,3,4,4,4,7
+PlantWild,absent,5128,without M3 (Q),3,3,4,5,7
+PlantWild,absent,5129,complete,4,4,6,6,9
+PlantWild,absent,5129,without M3 (Q),3,3,4,4,9
+PlantWild,absent,5130,complete,6,7,7,7,9
+PlantWild,absent,5130,without M3 (Q),3,4,6,7,9
+PlantWild,absent,5131,complete,5,6,7,7,8
+PlantWild,absent,5131,without M3 (Q),4,5,5,6,8
+PlantWild,absent,5132,complete,5,6,6,6,9
+PlantWild,absent,5132,without M3 (Q),4,5,5,6,9
+PlantWild,absent,5133,complete,4,4,4,6,9
+PlantWild,absent,5133,without M3 (Q),2,4,4,4,9
+PlantWild,absent,5134,complete,5,8,9,9,9
+PlantWild,absent,5134,without M3 (Q),4,6,8,9,9
+PlantWild,absent,5135,complete,3,4,5,5,8
+PlantWild,absent,5135,without M3 (Q),3,3,4,5,8
+PlantWild,absent,5136,complete,3,5,5,5,9
+PlantWild,absent,5136,without M3 (Q),2,4,4,4,9
+PlantWild,absent,5137,complete,5,5,6,6,8
+PlantWild,absent,5137,without M3 (Q),3,5,6,7,8
+PlantWild,absent,5138,complete,5,5,6,6,8
+PlantWild,absent,5138,without M3 (Q),3,5,5,5,8
+PlantWild,absent,5139,complete,3,3,3,4,7
+PlantWild,absent,5139,without M3 (Q),0,1,1,1,7
+PlantWild,four,5100,names only,5,9,10,11,15
+PlantWild,four,5101,names only,6,9,13,14,18
+PlantWild,four,5102,names only,3,6,7,7,16
+PlantWild,four,5103,names only,6,9,11,14,17
+PlantWild,four,5104,names only,6,9,12,14,19
+PlantWild,four,5105,names only,6,11,12,14,18
+PlantWild,four,5106,names only,6,8,11,15,18
+PlantWild,four,5107,names only,6,9,13,15,17
+PlantWild,four,5108,names only,6,8,12,12,17
+PlantWild,four,5109,names only,6,9,11,11,17
+PlantWild,four,5110,names only,7,11,14,14,19
+PlantWild,four,5111,names only,7,11,13,14,18
+PlantWild,four,5112,names only,6,9,11,12,19
+PlantWild,four,5113,names only,7,9,10,10,16
+PlantWild,four,5114,names only,5,7,9,10,18
+PlantWild,four,5115,names only,7,9,11,13,19
+PlantWild,four,5116,names only,6,11,14,15,20
+PlantWild,four,5117,names only,3,5,7,9,14
+PlantWild,four,5118,names only,7,9,13,14,18
+PlantWild,four,5119,names only,7,10,12,14,17
+PlantWild,four,5120,names only,7,11,14,16,19
+PlantWild,four,5121,names only,3,6,8,8,16
+PlantWild,four,5122,names only,4,7,9,10,15
+PlantWild,four,5123,names only,5,8,9,11,16
+PlantWild,four,5124,names only,6,11,13,16,18
+PlantWild,four,5125,names only,6,8,8,10,18
+PlantWild,four,5126,names only,7,9,10,11,18
+PlantWild,four,5127,names only,5,8,11,13,16
+PlantWild,four,5128,names only,5,7,7,9,14
+PlantWild,four,5129,names only,5,7,8,8,17
+PlantWild,four,5130,names only,5,7,11,12,17
+PlantWild,four,5131,names only,4,8,10,12,16
+PlantWild,four,5132,names only,6,8,11,13,18
+PlantWild,four,5133,names only,6,9,12,13,18
+PlantWild,four,5134,names only,6,7,11,12,17
+PlantWild,four,5135,names only,5,9,11,12,16
+PlantWild,four,5136,names only,6,10,14,14,19
+PlantWild,four,5137,names only,5,10,11,14,16
+PlantWild,four,5138,names only,5,8,12,14,16
+PlantWild,four,5139,names only,5,8,9,10,15
+PlantWild,one,5100,names only,2,3,4,5,15
+PlantWild,one,5101,names only,4,6,6,6,18
+PlantWild,one,5102,names only,3,5,6,6,16
+PlantWild,one,5103,names only,4,5,7,7,17
+PlantWild,one,5104,names only,6,8,9,9,19
+PlantWild,one,5105,names only,5,7,7,8,18
+PlantWild,one,5106,names only,4,5,7,9,18
+PlantWild,one,5107,names only,5,5,5,6,17
+PlantWild,one,5108,names only,4,6,7,8,17
+PlantWild,one,5109,names only,4,5,5,9,17
+PlantWild,one,5110,names only,6,7,7,10,19
+PlantWild,one,5111,names only,6,9,11,11,18
+PlantWild,one,5112,names only,5,7,7,7,19
+PlantWild,one,5113,names only,5,8,8,8,16
+PlantWild,one,5114,names only,4,5,5,7,18
+PlantWild,one,5115,names only,6,7,8,9,19
+PlantWild,one,5116,names only,5,8,8,10,20
+PlantWild,one,5117,names only,3,5,5,6,14
+PlantWild,one,5118,names only,4,5,6,9,18
+PlantWild,one,5119,names only,5,6,7,7,17
+PlantWild,one,5120,names only,7,8,8,9,19
+PlantWild,one,5121,names only,1,2,3,4,16
+PlantWild,one,5122,names only,3,6,7,7,15
+PlantWild,one,5123,names only,4,4,4,6,16
+PlantWild,one,5124,names only,6,7,8,8,18
+PlantWild,one,5125,names only,6,7,7,7,18
+PlantWild,one,5126,names only,5,6,7,7,18
+PlantWild,one,5127,names only,4,6,6,8,16
+PlantWild,one,5128,names only,1,3,4,5,14
+PlantWild,one,5129,names only,3,4,5,6,17
+PlantWild,one,5130,names only,4,5,6,6,17
+PlantWild,one,5131,names only,3,4,4,4,16
+PlantWild,one,5132,names only,4,5,6,7,18
+PlantWild,one,5133,names only,5,7,7,7,18
+PlantWild,one,5134,names only,5,7,9,10,17
+PlantWild,one,5135,names only,3,5,5,5,16
+PlantWild,one,5136,names only,4,6,7,8,19
+PlantWild,one,5137,names only,4,6,6,7,16
+PlantWild,one,5138,names only,2,4,4,4,16
+PlantWild,one,5139,names only,2,3,3,5,15
+PlantWild,absent,5100,names only,1,2,4,4,7
+PlantWild,absent,5101,names only,4,4,4,5,9
+PlantWild,absent,5102,names only,2,3,4,4,8
+PlantWild,absent,5103,names only,5,5,5,6,9
+PlantWild,absent,5104,names only,4,5,5,6,9
+PlantWild,absent,5105,names only,4,5,6,6,9
+PlantWild,absent,5106,names only,4,5,6,7,9
+PlantWild,absent,5107,names only,4,4,6,6,9
+PlantWild,absent,5108,names only,3,4,5,5,9
+PlantWild,absent,5109,names only,5,6,6,6,9
+PlantWild,absent,5110,names only,3,3,4,5,9
+PlantWild,absent,5111,names only,4,5,5,6,9
+PlantWild,absent,5112,names only,5,6,6,6,9
+PlantWild,absent,5113,names only,4,6,6,6,8
+PlantWild,absent,5114,names only,1,2,4,5,9
+PlantWild,absent,5115,names only,3,3,3,4,9
+PlantWild,absent,5116,names only,4,5,6,6,10
+PlantWild,absent,5117,names only,2,3,4,5,7
+PlantWild,absent,5118,names only,2,4,6,7,9
+PlantWild,absent,5119,names only,3,5,5,6,9
+PlantWild,absent,5120,names only,4,4,6,7,9
+PlantWild,absent,5121,names only,1,2,2,2,8
+PlantWild,absent,5122,names only,4,4,4,4,7
+PlantWild,absent,5123,names only,2,2,2,2,8
+PlantWild,absent,5124,names only,4,4,5,5,9
+PlantWild,absent,5125,names only,2,3,4,5,9
+PlantWild,absent,5126,names only,4,4,4,4,9
+PlantWild,absent,5127,names only,3,3,3,4,8
+PlantWild,absent,5128,names only,3,4,4,4,7
+PlantWild,absent,5129,names only,3,4,4,5,9
+PlantWild,absent,5130,names only,3,4,5,5,9
+PlantWild,absent,5131,names only,4,6,6,7,8
+PlantWild,absent,5132,names only,4,5,5,6,9
+PlantWild,absent,5133,names only,4,6,6,6,9
+PlantWild,absent,5134,names only,4,5,6,7,9
+PlantWild,absent,5135,names only,1,2,2,2,8
+PlantWild,absent,5136,names only,2,3,4,5,9
+PlantWild,absent,5137,names only,2,4,5,6,8
+PlantWild,absent,5138,names only,2,4,4,4,8
+PlantWild,absent,5139,names only,0,0,1,2,7
+PlantWild,four,5100,without causal agent,6,9,12,14,15
+PlantWild,four,5101,without causal agent,7,10,13,13,18
+PlantWild,four,5102,without causal agent,6,9,11,11,16
+PlantWild,four,5103,without causal agent,7,12,14,15,17
+PlantWild,four,5104,without causal agent,7,13,14,15,19
+PlantWild,four,5105,without causal agent,7,9,10,11,18
+PlantWild,four,5106,without causal agent,7,11,12,12,18
+PlantWild,four,5107,without causal agent,7,12,13,13,17
+PlantWild,four,5108,without causal agent,6,9,11,12,17
+PlantWild,four,5109,without causal agent,6,11,11,11,17
+PlantWild,four,5110,without causal agent,7,14,15,16,19
+PlantWild,four,5111,without causal agent,7,12,15,15,18
+PlantWild,four,5112,without causal agent,7,11,12,12,19
+PlantWild,four,5113,without causal agent,7,9,9,10,16
+PlantWild,four,5114,without causal agent,6,7,8,12,18
+PlantWild,four,5115,without causal agent,7,10,11,12,19
+PlantWild,four,5116,without causal agent,7,13,14,16,20
+PlantWild,four,5117,without causal agent,7,8,9,10,14
+PlantWild,four,5118,without causal agent,7,12,14,14,18
+PlantWild,four,5119,without causal agent,7,14,15,16,17
+PlantWild,four,5120,without causal agent,7,13,13,15,19
+PlantWild,four,5121,without causal agent,7,9,11,12,16
+PlantWild,four,5122,without causal agent,6,9,10,13,15
+PlantWild,four,5123,without causal agent,7,10,10,11,16
+PlantWild,four,5124,without causal agent,7,13,14,14,18
+PlantWild,four,5125,without causal agent,7,11,14,16,18
+PlantWild,four,5126,without causal agent,7,11,13,14,18
+PlantWild,four,5127,without causal agent,6,10,13,13,16
+PlantWild,four,5128,without causal agent,5,8,10,11,14
+PlantWild,four,5129,without causal agent,7,10,11,12,17
+PlantWild,four,5130,without causal agent,7,10,11,12,17
+PlantWild,four,5131,without causal agent,7,11,13,13,16
+PlantWild,four,5132,without causal agent,6,10,12,12,18
+PlantWild,four,5133,without causal agent,7,11,12,13,18
+PlantWild,four,5134,without causal agent,5,9,10,12,17
+PlantWild,four,5135,without causal agent,7,10,11,12,16
+PlantWild,four,5136,without causal agent,7,11,14,15,19
+PlantWild,four,5137,without causal agent,7,12,14,15,16
+PlantWild,four,5138,without causal agent,7,10,11,13,16
+PlantWild,four,5139,without causal agent,6,8,10,11,15
+PlantWild,one,5100,without causal agent,5,7,7,8,15
+PlantWild,one,5101,without causal agent,6,7,10,10,18
+PlantWild,one,5102,without causal agent,5,8,8,9,16
+PlantWild,one,5103,without causal agent,3,5,7,9,17
+PlantWild,one,5104,without causal agent,7,9,11,11,19
+PlantWild,one,5105,without causal agent,6,8,10,10,18
+PlantWild,one,5106,without causal agent,6,8,8,8,18
+PlantWild,one,5107,without causal agent,5,6,7,7,17
+PlantWild,one,5108,without causal agent,4,5,6,6,17
+PlantWild,one,5109,without causal agent,5,7,7,7,17
+PlantWild,one,5110,without causal agent,6,10,11,12,19
+PlantWild,one,5111,without causal agent,6,11,12,12,18
+PlantWild,one,5112,without causal agent,6,7,7,9,19
+PlantWild,one,5113,without causal agent,6,8,8,8,16
+PlantWild,one,5114,without causal agent,4,6,6,6,18
+PlantWild,one,5115,without causal agent,7,10,11,11,19
+PlantWild,one,5116,without causal agent,6,9,10,10,20
+PlantWild,one,5117,without causal agent,5,7,7,7,14
+PlantWild,one,5118,without causal agent,5,8,10,10,18
+PlantWild,one,5119,without causal agent,6,9,10,10,17
+PlantWild,one,5120,without causal agent,7,10,10,10,19
+PlantWild,one,5121,without causal agent,4,6,7,10,16
+PlantWild,one,5122,without causal agent,5,7,7,7,15
+PlantWild,one,5123,without causal agent,5,5,6,6,16
+PlantWild,one,5124,without causal agent,5,10,10,10,18
+PlantWild,one,5125,without causal agent,7,9,12,13,18
+PlantWild,one,5126,without causal agent,5,6,7,9,18
+PlantWild,one,5127,without causal agent,5,6,7,8,16
+PlantWild,one,5128,without causal agent,4,7,9,9,14
+PlantWild,one,5129,without causal agent,5,8,8,8,17
+PlantWild,one,5130,without causal agent,4,6,6,8,17
+PlantWild,one,5131,without causal agent,5,5,6,7,16
+PlantWild,one,5132,without causal agent,4,5,8,10,18
+PlantWild,one,5133,without causal agent,5,6,7,7,18
+PlantWild,one,5134,without causal agent,5,7,8,8,17
+PlantWild,one,5135,without causal agent,3,4,4,5,16
+PlantWild,one,5136,without causal agent,5,9,10,12,19
+PlantWild,one,5137,without causal agent,5,8,8,9,16
+PlantWild,one,5138,without causal agent,5,7,7,9,16
+PlantWild,one,5139,without causal agent,3,5,6,6,15
+PlantWild,absent,5100,without causal agent,3,4,5,5,7
+PlantWild,absent,5101,without causal agent,4,4,4,5,9
+PlantWild,absent,5102,without causal agent,3,6,6,6,8
+PlantWild,absent,5103,without causal agent,5,5,5,5,9
+PlantWild,absent,5104,without causal agent,6,6,6,6,9
+PlantWild,absent,5105,without causal agent,3,3,4,4,9
+PlantWild,absent,5106,without causal agent,5,6,6,6,9
+PlantWild,absent,5107,without causal agent,3,4,4,5,9
+PlantWild,absent,5108,without causal agent,4,4,5,5,9
+PlantWild,absent,5109,without causal agent,5,6,7,7,9
+PlantWild,absent,5110,without causal agent,5,5,5,5,9
+PlantWild,absent,5111,without causal agent,5,5,5,5,9
+PlantWild,absent,5112,without causal agent,6,6,6,7,9
+PlantWild,absent,5113,without causal agent,4,6,6,6,8
+PlantWild,absent,5114,without causal agent,1,2,3,3,9
+PlantWild,absent,5115,without causal agent,5,5,5,5,9
+PlantWild,absent,5116,without causal agent,4,7,7,7,10
+PlantWild,absent,5117,without causal agent,4,4,5,5,7
+PlantWild,absent,5118,without causal agent,4,7,7,7,9
+PlantWild,absent,5119,without causal agent,4,5,5,5,9
+PlantWild,absent,5120,without causal agent,4,5,5,5,9
+PlantWild,absent,5121,without causal agent,2,2,2,2,8
+PlantWild,absent,5122,without causal agent,3,5,5,5,7
+PlantWild,absent,5123,without causal agent,2,2,2,2,8
+PlantWild,absent,5124,without causal agent,4,7,7,8,9
+PlantWild,absent,5125,without causal agent,4,5,5,5,9
+PlantWild,absent,5126,without causal agent,3,4,4,4,9
+PlantWild,absent,5127,without causal agent,4,4,4,4,8
+PlantWild,absent,5128,without causal agent,3,4,4,4,7
+PlantWild,absent,5129,without causal agent,4,6,6,6,9
+PlantWild,absent,5130,without causal agent,5,5,6,6,9
+PlantWild,absent,5131,without causal agent,5,6,7,7,8
+PlantWild,absent,5132,without causal agent,3,5,5,5,9
+PlantWild,absent,5133,without causal agent,4,5,5,5,9
+PlantWild,absent,5134,without causal agent,4,6,6,7,9
+PlantWild,absent,5135,without causal agent,4,4,4,5,8
+PlantWild,absent,5136,without causal agent,3,4,5,6,9
+PlantWild,absent,5137,without causal agent,3,5,5,5,8
+PlantWild,absent,5138,without causal agent,5,5,5,6,8
+PlantWild,absent,5139,without causal agent,1,2,2,3,7
+PlantWild,four,5100,without symptoms,5,8,10,12,15
+PlantWild,four,5101,without symptoms,6,12,13,13,18
+PlantWild,four,5102,without symptoms,4,9,10,11,16
+PlantWild,four,5103,without symptoms,6,11,13,14,17
+PlantWild,four,5104,without symptoms,7,11,13,14,19
+PlantWild,four,5105,without symptoms,7,12,14,15,18
+PlantWild,four,5106,without symptoms,6,11,13,13,18
+PlantWild,four,5107,without symptoms,7,12,14,14,17
+PlantWild,four,5108,without symptoms,6,11,13,14,17
+PlantWild,four,5109,without symptoms,6,10,13,13,17
+PlantWild,four,5110,without symptoms,6,12,15,16,19
+PlantWild,four,5111,without symptoms,7,12,15,16,18
+PlantWild,four,5112,without symptoms,6,12,13,14,19
+PlantWild,four,5113,without symptoms,7,10,11,11,16
+PlantWild,four,5114,without symptoms,7,12,12,14,18
+PlantWild,four,5115,without symptoms,7,10,12,13,19
+PlantWild,four,5116,without symptoms,7,12,15,15,20
+PlantWild,four,5117,without symptoms,5,8,10,11,14
+PlantWild,four,5118,without symptoms,6,11,13,14,18
+PlantWild,four,5119,without symptoms,6,10,11,13,17
+PlantWild,four,5120,without symptoms,7,14,16,17,19
+PlantWild,four,5121,without symptoms,5,8,11,12,16
+PlantWild,four,5122,without symptoms,5,9,10,11,15
+PlantWild,four,5123,without symptoms,6,10,12,12,16
+PlantWild,four,5124,without symptoms,7,12,14,14,18
+PlantWild,four,5125,without symptoms,6,12,15,16,18
+PlantWild,four,5126,without symptoms,7,11,12,14,18
+PlantWild,four,5127,without symptoms,6,10,11,14,16
+PlantWild,four,5128,without symptoms,6,9,10,10,14
+PlantWild,four,5129,without symptoms,6,9,12,13,17
+PlantWild,four,5130,without symptoms,7,10,11,12,17
+PlantWild,four,5131,without symptoms,7,11,13,14,16
+PlantWild,four,5132,without symptoms,7,10,14,16,18
+PlantWild,four,5133,without symptoms,7,10,13,13,18
+PlantWild,four,5134,without symptoms,6,12,14,14,17
+PlantWild,four,5135,without symptoms,7,11,11,12,16
+PlantWild,four,5136,without symptoms,7,13,15,16,19
+PlantWild,four,5137,without symptoms,6,10,13,14,16
+PlantWild,four,5138,without symptoms,7,11,12,12,16
+PlantWild,four,5139,without symptoms,6,11,12,12,15
+PlantWild,one,5100,without symptoms,3,6,6,7,15
+PlantWild,one,5101,without symptoms,5,7,7,10,18
+PlantWild,one,5102,without symptoms,4,5,6,6,16
+PlantWild,one,5103,without symptoms,5,7,8,8,17
+PlantWild,one,5104,without symptoms,7,8,9,10,19
+PlantWild,one,5105,without symptoms,4,7,8,11,18
+PlantWild,one,5106,without symptoms,4,6,9,10,18
+PlantWild,one,5107,without symptoms,6,8,8,9,17
+PlantWild,one,5108,without symptoms,5,8,9,9,17
+PlantWild,one,5109,without symptoms,5,6,9,10,17
+PlantWild,one,5110,without symptoms,5,8,11,11,19
+PlantWild,one,5111,without symptoms,7,11,11,12,18
+PlantWild,one,5112,without symptoms,5,6,6,6,19
+PlantWild,one,5113,without symptoms,6,8,9,10,16
+PlantWild,one,5114,without symptoms,4,7,8,9,18
+PlantWild,one,5115,without symptoms,7,9,10,10,19
+PlantWild,one,5116,without symptoms,7,9,10,12,20
+PlantWild,one,5117,without symptoms,4,5,7,7,14
+PlantWild,one,5118,without symptoms,5,7,8,9,18
+PlantWild,one,5119,without symptoms,4,6,8,10,17
+PlantWild,one,5120,without symptoms,5,7,9,9,19
+PlantWild,one,5121,without symptoms,4,6,8,10,16
+PlantWild,one,5122,without symptoms,3,7,8,8,15
+PlantWild,one,5123,without symptoms,5,6,7,7,16
+PlantWild,one,5124,without symptoms,4,7,9,9,18
+PlantWild,one,5125,without symptoms,6,11,12,13,18
+PlantWild,one,5126,without symptoms,7,8,9,11,18
+PlantWild,one,5127,without symptoms,5,7,9,10,16
+PlantWild,one,5128,without symptoms,3,6,8,8,14
+PlantWild,one,5129,without symptoms,6,6,8,9,17
+PlantWild,one,5130,without symptoms,5,5,5,6,17
+PlantWild,one,5131,without symptoms,4,6,6,6,16
+PlantWild,one,5132,without symptoms,4,8,9,9,18
+PlantWild,one,5133,without symptoms,6,6,8,9,18
+PlantWild,one,5134,without symptoms,6,8,9,9,17
+PlantWild,one,5135,without symptoms,4,6,6,6,16
+PlantWild,one,5136,without symptoms,5,8,10,12,19
+PlantWild,one,5137,without symptoms,6,6,8,10,16
+PlantWild,one,5138,without symptoms,3,6,6,7,16
+PlantWild,one,5139,without symptoms,4,6,7,8,15
+PlantWild,absent,5100,without symptoms,1,4,4,5,7
+PlantWild,absent,5101,without symptoms,4,5,5,6,9
+PlantWild,absent,5102,without symptoms,2,3,4,4,8
+PlantWild,absent,5103,without symptoms,3,5,6,6,9
+PlantWild,absent,5104,without symptoms,4,6,6,7,9
+PlantWild,absent,5105,without symptoms,3,5,6,7,9
+PlantWild,absent,5106,without symptoms,4,5,7,8,9
+PlantWild,absent,5107,without symptoms,4,6,7,7,9
+PlantWild,absent,5108,without symptoms,5,6,7,8,9
+PlantWild,absent,5109,without symptoms,5,5,6,7,9
+PlantWild,absent,5110,without symptoms,3,4,5,5,9
+PlantWild,absent,5111,without symptoms,5,7,7,7,9
+PlantWild,absent,5112,without symptoms,6,7,8,8,9
+PlantWild,absent,5113,without symptoms,5,6,6,6,8
+PlantWild,absent,5114,without symptoms,3,5,5,5,9
+PlantWild,absent,5115,without symptoms,3,4,4,4,9
+PlantWild,absent,5116,without symptoms,4,5,5,5,10
+PlantWild,absent,5117,without symptoms,2,3,4,6,7
+PlantWild,absent,5118,without symptoms,3,5,6,7,9
+PlantWild,absent,5119,without symptoms,3,4,5,5,9
+PlantWild,absent,5120,without symptoms,5,5,5,6,9
+PlantWild,absent,5121,without symptoms,2,3,3,3,8
+PlantWild,absent,5122,without symptoms,3,5,6,6,7
+PlantWild,absent,5123,without symptoms,3,3,4,5,8
+PlantWild,absent,5124,without symptoms,4,6,6,6,9
+PlantWild,absent,5125,without symptoms,4,7,8,8,9
+PlantWild,absent,5126,without symptoms,4,5,6,7,9
+PlantWild,absent,5127,without symptoms,4,5,5,5,8
+PlantWild,absent,5128,without symptoms,3,4,4,4,7
+PlantWild,absent,5129,without symptoms,4,4,5,6,9
+PlantWild,absent,5130,without symptoms,5,6,6,6,9
+PlantWild,absent,5131,without symptoms,5,7,7,7,8
+PlantWild,absent,5132,without symptoms,3,5,6,6,9
+PlantWild,absent,5133,without symptoms,4,4,6,7,9
+PlantWild,absent,5134,without symptoms,6,6,7,7,9
+PlantWild,absent,5135,without symptoms,2,2,2,2,8
+PlantWild,absent,5136,without symptoms,2,5,5,5,9
+PlantWild,absent,5137,without symptoms,5,5,6,6,8
+PlantWild,absent,5138,without symptoms,3,5,5,6,8
+PlantWild,absent,5139,without symptoms,1,4,4,5,7
+PlantWild,four,5100,symptoms only,4,4,6,7,15
+PlantWild,four,5101,symptoms only,7,9,12,13,18
+PlantWild,four,5102,symptoms only,6,9,9,10,16
+PlantWild,four,5103,symptoms only,5,9,13,15,17
+PlantWild,four,5104,symptoms only,7,9,12,14,19
+PlantWild,four,5105,symptoms only,6,8,9,10,18
+PlantWild,four,5106,symptoms only,7,12,12,12,18
+PlantWild,four,5107,symptoms only,7,10,10,11,17
+PlantWild,four,5108,symptoms only,4,8,9,12,17
+PlantWild,four,5109,symptoms only,6,9,10,11,17
+PlantWild,four,5110,symptoms only,7,11,13,14,19
+PlantWild,four,5111,symptoms only,6,12,12,12,18
+PlantWild,four,5112,symptoms only,7,10,13,13,19
+PlantWild,four,5113,symptoms only,6,8,9,11,16
+PlantWild,four,5114,symptoms only,5,8,9,9,18
+PlantWild,four,5115,symptoms only,6,10,11,12,19
+PlantWild,four,5116,symptoms only,7,11,13,13,20
+PlantWild,four,5117,symptoms only,5,7,9,9,14
+PlantWild,four,5118,symptoms only,7,10,10,12,18
+PlantWild,four,5119,symptoms only,6,10,14,16,17
+PlantWild,four,5120,symptoms only,7,11,12,13,19
+PlantWild,four,5121,symptoms only,7,10,11,11,16
+PlantWild,four,5122,symptoms only,7,10,11,13,15
+PlantWild,four,5123,symptoms only,6,8,9,9,16
+PlantWild,four,5124,symptoms only,7,10,12,13,18
+PlantWild,four,5125,symptoms only,6,10,12,14,18
+PlantWild,four,5126,symptoms only,6,10,12,12,18
+PlantWild,four,5127,symptoms only,7,11,11,11,16
+PlantWild,four,5128,symptoms only,4,7,9,10,14
+PlantWild,four,5129,symptoms only,5,10,11,12,17
+PlantWild,four,5130,symptoms only,7,11,12,12,17
+PlantWild,four,5131,symptoms only,7,10,12,14,16
+PlantWild,four,5132,symptoms only,6,9,11,11,18
+PlantWild,four,5133,symptoms only,7,11,11,11,18
+PlantWild,four,5134,symptoms only,5,7,8,9,17
+PlantWild,four,5135,symptoms only,5,9,9,10,16
+PlantWild,four,5136,symptoms only,7,10,12,13,19
+PlantWild,four,5137,symptoms only,7,10,12,12,16
+PlantWild,four,5138,symptoms only,6,7,8,8,16
+PlantWild,four,5139,symptoms only,4,7,9,11,15
+PlantWild,one,5100,symptoms only,3,3,4,4,15
+PlantWild,one,5101,symptoms only,4,6,7,8,18
+PlantWild,one,5102,symptoms only,4,6,7,7,16
+PlantWild,one,5103,symptoms only,4,6,6,6,17
+PlantWild,one,5104,symptoms only,5,10,10,11,19
+PlantWild,one,5105,symptoms only,6,7,7,8,18
+PlantWild,one,5106,symptoms only,5,7,8,8,18
+PlantWild,one,5107,symptoms only,4,5,5,5,17
+PlantWild,one,5108,symptoms only,2,4,5,6,17
+PlantWild,one,5109,symptoms only,3,5,6,6,17
+PlantWild,one,5110,symptoms only,4,7,8,9,19
+PlantWild,one,5111,symptoms only,5,9,10,10,18
+PlantWild,one,5112,symptoms only,4,6,7,8,19
+PlantWild,one,5113,symptoms only,4,7,9,9,16
+PlantWild,one,5114,symptoms only,4,5,6,6,18
+PlantWild,one,5115,symptoms only,5,10,10,10,19
+PlantWild,one,5116,symptoms only,6,9,10,11,20
+PlantWild,one,5117,symptoms only,3,5,5,5,14
+PlantWild,one,5118,symptoms only,6,7,7,7,18
+PlantWild,one,5119,symptoms only,5,7,8,8,17
+PlantWild,one,5120,symptoms only,6,7,9,10,19
+PlantWild,one,5121,symptoms only,3,7,8,8,16
+PlantWild,one,5122,symptoms only,4,5,7,8,15
+PlantWild,one,5123,symptoms only,2,3,3,4,16
+PlantWild,one,5124,symptoms only,4,6,7,7,18
+PlantWild,one,5125,symptoms only,5,7,9,9,18
+PlantWild,one,5126,symptoms only,4,6,8,8,18
+PlantWild,one,5127,symptoms only,5,6,6,6,16
+PlantWild,one,5128,symptoms only,2,3,3,4,14
+PlantWild,one,5129,symptoms only,4,7,7,7,17
+PlantWild,one,5130,symptoms only,3,5,6,7,17
+PlantWild,one,5131,symptoms only,4,4,5,5,16
+PlantWild,one,5132,symptoms only,4,6,7,7,18
+PlantWild,one,5133,symptoms only,5,5,6,7,18
+PlantWild,one,5134,symptoms only,3,5,6,8,17
+PlantWild,one,5135,symptoms only,2,5,6,6,16
+PlantWild,one,5136,symptoms only,6,9,9,10,19
+PlantWild,one,5137,symptoms only,4,6,6,6,16
+PlantWild,one,5138,symptoms only,4,5,6,6,16
+PlantWild,one,5139,symptoms only,2,3,4,4,15
+PlantWild,absent,5100,symptoms only,2,2,3,3,7
+PlantWild,absent,5101,symptoms only,3,4,4,6,9
+PlantWild,absent,5102,symptoms only,4,4,4,4,8
+PlantWild,absent,5103,symptoms only,3,3,3,4,9
+PlantWild,absent,5104,symptoms only,5,6,6,7,9
+PlantWild,absent,5105,symptoms only,2,3,3,3,9
+PlantWild,absent,5106,symptoms only,5,6,6,6,9
+PlantWild,absent,5107,symptoms only,4,4,4,4,9
+PlantWild,absent,5108,symptoms only,2,3,4,4,9
+PlantWild,absent,5109,symptoms only,5,6,7,7,9
+PlantWild,absent,5110,symptoms only,2,5,5,5,9
+PlantWild,absent,5111,symptoms only,2,4,5,5,9
+PlantWild,absent,5112,symptoms only,4,5,6,6,9
+PlantWild,absent,5113,symptoms only,2,4,5,6,8
+PlantWild,absent,5114,symptoms only,1,2,2,3,9
+PlantWild,absent,5115,symptoms only,4,5,5,5,9
+PlantWild,absent,5116,symptoms only,5,7,7,8,10
+PlantWild,absent,5117,symptoms only,3,3,4,4,7
+PlantWild,absent,5118,symptoms only,3,4,4,4,9
+PlantWild,absent,5119,symptoms only,4,6,6,6,9
+PlantWild,absent,5120,symptoms only,5,5,5,5,9
+PlantWild,absent,5121,symptoms only,2,3,3,4,8
+PlantWild,absent,5122,symptoms only,4,4,5,5,7
+PlantWild,absent,5123,symptoms only,2,3,3,3,8
+PlantWild,absent,5124,symptoms only,4,6,6,6,9
+PlantWild,absent,5125,symptoms only,2,3,3,4,9
+PlantWild,absent,5126,symptoms only,3,4,5,5,9
+PlantWild,absent,5127,symptoms only,2,3,3,4,8
+PlantWild,absent,5128,symptoms only,3,3,4,4,7
+PlantWild,absent,5129,symptoms only,3,5,5,5,9
+PlantWild,absent,5130,symptoms only,3,5,5,6,9
+PlantWild,absent,5131,symptoms only,4,5,5,5,8
+PlantWild,absent,5132,symptoms only,4,4,4,5,9
+PlantWild,absent,5133,symptoms only,3,3,3,4,9
+PlantWild,absent,5134,symptoms only,3,4,4,5,9
+PlantWild,absent,5135,symptoms only,2,4,4,4,8
+PlantWild,absent,5136,symptoms only,2,3,4,4,9
+PlantWild,absent,5137,symptoms only,3,3,4,4,8
+PlantWild,absent,5138,symptoms only,3,3,3,3,8
+PlantWild,absent,5139,symptoms only,2,2,2,2,7
+PlantWild,four,5100,causal agent only,4,10,11,11,15
+PlantWild,four,5101,causal agent only,7,10,14,14,18
+PlantWild,four,5102,causal agent only,6,9,11,13,16
+PlantWild,four,5103,causal agent only,7,11,13,13,17
+PlantWild,four,5104,causal agent only,7,11,13,16,19
+PlantWild,four,5105,causal agent only,5,9,12,13,18
+PlantWild,four,5106,causal agent only,6,8,10,13,18
+PlantWild,four,5107,causal agent only,7,11,14,15,17
+PlantWild,four,5108,causal agent only,5,9,12,13,17
+PlantWild,four,5109,causal agent only,6,7,11,13,17
+PlantWild,four,5110,causal agent only,6,12,14,16,19
+PlantWild,four,5111,causal agent only,7,11,13,15,18
+PlantWild,four,5112,causal agent only,7,12,14,14,19
+PlantWild,four,5113,causal agent only,5,11,13,13,16
+PlantWild,four,5114,causal agent only,6,11,12,13,18
+PlantWild,four,5115,causal agent only,6,9,12,15,19
+PlantWild,four,5116,causal agent only,7,11,15,15,20
+PlantWild,four,5117,causal agent only,5,8,10,12,14
+PlantWild,four,5118,causal agent only,5,9,11,11,18
+PlantWild,four,5119,causal agent only,5,6,9,11,17
+PlantWild,four,5120,causal agent only,7,12,13,13,19
+PlantWild,four,5121,causal agent only,4,8,10,14,16
+PlantWild,four,5122,causal agent only,4,7,8,9,15
+PlantWild,four,5123,causal agent only,4,10,12,12,16
+PlantWild,four,5124,causal agent only,7,10,12,13,18
+PlantWild,four,5125,causal agent only,6,11,14,15,18
+PlantWild,four,5126,causal agent only,6,10,13,14,18
+PlantWild,four,5127,causal agent only,6,10,13,14,16
+PlantWild,four,5128,causal agent only,7,8,9,9,14
+PlantWild,four,5129,causal agent only,5,10,12,13,17
+PlantWild,four,5130,causal agent only,7,9,10,12,17
+PlantWild,four,5131,causal agent only,5,8,8,10,16
+PlantWild,four,5132,causal agent only,6,10,13,13,18
+PlantWild,four,5133,causal agent only,6,12,13,13,18
+PlantWild,four,5134,causal agent only,6,9,10,12,17
+PlantWild,four,5135,causal agent only,4,9,10,11,16
+PlantWild,four,5136,causal agent only,7,11,12,13,19
+PlantWild,four,5137,causal agent only,6,11,12,13,16
+PlantWild,four,5138,causal agent only,7,11,13,13,16
+PlantWild,four,5139,causal agent only,4,7,8,12,15
+PlantWild,one,5100,causal agent only,3,6,7,8,15
+PlantWild,one,5101,causal agent only,3,4,5,6,18
+PlantWild,one,5102,causal agent only,4,4,5,8,16
+PlantWild,one,5103,causal agent only,4,5,7,7,17
+PlantWild,one,5104,causal agent only,4,6,6,6,19
+PlantWild,one,5105,causal agent only,3,7,7,8,18
+PlantWild,one,5106,causal agent only,4,5,5,5,18
+PlantWild,one,5107,causal agent only,4,5,6,6,17
+PlantWild,one,5108,causal agent only,4,6,8,9,17
+PlantWild,one,5109,causal agent only,3,3,9,9,17
+PlantWild,one,5110,causal agent only,5,7,8,9,19
+PlantWild,one,5111,causal agent only,5,9,9,9,18
+PlantWild,one,5112,causal agent only,6,7,7,7,19
+PlantWild,one,5113,causal agent only,4,6,7,8,16
+PlantWild,one,5114,causal agent only,4,5,7,8,18
+PlantWild,one,5115,causal agent only,5,6,9,10,19
+PlantWild,one,5116,causal agent only,6,7,8,8,20
+PlantWild,one,5117,causal agent only,2,4,4,6,14
+PlantWild,one,5118,causal agent only,4,5,5,6,18
+PlantWild,one,5119,causal agent only,3,4,4,6,17
+PlantWild,one,5120,causal agent only,3,7,7,8,19
+PlantWild,one,5121,causal agent only,2,2,4,5,16
+PlantWild,one,5122,causal agent only,3,5,5,6,15
+PlantWild,one,5123,causal agent only,4,7,7,7,16
+PlantWild,one,5124,causal agent only,2,2,4,5,18
+PlantWild,one,5125,causal agent only,5,8,9,12,18
+PlantWild,one,5126,causal agent only,4,6,7,7,18
+PlantWild,one,5127,causal agent only,5,6,7,8,16
+PlantWild,one,5128,causal agent only,3,4,4,4,14
+PlantWild,one,5129,causal agent only,3,6,8,8,17
+PlantWild,one,5130,causal agent only,3,5,6,6,17
+PlantWild,one,5131,causal agent only,3,3,4,5,16
+PlantWild,one,5132,causal agent only,4,5,5,7,18
+PlantWild,one,5133,causal agent only,6,8,8,8,18
+PlantWild,one,5134,causal agent only,5,7,9,9,17
+PlantWild,one,5135,causal agent only,2,5,5,5,16
+PlantWild,one,5136,causal agent only,4,7,7,7,19
+PlantWild,one,5137,causal agent only,5,7,8,8,16
+PlantWild,one,5138,causal agent only,3,6,7,8,16
+PlantWild,one,5139,causal agent only,3,4,5,5,15
+PlantWild,absent,5100,causal agent only,1,3,3,3,7
+PlantWild,absent,5101,causal agent only,3,4,5,7,9
+PlantWild,absent,5102,causal agent only,2,3,5,6,8
+PlantWild,absent,5103,causal agent only,4,5,7,7,9
+PlantWild,absent,5104,causal agent only,5,5,5,5,9
+PlantWild,absent,5105,causal agent only,2,4,6,7,9
+PlantWild,absent,5106,causal agent only,4,5,5,5,9
+PlantWild,absent,5107,causal agent only,4,4,4,5,9
+PlantWild,absent,5108,causal agent only,3,4,6,6,9
+PlantWild,absent,5109,causal agent only,4,4,4,6,9
+PlantWild,absent,5110,causal agent only,3,4,4,5,9
+PlantWild,absent,5111,causal agent only,3,5,6,7,9
+PlantWild,absent,5112,causal agent only,7,7,7,7,9
+PlantWild,absent,5113,causal agent only,5,5,5,5,8
+PlantWild,absent,5114,causal agent only,3,5,5,5,9
+PlantWild,absent,5115,causal agent only,1,2,3,4,9
+PlantWild,absent,5116,causal agent only,3,4,4,4,10
+PlantWild,absent,5117,causal agent only,2,3,3,3,7
+PlantWild,absent,5118,causal agent only,3,4,5,5,9
+PlantWild,absent,5119,causal agent only,2,4,5,5,9
+PlantWild,absent,5120,causal agent only,4,7,7,7,9
+PlantWild,absent,5121,causal agent only,2,3,3,4,8
+PlantWild,absent,5122,causal agent only,3,4,4,5,7
+PlantWild,absent,5123,causal agent only,2,3,4,5,8
+PlantWild,absent,5124,causal agent only,4,4,5,5,9
+PlantWild,absent,5125,causal agent only,4,6,8,8,9
+PlantWild,absent,5126,causal agent only,3,4,4,4,9
+PlantWild,absent,5127,causal agent only,4,5,5,5,8
+PlantWild,absent,5128,causal agent only,4,4,4,4,7
+PlantWild,absent,5129,causal agent only,3,4,5,5,9
+PlantWild,absent,5130,causal agent only,3,5,6,6,9
+PlantWild,absent,5131,causal agent only,4,4,5,6,8
+PlantWild,absent,5132,causal agent only,3,5,5,6,9
+PlantWild,absent,5133,causal agent only,4,4,4,4,9
+PlantWild,absent,5134,causal agent only,5,5,6,6,9
+PlantWild,absent,5135,causal agent only,2,3,3,3,8
+PlantWild,absent,5136,causal agent only,2,4,4,4,9
+PlantWild,absent,5137,causal agent only,3,4,4,4,8
+PlantWild,absent,5138,causal agent only,2,4,5,5,8
+PlantWild,absent,5139,causal agent only,1,2,2,4,7
+PlantWild,four,5100,without local views,6,10,13,14,15
+PlantWild,four,5101,without local views,7,12,13,13,18
+PlantWild,four,5102,without local views,5,11,12,12,16
+PlantWild,four,5103,without local views,6,12,15,16,17
+PlantWild,four,5104,without local views,7,12,14,15,19
+PlantWild,four,5105,without local views,6,10,14,16,18
+PlantWild,four,5106,without local views,7,12,14,17,18
+PlantWild,four,5107,without local views,7,13,14,15,17
+PlantWild,four,5108,without local views,5,10,11,13,17
+PlantWild,four,5109,without local views,7,12,14,14,17
+PlantWild,four,5110,without local views,6,13,15,16,19
+PlantWild,four,5111,without local views,7,13,14,15,18
+PlantWild,four,5112,without local views,7,12,13,13,19
+PlantWild,four,5113,without local views,7,11,11,11,16
+PlantWild,four,5114,without local views,7,12,14,16,18
+PlantWild,four,5115,without local views,7,12,12,15,19
+PlantWild,four,5116,without local views,7,12,16,17,20
+PlantWild,four,5117,without local views,7,9,9,10,14
+PlantWild,four,5118,without local views,7,12,15,16,18
+PlantWild,four,5119,without local views,7,12,13,15,17
+PlantWild,four,5120,without local views,7,14,15,16,19
+PlantWild,four,5121,without local views,6,10,11,12,16
+PlantWild,four,5122,without local views,5,9,13,14,15
+PlantWild,four,5123,without local views,7,11,12,13,16
+PlantWild,four,5124,without local views,7,12,14,15,18
+PlantWild,four,5125,without local views,7,13,16,16,18
+PlantWild,four,5126,without local views,7,11,13,16,18
+PlantWild,four,5127,without local views,6,11,13,13,16
+PlantWild,four,5128,without local views,7,9,10,11,14
+PlantWild,four,5129,without local views,6,9,12,13,17
+PlantWild,four,5130,without local views,7,11,12,13,17
+PlantWild,four,5131,without local views,7,10,13,15,16
+PlantWild,four,5132,without local views,7,12,12,14,18
+PlantWild,four,5133,without local views,7,11,13,14,18
+PlantWild,four,5134,without local views,7,9,13,15,17
+PlantWild,four,5135,without local views,7,10,11,12,16
+PlantWild,four,5136,without local views,7,14,15,15,19
+PlantWild,four,5137,without local views,7,13,15,15,16
+PlantWild,four,5138,without local views,7,12,13,13,16
+PlantWild,four,5139,without local views,5,10,12,12,15
+PlantWild,one,5100,without local views,4,6,8,10,15
+PlantWild,one,5101,without local views,5,7,8,10,18
+PlantWild,one,5102,without local views,4,7,9,9,16
+PlantWild,one,5103,without local views,4,7,7,8,17
+PlantWild,one,5104,without local views,7,10,11,11,19
+PlantWild,one,5105,without local views,4,9,10,11,18
+PlantWild,one,5106,without local views,4,7,9,10,18
+PlantWild,one,5107,without local views,5,6,7,9,17
+PlantWild,one,5108,without local views,5,6,7,8,17
+PlantWild,one,5109,without local views,5,7,9,10,17
+PlantWild,one,5110,without local views,5,10,12,12,19
+PlantWild,one,5111,without local views,6,10,12,13,18
+PlantWild,one,5112,without local views,6,8,10,10,19
+PlantWild,one,5113,without local views,7,8,9,10,16
+PlantWild,one,5114,without local views,6,8,10,10,18
+PlantWild,one,5115,without local views,7,10,10,11,19
+PlantWild,one,5116,without local views,7,9,9,10,20
+PlantWild,one,5117,without local views,3,6,8,8,14
+PlantWild,one,5118,without local views,5,9,10,11,18
+PlantWild,one,5119,without local views,6,8,9,9,17
+PlantWild,one,5120,without local views,7,8,9,10,19
+PlantWild,one,5121,without local views,3,7,10,10,16
+PlantWild,one,5122,without local views,4,6,7,8,15
+PlantWild,one,5123,without local views,5,6,7,7,16
+PlantWild,one,5124,without local views,6,8,9,11,18
+PlantWild,one,5125,without local views,7,11,13,15,18
+PlantWild,one,5126,without local views,6,9,9,9,18
+PlantWild,one,5127,without local views,4,6,10,12,16
+PlantWild,one,5128,without local views,4,7,8,8,14
+PlantWild,one,5129,without local views,6,8,9,9,17
+PlantWild,one,5130,without local views,5,6,6,7,17
+PlantWild,one,5131,without local views,4,5,7,9,16
+PlantWild,one,5132,without local views,6,8,10,10,18
+PlantWild,one,5133,without local views,6,6,6,7,18
+PlantWild,one,5134,without local views,5,8,10,11,17
+PlantWild,one,5135,without local views,5,5,6,6,16
+PlantWild,one,5136,without local views,7,9,10,13,19
+PlantWild,one,5137,without local views,7,9,11,12,16
+PlantWild,one,5138,without local views,5,6,8,8,16
+PlantWild,one,5139,without local views,4,5,6,6,15
+PlantWild,absent,5100,without local views,3,5,6,6,7
+PlantWild,absent,5101,without local views,4,5,5,5,9
+PlantWild,absent,5102,without local views,3,5,5,6,8
+PlantWild,absent,5103,without local views,4,6,6,6,9
+PlantWild,absent,5104,without local views,6,6,6,6,9
+PlantWild,absent,5105,without local views,3,5,6,6,9
+PlantWild,absent,5106,without local views,4,6,7,7,9
+PlantWild,absent,5107,without local views,5,5,5,7,9
+PlantWild,absent,5108,without local views,4,5,5,7,9
+PlantWild,absent,5109,without local views,5,5,6,7,9
+PlantWild,absent,5110,without local views,3,5,6,6,9
+PlantWild,absent,5111,without local views,5,6,6,7,9
+PlantWild,absent,5112,without local views,6,7,7,8,9
+PlantWild,absent,5113,without local views,5,6,6,6,8
+PlantWild,absent,5114,without local views,3,5,5,5,9
+PlantWild,absent,5115,without local views,4,4,4,5,9
+PlantWild,absent,5116,without local views,5,5,8,8,10
+PlantWild,absent,5117,without local views,2,4,4,7,7
+PlantWild,absent,5118,without local views,4,7,8,8,9
+PlantWild,absent,5119,without local views,4,5,6,6,9
+PlantWild,absent,5120,without local views,5,6,6,6,9
+PlantWild,absent,5121,without local views,2,3,3,4,8
+PlantWild,absent,5122,without local views,4,5,5,6,7
+PlantWild,absent,5123,without local views,2,3,3,3,8
+PlantWild,absent,5124,without local views,3,6,7,7,9
+PlantWild,absent,5125,without local views,4,5,7,7,9
+PlantWild,absent,5126,without local views,4,5,5,6,9
+PlantWild,absent,5127,without local views,4,4,6,6,8
+PlantWild,absent,5128,without local views,3,4,4,4,7
+PlantWild,absent,5129,without local views,5,6,6,6,9
+PlantWild,absent,5130,without local views,5,7,7,7,9
+PlantWild,absent,5131,without local views,5,5,6,6,8
+PlantWild,absent,5132,without local views,6,6,6,6,9
+PlantWild,absent,5133,without local views,4,4,5,6,9
+PlantWild,absent,5134,without local views,4,7,7,8,9
+PlantWild,absent,5135,without local views,3,4,4,5,8
+PlantWild,absent,5136,without local views,3,4,4,6,9
+PlantWild,absent,5137,without local views,5,5,5,6,8
+PlantWild,absent,5138,without local views,5,5,6,6,8
+PlantWild,absent,5139,without local views,2,3,3,4,7
+PlantDoc,four,5200,complete,6,11,11,11,15
+PlantDoc,four,5200,without M3 (Q),6,8,10,11,15
+PlantDoc,four,5201,complete,7,10,11,11,15
+PlantDoc,four,5201,without M3 (Q),5,10,11,12,15
+PlantDoc,four,5202,complete,6,11,11,11,14
+PlantDoc,four,5202,without M3 (Q),5,8,11,12,14
+PlantDoc,four,5203,complete,7,10,11,14,14
+PlantDoc,four,5203,without M3 (Q),6,9,11,11,14
+PlantDoc,four,5204,complete,6,11,12,14,14
+PlantDoc,four,5204,without M3 (Q),5,9,10,11,14
+PlantDoc,four,5205,complete,7,12,15,16,17
+PlantDoc,four,5205,without M3 (Q),6,8,9,14,17
+PlantDoc,four,5206,complete,7,11,13,13,15
+PlantDoc,four,5206,without M3 (Q),4,9,11,13,15
+PlantDoc,four,5207,complete,7,10,13,13,13
+PlantDoc,four,5207,without M3 (Q),6,10,11,11,13
+PlantDoc,four,5208,complete,7,11,11,11,15
+PlantDoc,four,5208,without M3 (Q),4,7,11,12,15
+PlantDoc,four,5209,complete,6,11,13,16,16
+PlantDoc,four,5209,without M3 (Q),5,8,11,11,16
+PlantDoc,four,5210,complete,7,12,13,13,15
+PlantDoc,four,5210,without M3 (Q),5,10,12,12,15
+PlantDoc,four,5211,complete,6,7,9,11,13
+PlantDoc,four,5211,without M3 (Q),4,7,8,10,13
+PlantDoc,four,5212,complete,7,10,13,14,17
+PlantDoc,four,5212,without M3 (Q),6,7,9,11,17
+PlantDoc,four,5213,complete,6,7,9,12,12
+PlantDoc,four,5213,without M3 (Q),5,7,8,9,12
+PlantDoc,four,5214,complete,6,7,8,10,12
+PlantDoc,four,5214,without M3 (Q),2,6,7,8,12
+PlantDoc,four,5215,complete,7,13,14,14,15
+PlantDoc,four,5215,without M3 (Q),7,10,10,12,15
+PlantDoc,four,5216,complete,7,10,11,11,14
+PlantDoc,four,5216,without M3 (Q),5,9,10,11,14
+PlantDoc,four,5217,complete,7,10,11,12,14
+PlantDoc,four,5217,without M3 (Q),6,9,10,13,14
+PlantDoc,four,5218,complete,6,12,15,15,17
+PlantDoc,four,5218,without M3 (Q),6,11,13,15,17
+PlantDoc,four,5219,complete,7,10,11,12,16
+PlantDoc,four,5219,without M3 (Q),6,10,12,12,16
+PlantDoc,four,5220,complete,7,9,9,12,13
+PlantDoc,four,5220,without M3 (Q),5,6,8,8,13
+PlantDoc,four,5221,complete,7,8,12,13,15
+PlantDoc,four,5221,without M3 (Q),7,8,11,11,15
+PlantDoc,four,5222,complete,7,9,11,11,13
+PlantDoc,four,5222,without M3 (Q),5,7,8,9,13
+PlantDoc,four,5223,complete,7,11,13,14,14
+PlantDoc,four,5223,without M3 (Q),6,9,12,13,14
+PlantDoc,four,5224,complete,7,10,10,10,14
+PlantDoc,four,5224,without M3 (Q),5,7,9,11,14
+PlantDoc,four,5225,complete,7,11,13,14,16
+PlantDoc,four,5225,without M3 (Q),7,9,9,11,16
+PlantDoc,four,5226,complete,7,11,13,13,16
+PlantDoc,four,5226,without M3 (Q),6,10,12,12,16
+PlantDoc,four,5227,complete,7,9,10,10,13
+PlantDoc,four,5227,without M3 (Q),5,8,10,10,13
+PlantDoc,four,5228,complete,7,9,9,10,13
+PlantDoc,four,5228,without M3 (Q),4,8,8,10,13
+PlantDoc,four,5229,complete,6,10,13,14,15
+PlantDoc,four,5229,without M3 (Q),3,8,11,13,15
+PlantDoc,four,5230,complete,7,10,10,11,15
+PlantDoc,four,5230,without M3 (Q),5,8,9,11,15
+PlantDoc,four,5231,complete,7,12,12,12,13
+PlantDoc,four,5231,without M3 (Q),6,7,9,11,13
+PlantDoc,four,5232,complete,6,8,11,12,13
+PlantDoc,four,5232,without M3 (Q),4,7,9,11,13
+PlantDoc,four,5233,complete,6,11,13,14,16
+PlantDoc,four,5233,without M3 (Q),5,10,12,14,16
+PlantDoc,four,5234,complete,7,9,10,12,14
+PlantDoc,four,5234,without M3 (Q),6,9,10,10,14
+PlantDoc,four,5235,complete,7,11,11,12,15
+PlantDoc,four,5235,without M3 (Q),7,10,11,12,15
+PlantDoc,four,5236,complete,7,10,12,14,14
+PlantDoc,four,5236,without M3 (Q),5,8,12,14,14
+PlantDoc,four,5237,complete,7,11,13,14,16
+PlantDoc,four,5237,without M3 (Q),7,11,13,14,16
+PlantDoc,four,5238,complete,6,10,11,11,15
+PlantDoc,four,5238,without M3 (Q),5,8,10,12,15
+PlantDoc,four,5239,complete,7,11,13,14,15
+PlantDoc,four,5239,without M3 (Q),7,8,11,12,15
+PlantDoc,one,5200,complete,4,9,9,10,15
+PlantDoc,one,5200,without M3 (Q),4,7,9,9,15
+PlantDoc,one,5201,complete,5,6,9,10,15
+PlantDoc,one,5201,without M3 (Q),4,7,8,10,15
+PlantDoc,one,5202,complete,5,9,9,9,14
+PlantDoc,one,5202,without M3 (Q),2,5,6,6,14
+PlantDoc,one,5203,complete,7,8,8,10,14
+PlantDoc,one,5203,without M3 (Q),5,6,8,9,14
+PlantDoc,one,5204,complete,6,11,12,12,14
+PlantDoc,one,5204,without M3 (Q),6,8,9,10,14
+PlantDoc,one,5205,complete,6,9,11,12,17
+PlantDoc,one,5205,without M3 (Q),5,7,7,9,17
+PlantDoc,one,5206,complete,5,8,9,9,15
+PlantDoc,one,5206,without M3 (Q),4,8,8,9,15
+PlantDoc,one,5207,complete,5,7,8,8,13
+PlantDoc,one,5207,without M3 (Q),5,6,7,8,13
+PlantDoc,one,5208,complete,7,9,11,11,15
+PlantDoc,one,5208,without M3 (Q),4,7,9,9,15
+PlantDoc,one,5209,complete,5,8,8,8,16
+PlantDoc,one,5209,without M3 (Q),3,5,6,8,16
+PlantDoc,one,5210,complete,6,9,9,9,15
+PlantDoc,one,5210,without M3 (Q),3,5,6,6,15
+PlantDoc,one,5211,complete,4,6,6,7,13
+PlantDoc,one,5211,without M3 (Q),2,3,5,6,13
+PlantDoc,one,5212,complete,6,9,10,10,17
+PlantDoc,one,5212,without M3 (Q),6,7,7,7,17
+PlantDoc,one,5213,complete,3,5,7,10,12
+PlantDoc,one,5213,without M3 (Q),4,5,5,5,12
+PlantDoc,one,5214,complete,3,5,7,8,12
+PlantDoc,one,5214,without M3 (Q),1,2,2,3,12
+PlantDoc,one,5215,complete,5,9,11,11,15
+PlantDoc,one,5215,without M3 (Q),4,6,8,8,15
+PlantDoc,one,5216,complete,6,9,9,9,14
+PlantDoc,one,5216,without M3 (Q),3,5,6,8,14
+PlantDoc,one,5217,complete,7,8,9,9,14
+PlantDoc,one,5217,without M3 (Q),4,6,7,8,14
+PlantDoc,one,5218,complete,6,10,11,11,17
+PlantDoc,one,5218,without M3 (Q),6,9,12,12,17
+PlantDoc,one,5219,complete,6,9,10,11,16
+PlantDoc,one,5219,without M3 (Q),5,6,7,9,16
+PlantDoc,one,5220,complete,6,8,8,8,13
+PlantDoc,one,5220,without M3 (Q),5,6,6,6,13
+PlantDoc,one,5221,complete,3,6,7,7,15
+PlantDoc,one,5221,without M3 (Q),2,5,7,7,15
+PlantDoc,one,5222,complete,6,7,8,8,13
+PlantDoc,one,5222,without M3 (Q),4,4,4,4,13
+PlantDoc,one,5223,complete,5,7,10,12,14
+PlantDoc,one,5223,without M3 (Q),2,4,7,8,14
+PlantDoc,one,5224,complete,7,8,9,9,14
+PlantDoc,one,5224,without M3 (Q),4,4,5,6,14
+PlantDoc,one,5225,complete,7,9,10,11,16
+PlantDoc,one,5225,without M3 (Q),5,7,8,8,16
+PlantDoc,one,5226,complete,7,9,10,10,16
+PlantDoc,one,5226,without M3 (Q),5,6,6,7,16
+PlantDoc,one,5227,complete,5,6,9,10,13
+PlantDoc,one,5227,without M3 (Q),4,7,7,8,13
+PlantDoc,one,5228,complete,4,6,7,9,13
+PlantDoc,one,5228,without M3 (Q),3,3,4,6,13
+PlantDoc,one,5229,complete,5,8,8,8,15
+PlantDoc,one,5229,without M3 (Q),5,8,8,9,15
+PlantDoc,one,5230,complete,5,5,7,8,15
+PlantDoc,one,5230,without M3 (Q),3,5,6,6,15
+PlantDoc,one,5231,complete,5,8,8,8,13
+PlantDoc,one,5231,without M3 (Q),4,6,7,7,13
+PlantDoc,one,5232,complete,4,4,7,7,13
+PlantDoc,one,5232,without M3 (Q),3,3,3,3,13
+PlantDoc,one,5233,complete,5,7,9,9,16
+PlantDoc,one,5233,without M3 (Q),4,6,7,7,16
+PlantDoc,one,5234,complete,6,6,7,9,14
+PlantDoc,one,5234,without M3 (Q),4,6,7,8,14
+PlantDoc,one,5235,complete,7,8,10,10,15
+PlantDoc,one,5235,without M3 (Q),7,8,8,8,15
+PlantDoc,one,5236,complete,5,8,8,9,14
+PlantDoc,one,5236,without M3 (Q),3,5,6,7,14
+PlantDoc,one,5237,complete,6,8,8,10,16
+PlantDoc,one,5237,without M3 (Q),5,7,8,9,16
+PlantDoc,one,5238,complete,5,8,10,10,15
+PlantDoc,one,5238,without M3 (Q),4,5,5,7,15
+PlantDoc,one,5239,complete,6,8,9,9,15
+PlantDoc,one,5239,without M3 (Q),4,7,8,8,15
+PlantDoc,absent,5200,complete,3,5,5,5,7
+PlantDoc,absent,5200,without M3 (Q),3,3,4,4,7
+PlantDoc,absent,5201,complete,3,4,5,5,7
+PlantDoc,absent,5201,without M3 (Q),2,3,4,5,7
+PlantDoc,absent,5202,complete,3,5,5,5,7
+PlantDoc,absent,5202,without M3 (Q),2,3,4,5,7
+PlantDoc,absent,5203,complete,4,5,5,5,7
+PlantDoc,absent,5203,without M3 (Q),4,5,5,5,7
+PlantDoc,absent,5204,complete,5,6,6,6,7
+PlantDoc,absent,5204,without M3 (Q),3,3,4,5,7
+PlantDoc,absent,5205,complete,5,7,7,8,9
+PlantDoc,absent,5205,without M3 (Q),4,5,6,6,9
+PlantDoc,absent,5206,complete,4,4,4,4,7
+PlantDoc,absent,5206,without M3 (Q),3,4,4,4,7
+PlantDoc,absent,5207,complete,5,7,7,7,7
+PlantDoc,absent,5207,without M3 (Q),5,5,6,6,7
+PlantDoc,absent,5208,complete,5,5,5,5,7
+PlantDoc,absent,5208,without M3 (Q),3,5,5,5,7
+PlantDoc,absent,5209,complete,5,6,6,7,8
+PlantDoc,absent,5209,without M3 (Q),4,5,6,7,8
+PlantDoc,absent,5210,complete,4,4,4,4,7
+PlantDoc,absent,5210,without M3 (Q),3,3,5,5,7
+PlantDoc,absent,5211,complete,2,3,4,4,7
+PlantDoc,absent,5211,without M3 (Q),0,0,0,1,7
+PlantDoc,absent,5212,complete,3,5,6,6,9
+PlantDoc,absent,5212,without M3 (Q),2,3,3,4,9
+PlantDoc,absent,5213,complete,3,5,5,5,6
+PlantDoc,absent,5213,without M3 (Q),4,4,4,4,6
+PlantDoc,absent,5214,complete,4,4,5,5,6
+PlantDoc,absent,5214,without M3 (Q),0,0,1,4,6
+PlantDoc,absent,5215,complete,5,6,7,7,7
+PlantDoc,absent,5215,without M3 (Q),3,5,5,6,7
+PlantDoc,absent,5216,complete,5,5,5,6,7
+PlantDoc,absent,5216,without M3 (Q),2,2,3,4,7
+PlantDoc,absent,5217,complete,4,4,4,5,7
+PlantDoc,absent,5217,without M3 (Q),1,3,4,5,7
+PlantDoc,absent,5218,complete,5,7,7,7,9
+PlantDoc,absent,5218,without M3 (Q),5,7,8,9,9
+PlantDoc,absent,5219,complete,3,6,7,7,8
+PlantDoc,absent,5219,without M3 (Q),3,3,5,6,8
+PlantDoc,absent,5220,complete,5,5,5,5,7
+PlantDoc,absent,5220,without M3 (Q),4,4,4,4,7
+PlantDoc,absent,5221,complete,4,5,6,6,7
+PlantDoc,absent,5221,without M3 (Q),2,4,6,6,7
+PlantDoc,absent,5222,complete,5,7,7,7,7
+PlantDoc,absent,5222,without M3 (Q),4,4,5,6,7
+PlantDoc,absent,5223,complete,5,6,6,6,7
+PlantDoc,absent,5223,without M3 (Q),3,5,6,6,7
+PlantDoc,absent,5224,complete,5,5,5,5,7
+PlantDoc,absent,5224,without M3 (Q),3,4,4,4,7
+PlantDoc,absent,5225,complete,4,5,6,6,8
+PlantDoc,absent,5225,without M3 (Q),4,4,4,5,8
+PlantDoc,absent,5226,complete,5,6,6,6,8
+PlantDoc,absent,5226,without M3 (Q),3,5,5,5,8
+PlantDoc,absent,5227,complete,5,5,5,5,7
+PlantDoc,absent,5227,without M3 (Q),3,5,5,5,7
+PlantDoc,absent,5228,complete,2,3,3,3,7
+PlantDoc,absent,5228,without M3 (Q),2,3,3,3,7
+PlantDoc,absent,5229,complete,3,4,5,5,7
+PlantDoc,absent,5229,without M3 (Q),2,4,6,6,7
+PlantDoc,absent,5230,complete,2,2,2,4,7
+PlantDoc,absent,5230,without M3 (Q),2,2,4,5,7
+PlantDoc,absent,5231,complete,3,5,5,5,7
+PlantDoc,absent,5231,without M3 (Q),2,3,3,3,7
+PlantDoc,absent,5232,complete,2,3,5,5,7
+PlantDoc,absent,5232,without M3 (Q),2,2,2,4,7
+PlantDoc,absent,5233,complete,3,3,3,3,8
+PlantDoc,absent,5233,without M3 (Q),3,3,4,4,8
+PlantDoc,absent,5234,complete,5,5,5,5,7
+PlantDoc,absent,5234,without M3 (Q),2,4,4,5,7
+PlantDoc,absent,5235,complete,4,5,5,5,7
+PlantDoc,absent,5235,without M3 (Q),3,4,4,4,7
+PlantDoc,absent,5236,complete,3,5,6,6,7
+PlantDoc,absent,5236,without M3 (Q),1,2,2,3,7
+PlantDoc,absent,5237,complete,5,6,7,8,8
+PlantDoc,absent,5237,without M3 (Q),4,6,8,8,8
+PlantDoc,absent,5238,complete,2,5,5,5,7
+PlantDoc,absent,5238,without M3 (Q),1,2,3,3,7
+PlantDoc,absent,5239,complete,4,5,6,6,7
+PlantDoc,absent,5239,without M3 (Q),3,3,4,6,7
+PlantDoc,four,5200,names only,6,7,9,10,15
+PlantDoc,four,5201,names only,6,9,10,11,15
+PlantDoc,four,5202,names only,6,10,10,10,14
+PlantDoc,four,5203,names only,6,8,8,11,14
+PlantDoc,four,5204,names only,5,9,11,12,14
+PlantDoc,four,5205,names only,6,8,11,13,17
+PlantDoc,four,5206,names only,6,10,12,12,15
+PlantDoc,four,5207,names only,6,11,11,11,13
+PlantDoc,four,5208,names only,6,8,11,12,15
+PlantDoc,four,5209,names only,5,8,10,11,16
+PlantDoc,four,5210,names only,7,10,10,11,15
+PlantDoc,four,5211,names only,4,6,8,9,13
+PlantDoc,four,5212,names only,5,7,10,13,17
+PlantDoc,four,5213,names only,4,7,9,9,12
+PlantDoc,four,5214,names only,5,8,9,10,12
+PlantDoc,four,5215,names only,7,9,12,13,15
+PlantDoc,four,5216,names only,7,10,10,11,14
+PlantDoc,four,5217,names only,5,7,10,11,14
+PlantDoc,four,5218,names only,5,12,13,14,17
+PlantDoc,four,5219,names only,7,10,10,10,16
+PlantDoc,four,5220,names only,5,8,9,10,13
+PlantDoc,four,5221,names only,6,9,12,13,15
+PlantDoc,four,5222,names only,6,10,11,11,13
+PlantDoc,four,5223,names only,5,9,12,12,14
+PlantDoc,four,5224,names only,6,8,10,10,14
+PlantDoc,four,5225,names only,6,9,10,11,16
+PlantDoc,four,5226,names only,7,9,10,10,16
+PlantDoc,four,5227,names only,6,7,8,10,13
+PlantDoc,four,5228,names only,4,6,8,9,13
+PlantDoc,four,5229,names only,6,10,11,12,15
+PlantDoc,four,5230,names only,7,9,11,12,15
+PlantDoc,four,5231,names only,5,8,10,12,13
+PlantDoc,four,5232,names only,4,8,10,11,13
+PlantDoc,four,5233,names only,7,9,10,14,16
+PlantDoc,four,5234,names only,6,10,11,11,14
+PlantDoc,four,5235,names only,7,10,10,11,15
+PlantDoc,four,5236,names only,6,9,11,11,14
+PlantDoc,four,5237,names only,7,11,14,15,16
+PlantDoc,four,5238,names only,5,9,9,10,15
+PlantDoc,four,5239,names only,7,11,14,14,15
+PlantDoc,one,5200,names only,4,6,8,8,15
+PlantDoc,one,5201,names only,4,5,8,8,15
+PlantDoc,one,5202,names only,5,6,8,9,14
+PlantDoc,one,5203,names only,5,7,7,8,14
+PlantDoc,one,5204,names only,6,9,10,11,14
+PlantDoc,one,5205,names only,5,8,9,9,17
+PlantDoc,one,5206,names only,5,8,8,8,15
+PlantDoc,one,5207,names only,5,7,7,7,13
+PlantDoc,one,5208,names only,5,7,7,8,15
+PlantDoc,one,5209,names only,3,6,6,7,16
+PlantDoc,one,5210,names only,3,7,7,8,15
+PlantDoc,one,5211,names only,4,5,5,5,13
+PlantDoc,one,5212,names only,5,7,9,11,17
+PlantDoc,one,5213,names only,3,3,5,5,12
+PlantDoc,one,5214,names only,4,4,5,5,12
+PlantDoc,one,5215,names only,5,6,8,9,15
+PlantDoc,one,5216,names only,4,7,8,9,14
+PlantDoc,one,5217,names only,4,6,6,7,14
+PlantDoc,one,5218,names only,6,8,10,10,17
+PlantDoc,one,5219,names only,6,8,9,10,16
+PlantDoc,one,5220,names only,6,8,8,8,13
+PlantDoc,one,5221,names only,3,5,6,6,15
+PlantDoc,one,5222,names only,4,6,7,8,13
+PlantDoc,one,5223,names only,2,5,9,9,14
+PlantDoc,one,5224,names only,3,5,7,7,14
+PlantDoc,one,5225,names only,5,7,8,8,16
+PlantDoc,one,5226,names only,6,7,8,8,16
+PlantDoc,one,5227,names only,5,6,7,7,13
+PlantDoc,one,5228,names only,3,5,5,5,13
+PlantDoc,one,5229,names only,5,8,8,9,15
+PlantDoc,one,5230,names only,4,5,7,8,15
+PlantDoc,one,5231,names only,3,4,5,7,13
+PlantDoc,one,5232,names only,3,6,6,8,13
+PlantDoc,one,5233,names only,5,6,6,8,16
+PlantDoc,one,5234,names only,6,6,6,6,14
+PlantDoc,one,5235,names only,7,10,10,11,15
+PlantDoc,one,5236,names only,2,6,7,8,14
+PlantDoc,one,5237,names only,6,7,8,8,16
+PlantDoc,one,5238,names only,5,7,7,8,15
+PlantDoc,one,5239,names only,6,8,8,8,15
+PlantDoc,absent,5200,names only,3,3,3,3,7
+PlantDoc,absent,5201,names only,3,4,4,5,7
+PlantDoc,absent,5202,names only,3,3,3,4,7
+PlantDoc,absent,5203,names only,5,5,5,5,7
+PlantDoc,absent,5204,names only,4,6,7,7,7
+PlantDoc,absent,5205,names only,4,6,6,7,9
+PlantDoc,absent,5206,names only,4,4,4,4,7
+PlantDoc,absent,5207,names only,4,5,5,5,7
+PlantDoc,absent,5208,names only,3,5,5,5,7
+PlantDoc,absent,5209,names only,5,6,6,8,8
+PlantDoc,absent,5210,names only,2,2,3,3,7
+PlantDoc,absent,5211,names only,1,1,1,1,7
+PlantDoc,absent,5212,names only,2,2,3,4,9
+PlantDoc,absent,5213,names only,3,4,4,5,6
+PlantDoc,absent,5214,names only,3,4,4,4,6
+PlantDoc,absent,5215,names only,3,5,5,5,7
+PlantDoc,absent,5216,names only,4,5,5,5,7
+PlantDoc,absent,5217,names only,1,2,3,3,7
+PlantDoc,absent,5218,names only,5,7,7,7,9
+PlantDoc,absent,5219,names only,3,5,5,7,8
+PlantDoc,absent,5220,names only,5,5,5,5,7
+PlantDoc,absent,5221,names only,2,3,5,5,7
+PlantDoc,absent,5222,names only,3,5,5,6,7
+PlantDoc,absent,5223,names only,4,5,6,6,7
+PlantDoc,absent,5224,names only,2,4,4,4,7
+PlantDoc,absent,5225,names only,3,5,5,5,8
+PlantDoc,absent,5226,names only,3,5,5,5,8
+PlantDoc,absent,5227,names only,5,5,5,5,7
+PlantDoc,absent,5228,names only,2,3,3,3,7
+PlantDoc,absent,5229,names only,3,3,5,5,7
+PlantDoc,absent,5230,names only,2,3,3,4,7
+PlantDoc,absent,5231,names only,2,3,5,5,7
+PlantDoc,absent,5232,names only,2,2,3,3,7
+PlantDoc,absent,5233,names only,3,3,4,6,8
+PlantDoc,absent,5234,names only,4,4,4,4,7
+PlantDoc,absent,5235,names only,3,5,6,7,7
+PlantDoc,absent,5236,names only,2,5,5,6,7
+PlantDoc,absent,5237,names only,6,6,7,7,8
+PlantDoc,absent,5238,names only,1,3,4,5,7
+PlantDoc,absent,5239,names only,4,5,6,6,7
+PlantDoc,four,5200,without causal agent,5,9,11,13,15
+PlantDoc,four,5201,without causal agent,6,10,11,11,15
+PlantDoc,four,5202,without causal agent,6,10,10,12,14
+PlantDoc,four,5203,without causal agent,6,10,12,12,14
+PlantDoc,four,5204,without causal agent,7,11,11,11,14
+PlantDoc,four,5205,without causal agent,7,9,9,9,17
+PlantDoc,four,5206,without causal agent,6,9,11,12,15
+PlantDoc,four,5207,without causal agent,7,9,10,11,13
+PlantDoc,four,5208,without causal agent,7,9,11,13,15
+PlantDoc,four,5209,without causal agent,6,9,10,14,16
+PlantDoc,four,5210,without causal agent,7,11,13,14,15
+PlantDoc,four,5211,without causal agent,7,8,9,9,13
+PlantDoc,four,5212,without causal agent,7,12,13,13,17
+PlantDoc,four,5213,without causal agent,5,8,8,9,12
+PlantDoc,four,5214,without causal agent,6,7,8,10,12
+PlantDoc,four,5215,without causal agent,7,10,12,13,15
+PlantDoc,four,5216,without causal agent,7,10,11,11,14
+PlantDoc,four,5217,without causal agent,7,9,11,12,14
+PlantDoc,four,5218,without causal agent,6,13,14,15,17
+PlantDoc,four,5219,without causal agent,7,10,10,10,16
+PlantDoc,four,5220,without causal agent,6,9,12,13,13
+PlantDoc,four,5221,without causal agent,7,8,9,11,15
+PlantDoc,four,5222,without causal agent,5,10,11,12,13
+PlantDoc,four,5223,without causal agent,7,10,13,14,14
+PlantDoc,four,5224,without causal agent,7,8,8,9,14
+PlantDoc,four,5225,without causal agent,7,10,12,12,16
+PlantDoc,four,5226,without causal agent,7,10,12,13,16
+PlantDoc,four,5227,without causal agent,7,7,8,10,13
+PlantDoc,four,5228,without causal agent,7,8,9,10,13
+PlantDoc,four,5229,without causal agent,6,10,11,13,15
+PlantDoc,four,5230,without causal agent,7,10,11,11,15
+PlantDoc,four,5231,without causal agent,6,10,11,12,13
+PlantDoc,four,5232,without causal agent,5,7,9,10,13
+PlantDoc,four,5233,without causal agent,7,10,12,14,16
+PlantDoc,four,5234,without causal agent,7,9,10,11,14
+PlantDoc,four,5235,without causal agent,7,10,10,11,15
+PlantDoc,four,5236,without causal agent,7,8,11,12,14
+PlantDoc,four,5237,without causal agent,7,11,12,13,16
+PlantDoc,four,5238,without causal agent,6,10,10,10,15
+PlantDoc,four,5239,without causal agent,7,9,12,14,15
+PlantDoc,one,5200,without causal agent,4,7,10,11,15
+PlantDoc,one,5201,without causal agent,3,5,7,9,15
+PlantDoc,one,5202,without causal agent,5,7,9,9,14
+PlantDoc,one,5203,without causal agent,6,8,9,10,14
+PlantDoc,one,5204,without causal agent,7,10,11,11,14
+PlantDoc,one,5205,without causal agent,6,8,8,8,17
+PlantDoc,one,5206,without causal agent,6,9,9,9,15
+PlantDoc,one,5207,without causal agent,5,7,8,9,13
+PlantDoc,one,5208,without causal agent,6,7,8,10,15
+PlantDoc,one,5209,without causal agent,4,6,7,8,16
+PlantDoc,one,5210,without causal agent,6,8,8,9,15
+PlantDoc,one,5211,without causal agent,4,4,4,5,13
+PlantDoc,one,5212,without causal agent,5,7,10,11,17
+PlantDoc,one,5213,without causal agent,3,5,7,9,12
+PlantDoc,one,5214,without causal agent,3,6,7,7,12
+PlantDoc,one,5215,without causal agent,5,7,9,9,15
+PlantDoc,one,5216,without causal agent,5,7,8,9,14
+PlantDoc,one,5217,without causal agent,6,7,8,8,14
+PlantDoc,one,5218,without causal agent,6,9,10,11,17
+PlantDoc,one,5219,without causal agent,5,9,10,10,16
+PlantDoc,one,5220,without causal agent,5,6,7,8,13
+PlantDoc,one,5221,without causal agent,4,5,6,6,15
+PlantDoc,one,5222,without causal agent,5,5,6,7,13
+PlantDoc,one,5223,without causal agent,5,8,9,9,14
+PlantDoc,one,5224,without causal agent,7,8,8,8,14
+PlantDoc,one,5225,without causal agent,4,7,10,10,16
+PlantDoc,one,5226,without causal agent,7,7,9,10,16
+PlantDoc,one,5227,without causal agent,4,7,7,9,13
+PlantDoc,one,5228,without causal agent,3,3,4,7,13
+PlantDoc,one,5229,without causal agent,5,7,7,8,15
+PlantDoc,one,5230,without causal agent,4,7,7,7,15
+PlantDoc,one,5231,without causal agent,6,7,7,8,13
+PlantDoc,one,5232,without causal agent,4,5,6,7,13
+PlantDoc,one,5233,without causal agent,5,7,7,9,16
+PlantDoc,one,5234,without causal agent,5,6,6,6,14
+PlantDoc,one,5235,without causal agent,6,10,10,10,15
+PlantDoc,one,5236,without causal agent,4,6,8,9,14
+PlantDoc,one,5237,without causal agent,6,7,9,9,16
+PlantDoc,one,5238,without causal agent,5,7,7,9,15
+PlantDoc,one,5239,without causal agent,7,8,10,10,15
+PlantDoc,absent,5200,without causal agent,3,4,4,5,7
+PlantDoc,absent,5201,without causal agent,3,3,5,5,7
+PlantDoc,absent,5202,without causal agent,3,4,5,5,7
+PlantDoc,absent,5203,without causal agent,4,5,5,5,7
+PlantDoc,absent,5204,without causal agent,6,6,6,6,7
+PlantDoc,absent,5205,without causal agent,4,5,5,5,9
+PlantDoc,absent,5206,without causal agent,4,4,4,4,7
+PlantDoc,absent,5207,without causal agent,4,6,6,6,7
+PlantDoc,absent,5208,without causal agent,4,4,4,4,7
+PlantDoc,absent,5209,without causal agent,5,7,7,8,8
+PlantDoc,absent,5210,without causal agent,4,4,5,5,7
+PlantDoc,absent,5211,without causal agent,1,1,1,1,7
+PlantDoc,absent,5212,without causal agent,3,5,7,7,9
+PlantDoc,absent,5213,without causal agent,3,3,4,4,6
+PlantDoc,absent,5214,without causal agent,3,5,5,5,6
+PlantDoc,absent,5215,without causal agent,5,5,6,6,7
+PlantDoc,absent,5216,without causal agent,3,5,5,5,7
+PlantDoc,absent,5217,without causal agent,3,4,4,4,7
+PlantDoc,absent,5218,without causal agent,5,7,7,7,9
+PlantDoc,absent,5219,without causal agent,4,5,6,7,8
+PlantDoc,absent,5220,without causal agent,3,4,5,5,7
+PlantDoc,absent,5221,without causal agent,4,4,4,5,7
+PlantDoc,absent,5222,without causal agent,3,3,5,6,7
+PlantDoc,absent,5223,without causal agent,5,6,6,6,7
+PlantDoc,absent,5224,without causal agent,3,4,5,5,7
+PlantDoc,absent,5225,without causal agent,4,6,6,7,8
+PlantDoc,absent,5226,without causal agent,5,6,6,6,8
+PlantDoc,absent,5227,without causal agent,4,5,5,5,7
+PlantDoc,absent,5228,without causal agent,2,2,2,2,7
+PlantDoc,absent,5229,without causal agent,3,3,3,4,7
+PlantDoc,absent,5230,without causal agent,2,2,2,3,7
+PlantDoc,absent,5231,without causal agent,3,5,5,6,7
+PlantDoc,absent,5232,without causal agent,2,2,4,4,7
+PlantDoc,absent,5233,without causal agent,3,3,3,4,8
+PlantDoc,absent,5234,without causal agent,3,4,5,5,7
+PlantDoc,absent,5235,without causal agent,5,5,5,5,7
+PlantDoc,absent,5236,without causal agent,4,4,4,5,7
+PlantDoc,absent,5237,without causal agent,6,6,6,8,8
+PlantDoc,absent,5238,without causal agent,2,4,4,4,7
+PlantDoc,absent,5239,without causal agent,5,5,5,5,7
+PlantDoc,four,5200,without symptoms,6,10,11,11,15
+PlantDoc,four,5201,without symptoms,7,10,11,12,15
+PlantDoc,four,5202,without symptoms,6,11,11,11,14
+PlantDoc,four,5203,without symptoms,7,10,11,12,14
+PlantDoc,four,5204,without symptoms,5,10,12,13,14
+PlantDoc,four,5205,without symptoms,7,11,14,15,17
+PlantDoc,four,5206,without symptoms,7,11,12,12,15
+PlantDoc,four,5207,without symptoms,7,11,11,11,13
+PlantDoc,four,5208,without symptoms,7,11,11,11,15
+PlantDoc,four,5209,without symptoms,6,10,13,15,16
+PlantDoc,four,5210,without symptoms,7,12,12,12,15
+PlantDoc,four,5211,without symptoms,5,8,9,10,13
+PlantDoc,four,5212,without symptoms,6,10,10,13,17
+PlantDoc,four,5213,without symptoms,5,7,11,12,12
+PlantDoc,four,5214,without symptoms,6,8,10,10,12
+PlantDoc,four,5215,without symptoms,7,12,13,14,15
+PlantDoc,four,5216,without symptoms,7,10,11,12,14
+PlantDoc,four,5217,without symptoms,7,9,11,12,14
+PlantDoc,four,5218,without symptoms,6,11,15,15,17
+PlantDoc,four,5219,without symptoms,7,11,13,13,16
+PlantDoc,four,5220,without symptoms,7,9,11,11,13
+PlantDoc,four,5221,without symptoms,7,10,15,15,15
+PlantDoc,four,5222,without symptoms,7,9,10,10,13
+PlantDoc,four,5223,without symptoms,6,10,12,13,14
+PlantDoc,four,5224,without symptoms,7,10,10,10,14
+PlantDoc,four,5225,without symptoms,7,11,14,14,16
+PlantDoc,four,5226,without symptoms,7,10,12,13,16
+PlantDoc,four,5227,without symptoms,6,10,10,11,13
+PlantDoc,four,5228,without symptoms,6,9,11,11,13
+PlantDoc,four,5229,without symptoms,6,11,13,13,15
+PlantDoc,four,5230,without symptoms,7,9,9,10,15
+PlantDoc,four,5231,without symptoms,7,11,13,13,13
+PlantDoc,four,5232,without symptoms,5,9,10,11,13
+PlantDoc,four,5233,without symptoms,6,11,12,13,16
+PlantDoc,four,5234,without symptoms,7,11,12,12,14
+PlantDoc,four,5235,without symptoms,7,11,12,12,15
+PlantDoc,four,5236,without symptoms,7,10,11,13,14
+PlantDoc,four,5237,without symptoms,7,11,13,14,16
+PlantDoc,four,5238,without symptoms,6,11,11,11,15
+PlantDoc,four,5239,without symptoms,7,11,14,14,15
+PlantDoc,one,5200,without symptoms,4,7,9,9,15
+PlantDoc,one,5201,without symptoms,5,7,8,9,15
+PlantDoc,one,5202,without symptoms,5,7,8,8,14
+PlantDoc,one,5203,without symptoms,5,6,7,7,14
+PlantDoc,one,5204,without symptoms,4,10,11,12,14
+PlantDoc,one,5205,without symptoms,5,9,11,12,17
+PlantDoc,one,5206,without symptoms,5,8,9,10,15
+PlantDoc,one,5207,without symptoms,6,8,9,9,13
+PlantDoc,one,5208,without symptoms,7,9,9,10,15
+PlantDoc,one,5209,without symptoms,5,7,8,8,16
+PlantDoc,one,5210,without symptoms,4,8,9,9,15
+PlantDoc,one,5211,without symptoms,5,7,7,8,13
+PlantDoc,one,5212,without symptoms,6,7,8,10,17
+PlantDoc,one,5213,without symptoms,3,4,5,5,12
+PlantDoc,one,5214,without symptoms,3,5,5,6,12
+PlantDoc,one,5215,without symptoms,7,8,9,9,15
+PlantDoc,one,5216,without symptoms,6,8,9,10,14
+PlantDoc,one,5217,without symptoms,6,8,8,9,14
+PlantDoc,one,5218,without symptoms,6,10,10,12,17
+PlantDoc,one,5219,without symptoms,5,9,9,11,16
+PlantDoc,one,5220,without symptoms,7,8,9,10,13
+PlantDoc,one,5221,without symptoms,3,4,5,6,15
+PlantDoc,one,5222,without symptoms,5,7,8,9,13
+PlantDoc,one,5223,without symptoms,3,7,9,10,14
+PlantDoc,one,5224,without symptoms,6,8,8,10,14
+PlantDoc,one,5225,without symptoms,7,9,9,10,16
+PlantDoc,one,5226,without symptoms,7,8,9,10,16
+PlantDoc,one,5227,without symptoms,6,7,10,11,13
+PlantDoc,one,5228,without symptoms,4,6,6,6,13
+PlantDoc,one,5229,without symptoms,7,8,8,9,15
+PlantDoc,one,5230,without symptoms,5,5,6,7,15
+PlantDoc,one,5231,without symptoms,5,7,8,9,13
+PlantDoc,one,5232,without symptoms,4,5,7,7,13
+PlantDoc,one,5233,without symptoms,5,6,6,6,16
+PlantDoc,one,5234,without symptoms,7,7,7,7,14
+PlantDoc,one,5235,without symptoms,7,8,9,9,15
+PlantDoc,one,5236,without symptoms,5,7,8,9,14
+PlantDoc,one,5237,without symptoms,6,8,8,9,16
+PlantDoc,one,5238,without symptoms,5,9,10,11,15
+PlantDoc,one,5239,without symptoms,5,8,8,8,15
+PlantDoc,absent,5200,without symptoms,3,5,5,5,7
+PlantDoc,absent,5201,without symptoms,3,3,3,5,7
+PlantDoc,absent,5202,without symptoms,3,4,5,5,7
+PlantDoc,absent,5203,without symptoms,5,5,5,5,7
+PlantDoc,absent,5204,without symptoms,4,6,7,7,7
+PlantDoc,absent,5205,without symptoms,5,7,7,7,9
+PlantDoc,absent,5206,without symptoms,3,4,4,4,7
+PlantDoc,absent,5207,without symptoms,4,5,5,5,7
+PlantDoc,absent,5208,without symptoms,5,5,5,5,7
+PlantDoc,absent,5209,without symptoms,5,6,7,7,8
+PlantDoc,absent,5210,without symptoms,3,4,4,4,7
+PlantDoc,absent,5211,without symptoms,2,4,4,4,7
+PlantDoc,absent,5212,without symptoms,2,5,5,6,9
+PlantDoc,absent,5213,without symptoms,3,5,5,5,6
+PlantDoc,absent,5214,without symptoms,4,4,4,4,6
+PlantDoc,absent,5215,without symptoms,5,6,7,7,7
+PlantDoc,absent,5216,without symptoms,5,5,5,6,7
+PlantDoc,absent,5217,without symptoms,3,4,4,5,7
+PlantDoc,absent,5218,without symptoms,5,7,8,8,9
+PlantDoc,absent,5219,without symptoms,3,5,6,7,8
+PlantDoc,absent,5220,without symptoms,5,5,6,6,7
+PlantDoc,absent,5221,without symptoms,4,6,6,6,7
+PlantDoc,absent,5222,without symptoms,5,5,6,6,7
+PlantDoc,absent,5223,without symptoms,4,6,6,7,7
+PlantDoc,absent,5224,without symptoms,5,5,5,5,7
+PlantDoc,absent,5225,without symptoms,5,5,6,6,8
+PlantDoc,absent,5226,without symptoms,4,5,6,6,8
+PlantDoc,absent,5227,without symptoms,5,5,5,5,7
+PlantDoc,absent,5228,without symptoms,4,4,4,4,7
+PlantDoc,absent,5229,without symptoms,4,4,4,4,7
+PlantDoc,absent,5230,without symptoms,2,3,3,4,7
+PlantDoc,absent,5231,without symptoms,3,3,3,3,7
+PlantDoc,absent,5232,without symptoms,2,2,4,5,7
+PlantDoc,absent,5233,without symptoms,3,3,4,5,8
+PlantDoc,absent,5234,without symptoms,5,5,5,6,7
+PlantDoc,absent,5235,without symptoms,4,4,5,6,7
+PlantDoc,absent,5236,without symptoms,3,4,5,6,7
+PlantDoc,absent,5237,without symptoms,5,5,5,7,8
+PlantDoc,absent,5238,without symptoms,2,4,5,5,7
+PlantDoc,absent,5239,without symptoms,4,5,6,6,7
+PlantDoc,four,5200,symptoms only,5,9,11,12,15
+PlantDoc,four,5201,symptoms only,6,10,11,11,15
+PlantDoc,four,5202,symptoms only,6,9,10,12,14
+PlantDoc,four,5203,symptoms only,6,7,9,10,14
+PlantDoc,four,5204,symptoms only,6,8,11,12,14
+PlantDoc,four,5205,symptoms only,7,9,10,11,17
+PlantDoc,four,5206,symptoms only,6,8,9,10,15
+PlantDoc,four,5207,symptoms only,6,7,9,10,13
+PlantDoc,four,5208,symptoms only,6,8,9,10,15
+PlantDoc,four,5209,symptoms only,7,9,12,14,16
+PlantDoc,four,5210,symptoms only,7,10,12,13,15
+PlantDoc,four,5211,symptoms only,5,5,8,8,13
+PlantDoc,four,5212,symptoms only,6,8,12,13,17
+PlantDoc,four,5213,symptoms only,4,8,9,10,12
+PlantDoc,four,5214,symptoms only,6,9,9,10,12
+PlantDoc,four,5215,symptoms only,6,9,10,10,15
+PlantDoc,four,5216,symptoms only,6,7,9,10,14
+PlantDoc,four,5217,symptoms only,6,11,11,11,14
+PlantDoc,four,5218,symptoms only,7,10,12,12,17
+PlantDoc,four,5219,symptoms only,6,10,10,10,16
+PlantDoc,four,5220,symptoms only,6,8,11,12,13
+PlantDoc,four,5221,symptoms only,7,8,9,10,15
+PlantDoc,four,5222,symptoms only,5,8,9,9,13
+PlantDoc,four,5223,symptoms only,6,9,11,13,14
+PlantDoc,four,5224,symptoms only,5,8,8,8,14
+PlantDoc,four,5225,symptoms only,7,10,12,12,16
+PlantDoc,four,5226,symptoms only,6,11,11,13,16
+PlantDoc,four,5227,symptoms only,5,6,7,8,13
+PlantDoc,four,5228,symptoms only,5,8,8,8,13
+PlantDoc,four,5229,symptoms only,7,10,10,11,15
+PlantDoc,four,5230,symptoms only,7,11,12,12,15
+PlantDoc,four,5231,symptoms only,6,8,9,9,13
+PlantDoc,four,5232,symptoms only,5,7,9,10,13
+PlantDoc,four,5233,symptoms only,7,9,10,11,16
+PlantDoc,four,5234,symptoms only,6,9,9,10,14
+PlantDoc,four,5235,symptoms only,7,10,11,12,15
+PlantDoc,four,5236,symptoms only,6,9,11,12,14
+PlantDoc,four,5237,symptoms only,7,9,9,9,16
+PlantDoc,four,5238,symptoms only,5,9,10,10,15
+PlantDoc,four,5239,symptoms only,6,9,9,11,15
+PlantDoc,one,5200,symptoms only,5,7,8,9,15
+PlantDoc,one,5201,symptoms only,5,5,6,6,15
+PlantDoc,one,5202,symptoms only,3,7,9,9,14
+PlantDoc,one,5203,symptoms only,6,6,8,9,14
+PlantDoc,one,5204,symptoms only,6,7,11,11,14
+PlantDoc,one,5205,symptoms only,5,8,8,8,17
+PlantDoc,one,5206,symptoms only,6,7,8,9,15
+PlantDoc,one,5207,symptoms only,5,7,8,8,13
+PlantDoc,one,5208,symptoms only,5,7,7,7,15
+PlantDoc,one,5209,symptoms only,6,9,10,10,16
+PlantDoc,one,5210,symptoms only,5,8,8,9,15
+PlantDoc,one,5211,symptoms only,4,5,5,5,13
+PlantDoc,one,5212,symptoms only,6,7,10,10,17
+PlantDoc,one,5213,symptoms only,4,6,7,8,12
+PlantDoc,one,5214,symptoms only,2,4,5,6,12
+PlantDoc,one,5215,symptoms only,5,7,8,8,15
+PlantDoc,one,5216,symptoms only,3,4,5,5,14
+PlantDoc,one,5217,symptoms only,4,5,6,7,14
+PlantDoc,one,5218,symptoms only,6,7,8,10,17
+PlantDoc,one,5219,symptoms only,5,8,8,9,16
+PlantDoc,one,5220,symptoms only,4,5,7,8,13
+PlantDoc,one,5221,symptoms only,4,5,6,6,15
+PlantDoc,one,5222,symptoms only,4,5,5,6,13
+PlantDoc,one,5223,symptoms only,3,5,7,7,14
+PlantDoc,one,5224,symptoms only,4,6,7,8,14
+PlantDoc,one,5225,symptoms only,6,7,7,8,16
+PlantDoc,one,5226,symptoms only,6,8,9,9,16
+PlantDoc,one,5227,symptoms only,3,5,5,7,13
+PlantDoc,one,5228,symptoms only,3,5,5,5,13
+PlantDoc,one,5229,symptoms only,4,6,7,8,15
+PlantDoc,one,5230,symptoms only,4,5,6,7,15
+PlantDoc,one,5231,symptoms only,5,7,7,7,13
+PlantDoc,one,5232,symptoms only,3,4,5,6,13
+PlantDoc,one,5233,symptoms only,6,7,8,8,16
+PlantDoc,one,5234,symptoms only,5,6,7,7,14
+PlantDoc,one,5235,symptoms only,6,8,9,9,15
+PlantDoc,one,5236,symptoms only,4,6,8,8,14
+PlantDoc,one,5237,symptoms only,6,8,9,10,16
+PlantDoc,one,5238,symptoms only,4,5,6,7,15
+PlantDoc,one,5239,symptoms only,6,7,7,8,15
+PlantDoc,absent,5200,symptoms only,3,5,5,5,7
+PlantDoc,absent,5201,symptoms only,3,4,4,4,7
+PlantDoc,absent,5202,symptoms only,3,4,4,4,7
+PlantDoc,absent,5203,symptoms only,4,4,4,4,7
+PlantDoc,absent,5204,symptoms only,3,4,6,6,7
+PlantDoc,absent,5205,symptoms only,4,4,5,5,9
+PlantDoc,absent,5206,symptoms only,3,4,4,4,7
+PlantDoc,absent,5207,symptoms only,4,4,5,6,7
+PlantDoc,absent,5208,symptoms only,3,4,4,4,7
+PlantDoc,absent,5209,symptoms only,4,6,7,7,8
+PlantDoc,absent,5210,symptoms only,3,4,4,4,7
+PlantDoc,absent,5211,symptoms only,1,1,1,2,7
+PlantDoc,absent,5212,symptoms only,2,4,5,5,9
+PlantDoc,absent,5213,symptoms only,3,3,4,4,6
+PlantDoc,absent,5214,symptoms only,1,2,4,4,6
+PlantDoc,absent,5215,symptoms only,4,5,5,5,7
+PlantDoc,absent,5216,symptoms only,2,3,4,5,7
+PlantDoc,absent,5217,symptoms only,1,3,4,4,7
+PlantDoc,absent,5218,symptoms only,6,8,8,8,9
+PlantDoc,absent,5219,symptoms only,3,5,5,5,8
+PlantDoc,absent,5220,symptoms only,3,3,4,4,7
+PlantDoc,absent,5221,symptoms only,3,4,4,4,7
+PlantDoc,absent,5222,symptoms only,3,3,3,4,7
+PlantDoc,absent,5223,symptoms only,4,6,6,6,7
+PlantDoc,absent,5224,symptoms only,2,3,4,4,7
+PlantDoc,absent,5225,symptoms only,5,5,5,5,8
+PlantDoc,absent,5226,symptoms only,3,4,4,4,8
+PlantDoc,absent,5227,symptoms only,4,4,5,5,7
+PlantDoc,absent,5228,symptoms only,2,2,2,2,7
+PlantDoc,absent,5229,symptoms only,2,3,3,4,7
+PlantDoc,absent,5230,symptoms only,2,2,2,2,7
+PlantDoc,absent,5231,symptoms only,3,4,5,5,7
+PlantDoc,absent,5232,symptoms only,2,2,2,3,7
+PlantDoc,absent,5233,symptoms only,3,4,4,4,8
+PlantDoc,absent,5234,symptoms only,2,3,4,4,7
+PlantDoc,absent,5235,symptoms only,2,4,5,5,7
+PlantDoc,absent,5236,symptoms only,3,4,4,4,7
+PlantDoc,absent,5237,symptoms only,3,4,6,6,8
+PlantDoc,absent,5238,symptoms only,2,4,4,4,7
+PlantDoc,absent,5239,symptoms only,2,2,2,3,7
+PlantDoc,four,5200,causal agent only,4,10,11,11,15
+PlantDoc,four,5201,causal agent only,6,11,12,13,15
+PlantDoc,four,5202,causal agent only,7,11,11,11,14
+PlantDoc,four,5203,causal agent only,6,7,9,10,14
+PlantDoc,four,5204,causal agent only,5,10,11,13,14
+PlantDoc,four,5205,causal agent only,7,9,11,14,17
+PlantDoc,four,5206,causal agent only,7,11,11,13,15
+PlantDoc,four,5207,causal agent only,5,9,10,10,13
+PlantDoc,four,5208,causal agent only,7,9,12,14,15
+PlantDoc,four,5209,causal agent only,7,11,12,13,16
+PlantDoc,four,5210,causal agent only,6,11,12,13,15
+PlantDoc,four,5211,causal agent only,6,8,10,11,13
+PlantDoc,four,5212,causal agent only,6,10,11,12,17
+PlantDoc,four,5213,causal agent only,6,9,10,12,12
+PlantDoc,four,5214,causal agent only,6,8,10,11,12
+PlantDoc,four,5215,causal agent only,6,12,13,13,15
+PlantDoc,four,5216,causal agent only,7,10,12,12,14
+PlantDoc,four,5217,causal agent only,7,10,10,11,14
+PlantDoc,four,5218,causal agent only,5,10,12,15,17
+PlantDoc,four,5219,causal agent only,6,10,11,14,16
+PlantDoc,four,5220,causal agent only,7,9,9,11,13
+PlantDoc,four,5221,causal agent only,6,9,12,14,15
+PlantDoc,four,5222,causal agent only,6,9,10,11,13
+PlantDoc,four,5223,causal agent only,6,10,13,14,14
+PlantDoc,four,5224,causal agent only,6,10,12,13,14
+PlantDoc,four,5225,causal agent only,7,12,14,16,16
+PlantDoc,four,5226,causal agent only,6,9,11,12,16
+PlantDoc,four,5227,causal agent only,6,8,12,13,13
+PlantDoc,four,5228,causal agent only,4,8,11,13,13
+PlantDoc,four,5229,causal agent only,6,12,14,14,15
+PlantDoc,four,5230,causal agent only,6,9,11,13,15
+PlantDoc,four,5231,causal agent only,6,9,11,11,13
+PlantDoc,four,5232,causal agent only,5,9,11,12,13
+PlantDoc,four,5233,causal agent only,6,10,11,13,16
+PlantDoc,four,5234,causal agent only,7,9,11,13,14
+PlantDoc,four,5235,causal agent only,7,12,15,15,15
+PlantDoc,four,5236,causal agent only,6,8,11,12,14
+PlantDoc,four,5237,causal agent only,6,11,12,12,16
+PlantDoc,four,5238,causal agent only,6,10,11,11,15
+PlantDoc,four,5239,causal agent only,6,9,11,12,15
+PlantDoc,one,5200,causal agent only,2,8,8,8,15
+PlantDoc,one,5201,causal agent only,4,6,8,9,15
+PlantDoc,one,5202,causal agent only,4,6,6,6,14
+PlantDoc,one,5203,causal agent only,4,5,5,5,14
+PlantDoc,one,5204,causal agent only,5,10,11,12,14
+PlantDoc,one,5205,causal agent only,5,8,9,10,17
+PlantDoc,one,5206,causal agent only,4,6,9,9,15
+PlantDoc,one,5207,causal agent only,4,5,6,6,13
+PlantDoc,one,5208,causal agent only,7,9,9,9,15
+PlantDoc,one,5209,causal agent only,5,7,8,8,16
+PlantDoc,one,5210,causal agent only,4,6,7,9,15
+PlantDoc,one,5211,causal agent only,4,6,7,7,13
+PlantDoc,one,5212,causal agent only,7,8,8,9,17
+PlantDoc,one,5213,causal agent only,4,5,6,7,12
+PlantDoc,one,5214,causal agent only,2,4,5,5,12
+PlantDoc,one,5215,causal agent only,5,8,11,12,15
+PlantDoc,one,5216,causal agent only,5,6,7,7,14
+PlantDoc,one,5217,causal agent only,4,6,6,6,14
+PlantDoc,one,5218,causal agent only,5,9,11,13,17
+PlantDoc,one,5219,causal agent only,5,6,8,9,16
+PlantDoc,one,5220,causal agent only,6,8,8,8,13
+PlantDoc,one,5221,causal agent only,3,3,3,3,15
+PlantDoc,one,5222,causal agent only,4,7,7,8,13
+PlantDoc,one,5223,causal agent only,3,7,7,10,14
+PlantDoc,one,5224,causal agent only,5,7,8,10,14
+PlantDoc,one,5225,causal agent only,6,9,10,11,16
+PlantDoc,one,5226,causal agent only,6,9,9,9,16
+PlantDoc,one,5227,causal agent only,5,5,7,9,13
+PlantDoc,one,5228,causal agent only,3,3,5,6,13
+PlantDoc,one,5229,causal agent only,4,6,8,9,15
+PlantDoc,one,5230,causal agent only,5,6,6,7,15
+PlantDoc,one,5231,causal agent only,4,6,6,7,13
+PlantDoc,one,5232,causal agent only,3,5,5,5,13
+PlantDoc,one,5233,causal agent only,4,6,6,6,16
+PlantDoc,one,5234,causal agent only,6,7,7,7,14
+PlantDoc,one,5235,causal agent only,7,8,8,8,15
+PlantDoc,one,5236,causal agent only,4,5,5,6,14
+PlantDoc,one,5237,causal agent only,5,8,10,10,16
+PlantDoc,one,5238,causal agent only,5,9,10,10,15
+PlantDoc,one,5239,causal agent only,6,8,9,9,15
+PlantDoc,absent,5200,causal agent only,3,5,5,5,7
+PlantDoc,absent,5201,causal agent only,3,3,4,6,7
+PlantDoc,absent,5202,causal agent only,3,5,5,5,7
+PlantDoc,absent,5203,causal agent only,4,5,5,5,7
+PlantDoc,absent,5204,causal agent only,5,6,6,6,7
+PlantDoc,absent,5205,causal agent only,6,6,6,7,9
+PlantDoc,absent,5206,causal agent only,3,3,4,4,7
+PlantDoc,absent,5207,causal agent only,4,5,5,5,7
+PlantDoc,absent,5208,causal agent only,4,6,6,6,7
+PlantDoc,absent,5209,causal agent only,5,6,7,7,8
+PlantDoc,absent,5210,causal agent only,3,5,5,6,7
+PlantDoc,absent,5211,causal agent only,1,2,3,3,7
+PlantDoc,absent,5212,causal agent only,3,4,4,5,9
+PlantDoc,absent,5213,causal agent only,4,5,5,5,6
+PlantDoc,absent,5214,causal agent only,3,4,4,5,6
+PlantDoc,absent,5215,causal agent only,4,5,6,7,7
+PlantDoc,absent,5216,causal agent only,5,5,5,6,7
+PlantDoc,absent,5217,causal agent only,4,4,5,5,7
+PlantDoc,absent,5218,causal agent only,5,6,8,8,9
+PlantDoc,absent,5219,causal agent only,3,5,6,7,8
+PlantDoc,absent,5220,causal agent only,5,5,5,5,7
+PlantDoc,absent,5221,causal agent only,4,4,5,5,7
+PlantDoc,absent,5222,causal agent only,3,6,6,6,7
+PlantDoc,absent,5223,causal agent only,4,6,6,7,7
+PlantDoc,absent,5224,causal agent only,4,4,4,5,7
+PlantDoc,absent,5225,causal agent only,4,5,6,7,8
+PlantDoc,absent,5226,causal agent only,4,4,5,6,8
+PlantDoc,absent,5227,causal agent only,4,4,5,6,7
+PlantDoc,absent,5228,causal agent only,3,4,4,4,7
+PlantDoc,absent,5229,causal agent only,3,4,5,5,7
+PlantDoc,absent,5230,causal agent only,2,4,4,5,7
+PlantDoc,absent,5231,causal agent only,3,3,3,3,7
+PlantDoc,absent,5232,causal agent only,3,3,4,4,7
+PlantDoc,absent,5233,causal agent only,4,4,4,5,8
+PlantDoc,absent,5234,causal agent only,4,4,4,5,7
+PlantDoc,absent,5235,causal agent only,4,5,6,6,7
+PlantDoc,absent,5236,causal agent only,3,3,3,3,7
+PlantDoc,absent,5237,causal agent only,3,5,8,8,8
+PlantDoc,absent,5238,causal agent only,2,4,5,5,7
+PlantDoc,absent,5239,causal agent only,4,4,5,6,7
+PlantDoc,four,5200,without local views,6,10,11,12,15
+PlantDoc,four,5201,without local views,7,11,11,13,15
+PlantDoc,four,5202,without local views,6,11,11,11,14
+PlantDoc,four,5203,without local views,6,9,14,14,14
+PlantDoc,four,5204,without local views,6,11,12,13,14
+PlantDoc,four,5205,without local views,7,12,16,17,17
+PlantDoc,four,5206,without local views,7,11,11,11,15
+PlantDoc,four,5207,without local views,7,10,11,12,13
+PlantDoc,four,5208,without local views,7,11,12,12,15
+PlantDoc,four,5209,without local views,6,10,13,16,16
+PlantDoc,four,5210,without local views,7,12,12,13,15
+PlantDoc,four,5211,without local views,7,9,11,11,13
+PlantDoc,four,5212,without local views,7,10,14,15,17
+PlantDoc,four,5213,without local views,6,8,10,11,12
+PlantDoc,four,5214,without local views,7,9,10,10,12
+PlantDoc,four,5215,without local views,7,13,14,15,15
+PlantDoc,four,5216,without local views,7,10,11,12,14
+PlantDoc,four,5217,without local views,7,9,11,12,14
+PlantDoc,four,5218,without local views,6,12,15,15,17
+PlantDoc,four,5219,without local views,7,10,11,11,16
+PlantDoc,four,5220,without local views,7,8,9,10,13
+PlantDoc,four,5221,without local views,7,9,13,14,15
+PlantDoc,four,5222,without local views,7,9,11,12,13
+PlantDoc,four,5223,without local views,7,11,13,14,14
+PlantDoc,four,5224,without local views,7,10,10,10,14
+PlantDoc,four,5225,without local views,7,11,13,15,16
+PlantDoc,four,5226,without local views,7,11,13,14,16
+PlantDoc,four,5227,without local views,6,9,10,10,13
+PlantDoc,four,5228,without local views,7,10,10,11,13
+PlantDoc,four,5229,without local views,6,10,14,14,15
+PlantDoc,four,5230,without local views,7,11,11,11,15
+PlantDoc,four,5231,without local views,7,12,13,13,13
+PlantDoc,four,5232,without local views,5,8,11,11,13
+PlantDoc,four,5233,without local views,6,10,12,14,16
+PlantDoc,four,5234,without local views,7,10,11,12,14
+PlantDoc,four,5235,without local views,7,11,11,11,15
+PlantDoc,four,5236,without local views,7,10,13,14,14
+PlantDoc,four,5237,without local views,7,11,13,15,16
+PlantDoc,four,5238,without local views,6,10,11,11,15
+PlantDoc,four,5239,without local views,7,12,13,14,15
+PlantDoc,one,5200,without local views,4,6,9,9,15
+PlantDoc,one,5201,without local views,5,7,9,10,15
+PlantDoc,one,5202,without local views,6,8,9,9,14
+PlantDoc,one,5203,without local views,6,7,9,11,14
+PlantDoc,one,5204,without local views,6,11,12,12,14
+PlantDoc,one,5205,without local views,6,9,12,12,17
+PlantDoc,one,5206,without local views,5,8,9,9,15
+PlantDoc,one,5207,without local views,5,7,8,9,13
+PlantDoc,one,5208,without local views,7,9,10,10,15
+PlantDoc,one,5209,without local views,5,6,9,9,16
+PlantDoc,one,5210,without local views,6,8,9,9,15
+PlantDoc,one,5211,without local views,4,6,7,7,13
+PlantDoc,one,5212,without local views,6,7,9,10,17
+PlantDoc,one,5213,without local views,3,5,7,7,12
+PlantDoc,one,5214,without local views,3,6,7,7,12
+PlantDoc,one,5215,without local views,7,9,12,12,15
+PlantDoc,one,5216,without local views,6,7,9,9,14
+PlantDoc,one,5217,without local views,6,8,9,9,14
+PlantDoc,one,5218,without local views,6,10,13,13,17
+PlantDoc,one,5219,without local views,6,10,10,11,16
+PlantDoc,one,5220,without local views,6,8,8,9,13
+PlantDoc,one,5221,without local views,3,5,5,5,15
+PlantDoc,one,5222,without local views,5,7,7,7,13
+PlantDoc,one,5223,without local views,5,8,10,11,14
+PlantDoc,one,5224,without local views,5,7,8,9,14
+PlantDoc,one,5225,without local views,6,9,9,10,16
+PlantDoc,one,5226,without local views,7,9,9,10,16
+PlantDoc,one,5227,without local views,6,8,9,10,13
+PlantDoc,one,5228,without local views,3,5,6,7,13
+PlantDoc,one,5229,without local views,5,8,9,9,15
+PlantDoc,one,5230,without local views,5,6,6,7,15
+PlantDoc,one,5231,without local views,5,7,8,8,13
+PlantDoc,one,5232,without local views,4,5,6,9,13
+PlantDoc,one,5233,without local views,5,6,7,7,16
+PlantDoc,one,5234,without local views,6,7,7,7,14
+PlantDoc,one,5235,without local views,7,8,9,10,15
+PlantDoc,one,5236,without local views,5,6,8,9,14
+PlantDoc,one,5237,without local views,6,8,10,11,16
+PlantDoc,one,5238,without local views,5,9,9,10,15
+PlantDoc,one,5239,without local views,7,8,9,9,15
+PlantDoc,absent,5200,without local views,3,5,5,5,7
+PlantDoc,absent,5201,without local views,3,5,5,5,7
+PlantDoc,absent,5202,without local views,3,4,5,5,7
+PlantDoc,absent,5203,without local views,4,5,5,5,7
+PlantDoc,absent,5204,without local views,5,6,6,6,7
+PlantDoc,absent,5205,without local views,5,7,7,8,9
+PlantDoc,absent,5206,without local views,4,4,4,4,7
+PlantDoc,absent,5207,without local views,4,7,7,7,7
+PlantDoc,absent,5208,without local views,4,5,5,5,7
+PlantDoc,absent,5209,without local views,5,6,6,6,8
+PlantDoc,absent,5210,without local views,4,4,4,4,7
+PlantDoc,absent,5211,without local views,1,2,2,4,7
+PlantDoc,absent,5212,without local views,2,4,6,6,9
+PlantDoc,absent,5213,without local views,3,5,5,5,6
+PlantDoc,absent,5214,without local views,3,5,5,5,6
+PlantDoc,absent,5215,without local views,5,6,7,7,7
+PlantDoc,absent,5216,without local views,4,5,5,6,7
+PlantDoc,absent,5217,without local views,4,4,4,5,7
+PlantDoc,absent,5218,without local views,5,7,7,7,9
+PlantDoc,absent,5219,without local views,5,7,7,7,8
+PlantDoc,absent,5220,without local views,5,5,5,5,7
+PlantDoc,absent,5221,without local views,4,5,5,6,7
+PlantDoc,absent,5222,without local views,4,6,6,7,7
+PlantDoc,absent,5223,without local views,5,6,6,6,7
+PlantDoc,absent,5224,without local views,3,5,5,5,7
+PlantDoc,absent,5225,without local views,4,6,6,6,8
+PlantDoc,absent,5226,without local views,5,5,6,6,8
+PlantDoc,absent,5227,without local views,5,5,5,6,7
+PlantDoc,absent,5228,without local views,2,2,3,3,7
+PlantDoc,absent,5229,without local views,3,4,5,5,7
+PlantDoc,absent,5230,without local views,2,2,3,4,7
+PlantDoc,absent,5231,without local views,3,5,5,5,7
+PlantDoc,absent,5232,without local views,2,5,5,5,7
+PlantDoc,absent,5233,without local views,3,3,3,4,8
+PlantDoc,absent,5234,without local views,4,5,5,6,7
+PlantDoc,absent,5235,without local views,4,4,5,5,7
+PlantDoc,absent,5236,without local views,3,4,6,6,7
+PlantDoc,absent,5237,without local views,5,7,7,8,8
+PlantDoc,absent,5238,without local views,2,4,5,5,7
+PlantDoc,absent,5239,without local views,5,6,6,6,7

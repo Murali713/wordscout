@@ -1,0 +1,1201 @@
+photo_set,case,seed,training_images,unseen_classes,seen_classes,all_classes
+PlantCity,four,5000,Labelled images only,0.0,92.96,41.12
+PlantCity,four,5000,WordScout,26.05,92.55,55.46
+PlantCity,four,5000,PCoreSet,21.01,93.03,52.87
+PlantCity,four,5000,Active search,17.06,92.5,50.43
+PlantCity,four,5000,PCB-Conf,15.81,93.15,50.02
+PlantCity,four,5000,PF-MA,18.31,92.66,51.2
+PlantCity,four,5000,CCMA,15.31,93.11,49.72
+PlantCity,four,5000,UHerding,14.03,94.09,49.44
+PlantCity,four,5000,Entropy,8.32,93.5,46.0
+PlantCity,four,5000,Random,9.15,93.05,46.26
+PlantCity,four,5001,Labelled images only,0.1,95.22,42.17
+PlantCity,four,5001,WordScout,27.71,95.57,57.72
+PlantCity,four,5001,PCoreSet,17.06,94.93,51.5
+PlantCity,four,5001,Active search,14.46,95.44,50.28
+PlantCity,four,5001,PCB-Conf,13.54,94.89,49.52
+PlantCity,four,5001,PF-MA,14.46,95.44,50.28
+PlantCity,four,5001,CCMA,22.72,95.07,54.72
+PlantCity,four,5001,UHerding,17.34,95.46,51.9
+PlantCity,four,5001,Entropy,11.52,95.28,48.57
+PlantCity,four,5001,Random,6.33,95.16,45.62
+PlantCity,four,5002,Labelled images only,0.09,95.43,40.43
+PlantCity,four,5002,WordScout,26.49,95.66,55.75
+PlantCity,four,5002,PCoreSet,30.86,95.62,58.26
+PlantCity,four,5002,Active search,25.22,95.82,55.09
+PlantCity,four,5002,PCB-Conf,21.39,95.59,52.78
+PlantCity,four,5002,PF-MA,21.14,95.82,52.73
+PlantCity,four,5002,CCMA,18.86,95.76,51.39
+PlantCity,four,5002,UHerding,17.78,96.02,50.88
+PlantCity,four,5002,Entropy,18.39,95.43,50.98
+PlantCity,four,5002,Random,3.21,95.0,42.04
+PlantCity,four,5003,Labelled images only,0.09,94.95,40.22
+PlantCity,four,5003,WordScout,31.45,94.92,58.3
+PlantCity,four,5003,PCoreSet,23.74,94.71,53.77
+PlantCity,four,5003,Active search,18.4,94.81,50.73
+PlantCity,four,5003,PCB-Conf,18.31,94.99,50.75
+PlantCity,four,5003,PF-MA,21.87,94.61,52.64
+PlantCity,four,5003,CCMA,20.3,95.09,51.94
+PlantCity,four,5003,UHerding,10.28,96.3,46.67
+PlantCity,four,5003,Entropy,19.02,94.6,51.0
+PlantCity,four,5003,Random,9.29,95.71,45.85
+PlantCity,four,5004,Labelled images only,0.0,96.25,40.72
+PlantCity,four,5004,WordScout,29.37,95.6,57.39
+PlantCity,four,5004,PCoreSet,25.22,96.28,55.28
+PlantCity,four,5004,Active search,18.87,96.3,51.63
+PlantCity,four,5004,PCB-Conf,14.28,96.11,48.9
+PlantCity,four,5004,PF-MA,18.23,96.3,51.26
+PlantCity,four,5004,CCMA,21.41,95.9,52.93
+PlantCity,four,5004,UHerding,18.56,97.15,51.81
+PlantCity,four,5004,Entropy,10.32,96.67,46.86
+PlantCity,four,5004,Random,3.41,96.44,42.77
+PlantCity,four,5005,Labelled images only,0.0,94.3,39.9
+PlantCity,four,5005,WordScout,29.37,93.11,56.34
+PlantCity,four,5005,PCoreSet,21.63,92.86,51.77
+PlantCity,four,5005,Active search,16.47,93.51,49.06
+PlantCity,four,5005,PCB-Conf,16.93,93.68,49.4
+PlantCity,four,5005,PF-MA,16.56,93.68,49.19
+PlantCity,four,5005,CCMA,18.51,93.17,50.1
+PlantCity,four,5005,UHerding,12.32,93.45,46.64
+PlantCity,four,5005,Entropy,10.75,93.06,45.57
+PlantCity,four,5005,Random,8.93,93.96,44.9
+PlantCity,four,5006,Labelled images only,0.0,93.42,39.53
+PlantCity,four,5006,WordScout,25.5,93.64,54.32
+PlantCity,four,5006,PCoreSet,25.0,93.68,54.06
+PlantCity,four,5006,Active search,19.09,93.49,50.57
+PlantCity,four,5006,PCB-Conf,19.28,92.91,50.43
+PlantCity,four,5006,PF-MA,19.83,93.81,51.13
+PlantCity,four,5006,CCMA,19.26,93.8,50.79
+PlantCity,four,5006,UHerding,18.6,93.83,50.43
+PlantCity,four,5006,Entropy,16.39,93.5,49.01
+PlantCity,four,5006,Random,13.07,92.47,46.66
+PlantCity,four,5007,Labelled images only,0.09,95.52,40.47
+PlantCity,four,5007,WordScout,27.39,94.76,55.89
+PlantCity,four,5007,PCoreSet,24.08,94.42,53.84
+PlantCity,four,5007,Active search,25.44,95.11,54.92
+PlantCity,four,5007,PCB-Conf,9.76,94.95,45.81
+PlantCity,four,5007,PF-MA,25.53,95.11,54.97
+PlantCity,four,5007,CCMA,19.47,95.33,51.56
+PlantCity,four,5007,UHerding,21.7,95.75,53.03
+PlantCity,four,5007,Entropy,13.88,94.79,48.11
+PlantCity,four,5007,Random,9.15,95.88,45.84
+PlantCity,four,5008,Labelled images only,0.0,95.2,42.11
+PlantCity,four,5008,WordScout,30.62,94.88,59.04
+PlantCity,four,5008,PCoreSet,21.29,95.52,54.12
+PlantCity,four,5008,Active search,16.06,95.09,51.02
+PlantCity,four,5008,PCB-Conf,14.16,95.27,50.04
+PlantCity,four,5008,PF-MA,16.06,95.09,51.02
+PlantCity,four,5008,CCMA,17.81,95.35,52.1
+PlantCity,four,5008,UHerding,22.48,94.94,54.53
+PlantCity,four,5008,Entropy,15.23,95.69,50.82
+PlantCity,four,5008,Random,3.81,95.59,44.41
+PlantCity,four,5009,Labelled images only,0.0,90.22,39.91
+PlantCity,four,5009,WordScout,29.78,90.15,56.48
+PlantCity,four,5009,PCoreSet,25.66,91.04,54.58
+PlantCity,four,5009,Active search,18.79,89.85,50.22
+PlantCity,four,5009,PCB-Conf,15.2,89.7,48.15
+PlantCity,four,5009,PF-MA,14.41,89.87,47.79
+PlantCity,four,5009,CCMA,17.71,90.25,49.8
+PlantCity,four,5009,UHerding,11.04,92.75,47.18
+PlantCity,four,5009,Entropy,13.15,90.89,47.54
+PlantCity,four,5009,Random,14.68,90.02,48.0
+PlantCity,four,5010,Labelled images only,0.0,89.98,39.8
+PlantCity,four,5010,WordScout,28.35,90.54,55.85
+PlantCity,four,5010,PCoreSet,22.08,89.8,52.03
+PlantCity,four,5010,Active search,16.74,90.14,49.21
+PlantCity,four,5010,PCB-Conf,20.42,90.06,51.22
+PlantCity,four,5010,PF-MA,17.4,89.76,49.4
+PlantCity,four,5010,CCMA,20.07,90.56,51.25
+PlantCity,four,5010,UHerding,11.68,90.93,46.73
+PlantCity,four,5010,Entropy,11.63,89.8,46.2
+PlantCity,four,5010,Random,3.84,89.88,41.89
+PlantCity,four,5011,Labelled images only,0.0,90.42,39.99
+PlantCity,four,5011,WordScout,29.36,90.9,56.58
+PlantCity,four,5011,PCoreSet,22.08,90.61,52.39
+PlantCity,four,5011,Active search,26.54,90.95,55.03
+PlantCity,four,5011,PCB-Conf,23.58,90.8,53.31
+PlantCity,four,5011,PF-MA,21.65,91.14,52.39
+PlantCity,four,5011,CCMA,16.93,91.14,49.75
+PlantCity,four,5011,UHerding,14.96,92.5,49.25
+PlantCity,four,5011,Entropy,15.84,90.82,49.01
+PlantCity,four,5011,Random,9.27,90.93,45.39
+PlantCity,four,5012,Labelled images only,0.0,94.72,40.07
+PlantCity,four,5012,WordScout,24.22,94.04,53.76
+PlantCity,four,5012,PCoreSet,21.02,94.04,51.91
+PlantCity,four,5012,Active search,18.49,93.82,50.36
+PlantCity,four,5012,PCB-Conf,14.35,94.35,48.19
+PlantCity,four,5012,PF-MA,19.17,93.82,50.75
+PlantCity,four,5012,CCMA,17.09,95.27,50.17
+PlantCity,four,5012,UHerding,15.91,94.91,49.34
+PlantCity,four,5012,Entropy,11.11,94.41,46.35
+PlantCity,four,5012,Random,5.88,95.69,43.88
+PlantCity,four,5013,Labelled images only,0.0,93.39,41.31
+PlantCity,four,5013,WordScout,26.99,93.08,56.22
+PlantCity,four,5013,PCoreSet,23.33,93.6,54.41
+PlantCity,four,5013,Active search,18.07,93.37,51.38
+PlantCity,four,5013,PCB-Conf,18.97,93.19,51.79
+PlantCity,four,5013,PF-MA,18.07,93.17,51.29
+PlantCity,four,5013,CCMA,17.15,93.61,50.97
+PlantCity,four,5013,UHerding,11.95,93.63,48.08
+PlantCity,four,5013,Entropy,11.03,94.29,47.86
+PlantCity,four,5013,Random,3.93,93.46,43.53
+PlantCity,four,5014,Labelled images only,0.0,91.81,40.61
+PlantCity,four,5014,WordScout,28.85,91.65,56.63
+PlantCity,four,5014,PCoreSet,21.55,92.18,52.79
+PlantCity,four,5014,Active search,13.71,91.81,48.26
+PlantCity,four,5014,PCB-Conf,15.66,91.76,49.32
+PlantCity,four,5014,PF-MA,13.71,91.81,48.26
+PlantCity,four,5014,CCMA,19.8,92.04,51.75
+PlantCity,four,5014,UHerding,19.99,91.87,51.78
+PlantCity,four,5014,Entropy,9.37,92.02,45.93
+PlantCity,four,5014,Random,10.08,92.07,46.35
+PlantCity,four,5015,Labelled images only,0.19,92.27,39.14
+PlantCity,four,5015,WordScout,35.07,92.56,59.39
+PlantCity,four,5015,PCoreSet,27.0,92.61,54.76
+PlantCity,four,5015,Active search,23.29,92.27,52.47
+PlantCity,four,5015,PCB-Conf,20.01,92.25,50.57
+PlantCity,four,5015,PF-MA,25.98,92.04,53.93
+PlantCity,four,5015,CCMA,22.19,92.36,51.88
+PlantCity,four,5015,UHerding,17.5,93.49,49.65
+PlantCity,four,5015,Entropy,19.96,92.25,50.54
+PlantCity,four,5015,Random,4.74,92.62,41.92
+PlantCity,four,5016,Labelled images only,0.0,92.03,40.7
+PlantCity,four,5016,WordScout,24.05,90.96,53.64
+PlantCity,four,5016,PCoreSet,24.23,91.21,53.86
+PlantCity,four,5016,Active search,17.4,91.25,50.07
+PlantCity,four,5016,PCB-Conf,17.09,92.03,50.24
+PlantCity,four,5016,PF-MA,17.4,91.25,50.07
+PlantCity,four,5016,CCMA,14.35,92.18,48.78
+PlantCity,four,5016,UHerding,16.36,92.35,49.97
+PlantCity,four,5016,Entropy,11.81,91.44,47.03
+PlantCity,four,5016,Random,4.5,91.76,43.1
+PlantCity,four,5017,Labelled images only,0.46,94.08,40.07
+PlantCity,four,5017,WordScout,30.95,94.43,57.81
+PlantCity,four,5017,PCoreSet,27.94,93.49,55.67
+PlantCity,four,5017,Active search,17.68,94.08,50.0
+PlantCity,four,5017,PCB-Conf,20.2,93.66,51.28
+PlantCity,four,5017,PF-MA,22.09,93.92,52.48
+PlantCity,four,5017,CCMA,21.1,95.3,52.49
+PlantCity,four,5017,UHerding,22.33,95.17,53.15
+PlantCity,four,5017,Entropy,20.24,93.72,51.32
+PlantCity,four,5017,Random,10.15,94.94,46.03
+PlantCity,four,5018,Labelled images only,0.36,95.82,40.75
+PlantCity,four,5018,WordScout,32.01,96.0,59.08
+PlantCity,four,5018,PCoreSet,25.78,96.23,55.58
+PlantCity,four,5018,Active search,25.74,96.07,55.5
+PlantCity,four,5018,PCB-Conf,25.06,95.82,54.99
+PlantCity,four,5018,PF-MA,23.34,96.39,54.24
+PlantCity,four,5018,CCMA,20.18,96.4,52.43
+PlantCity,four,5018,UHerding,13.47,96.34,48.53
+PlantCity,four,5018,Entropy,11.9,96.41,47.65
+PlantCity,four,5018,Random,7.24,94.72,44.25
+PlantCity,four,5019,Labelled images only,0.0,92.0,38.92
+PlantCity,four,5019,WordScout,35.32,92.97,59.71
+PlantCity,four,5019,PCoreSet,25.28,92.56,53.75
+PlantCity,four,5019,Active search,24.77,91.48,52.99
+PlantCity,four,5019,PCB-Conf,24.18,91.68,52.74
+PlantCity,four,5019,PF-MA,24.86,91.88,53.22
+PlantCity,four,5019,CCMA,11.73,92.44,45.87
+PlantCity,four,5019,UHerding,12.2,92.35,46.11
+PlantCity,four,5019,Entropy,17.34,92.86,49.29
+PlantCity,four,5019,Random,4.91,92.35,41.9
+PlantCity,four,5020,Labelled images only,0.0,91.41,38.67
+PlantCity,four,5020,WordScout,28.09,91.45,54.9
+PlantCity,four,5020,PCoreSet,27.6,91.58,54.67
+PlantCity,four,5020,Active search,22.4,91.59,51.67
+PlantCity,four,5020,PCB-Conf,22.19,91.27,51.42
+PlantCity,four,5020,PF-MA,19.77,91.48,50.11
+PlantCity,four,5020,CCMA,11.44,93.08,45.98
+PlantCity,four,5020,UHerding,20.46,92.7,51.03
+PlantCity,four,5020,Entropy,19.3,91.22,49.73
+PlantCity,four,5020,Random,14.51,91.25,46.98
+PlantCity,four,5021,Labelled images only,0.0,94.8,40.11
+PlantCity,four,5021,WordScout,35.5,94.06,60.28
+PlantCity,four,5021,PCoreSet,25.91,94.61,54.98
+PlantCity,four,5021,Active search,24.5,93.37,53.64
+PlantCity,four,5021,PCB-Conf,26.76,94.48,55.41
+PlantCity,four,5021,PF-MA,22.21,94.08,52.62
+PlantCity,four,5021,CCMA,20.15,94.91,51.78
+PlantCity,four,5021,UHerding,20.1,95.15,51.85
+PlantCity,four,5021,Entropy,14.32,94.8,48.37
+PlantCity,four,5021,Random,3.81,94.71,42.27
+PlantCity,four,5022,Labelled images only,0.0,93.12,41.19
+PlantCity,four,5022,WordScout,38.38,92.84,62.47
+PlantCity,four,5022,PCoreSet,30.16,93.21,58.05
+PlantCity,four,5022,Active search,25.98,92.66,55.48
+PlantCity,four,5022,PCB-Conf,24.54,93.47,55.03
+PlantCity,four,5022,PF-MA,28.58,93.16,57.14
+PlantCity,four,5022,CCMA,18.25,93.47,51.52
+PlantCity,four,5022,UHerding,17.09,93.68,50.97
+PlantCity,four,5022,Entropy,15.85,93.37,50.14
+PlantCity,four,5022,Random,0.64,93.18,41.57
+PlantCity,four,5023,Labelled images only,0.0,96.58,40.86
+PlantCity,four,5023,WordScout,23.41,96.02,54.13
+PlantCity,four,5023,PCoreSet,23.68,96.74,54.59
+PlantCity,four,5023,Active search,20.74,96.57,52.83
+PlantCity,four,5023,PCB-Conf,24.82,96.58,55.18
+PlantCity,four,5023,PF-MA,20.74,96.57,52.83
+PlantCity,four,5023,CCMA,20.27,96.43,52.49
+PlantCity,four,5023,UHerding,14.55,96.71,49.31
+PlantCity,four,5023,Entropy,15.26,96.28,49.54
+PlantCity,four,5023,Random,5.23,96.39,43.8
+PlantCity,four,5024,Labelled images only,0.0,94.35,41.73
+PlantCity,four,5024,WordScout,23.19,94.71,54.82
+PlantCity,four,5024,PCoreSet,30.35,94.91,58.9
+PlantCity,four,5024,Active search,20.26,94.55,53.12
+PlantCity,four,5024,PCB-Conf,25.33,94.19,55.79
+PlantCity,four,5024,PF-MA,20.17,94.57,53.08
+PlantCity,four,5024,CCMA,18.54,93.89,51.87
+PlantCity,four,5024,UHerding,20.08,94.37,52.94
+PlantCity,four,5024,Entropy,19.78,95.07,53.08
+PlantCity,four,5024,Random,8.46,93.56,46.1
+PlantCity,four,5025,Labelled images only,0.09,90.3,38.26
+PlantCity,four,5025,WordScout,29.42,90.47,55.25
+PlantCity,four,5025,PCoreSet,22.39,90.57,51.24
+PlantCity,four,5025,Active search,29.74,89.88,55.19
+PlantCity,four,5025,PCB-Conf,19.55,89.76,49.25
+PlantCity,four,5025,PF-MA,28.14,90.35,54.46
+PlantCity,four,5025,CCMA,14.06,90.46,46.39
+PlantCity,four,5025,UHerding,16.6,92.08,48.53
+PlantCity,four,5025,Entropy,14.81,90.89,47.0
+PlantCity,four,5025,Random,7.0,90.26,42.23
+PlantCity,four,5026,Labelled images only,0.19,89.93,39.88
+PlantCity,four,5026,WordScout,39.18,90.09,61.7
+PlantCity,four,5026,PCoreSet,24.16,90.09,53.32
+PlantCity,four,5026,Active search,24.77,90.52,53.85
+PlantCity,four,5026,PCB-Conf,18.72,90.27,50.37
+PlantCity,four,5026,PF-MA,24.77,90.52,53.85
+PlantCity,four,5026,CCMA,21.51,91.14,52.31
+PlantCity,four,5026,UHerding,15.27,91.05,48.79
+PlantCity,four,5026,Entropy,12.59,89.63,46.67
+PlantCity,four,5026,Random,10.95,90.19,46.0
+PlantCity,four,5027,Labelled images only,0.19,90.86,38.55
+PlantCity,four,5027,WordScout,31.83,90.87,56.81
+PlantCity,four,5027,PCoreSet,29.94,91.21,55.86
+PlantCity,four,5027,Active search,24.95,90.96,52.87
+PlantCity,four,5027,PCB-Conf,20.34,90.69,50.1
+PlantCity,four,5027,PF-MA,28.09,90.5,54.49
+PlantCity,four,5027,CCMA,20.95,91.14,50.65
+PlantCity,four,5027,UHerding,24.6,91.24,52.79
+PlantCity,four,5027,Entropy,14.65,90.32,46.67
+PlantCity,four,5027,Random,6.9,91.42,42.65
+PlantCity,four,5028,Labelled images only,0.0,95.44,40.38
+PlantCity,four,5028,WordScout,26.13,95.22,55.36
+PlantCity,four,5028,PCoreSet,22.02,95.44,53.08
+PlantCity,four,5028,Active search,20.37,95.25,52.05
+PlantCity,four,5028,PCB-Conf,23.49,95.49,53.95
+PlantCity,four,5028,PF-MA,21.25,95.08,52.49
+PlantCity,four,5028,CCMA,20.69,95.27,52.24
+PlantCity,four,5028,UHerding,20.85,95.57,52.46
+PlantCity,four,5028,Entropy,17.66,95.08,50.42
+PlantCity,four,5028,Random,4.78,95.43,43.14
+PlantCity,four,5029,Labelled images only,0.0,90.93,38.47
+PlantCity,four,5029,WordScout,24.79,91.74,53.12
+PlantCity,four,5029,PCoreSet,16.11,91.15,47.86
+PlantCity,four,5029,Active search,15.28,90.62,47.15
+PlantCity,four,5029,PCB-Conf,14.17,90.77,46.58
+PlantCity,four,5029,PF-MA,15.96,90.95,47.69
+PlantCity,four,5029,CCMA,15.63,90.72,47.4
+PlantCity,four,5029,UHerding,19.58,91.37,49.95
+PlantCity,four,5029,Entropy,17.91,91.06,48.86
+PlantCity,four,5029,Random,5.04,91.59,41.66
+PlantCity,four,5030,Labelled images only,0.09,97.15,41.15
+PlantCity,four,5030,WordScout,23.19,97.96,54.82
+PlantCity,four,5030,PCoreSet,21.69,97.15,53.61
+PlantCity,four,5030,Active search,20.47,97.13,52.9
+PlantCity,four,5030,PCB-Conf,17.24,97.96,51.39
+PlantCity,four,5030,PF-MA,21.52,97.13,53.51
+PlantCity,four,5030,CCMA,22.75,97.2,54.25
+PlantCity,four,5030,UHerding,11.76,97.52,48.05
+PlantCity,four,5030,Entropy,17.74,97.3,51.4
+PlantCity,four,5030,Random,8.34,97.8,46.19
+PlantCity,four,5031,Labelled images only,0.18,92.88,39.39
+PlantCity,four,5031,WordScout,26.69,93.09,54.78
+PlantCity,four,5031,PCoreSet,25.96,93.55,54.55
+PlantCity,four,5031,Active search,25.6,93.3,54.25
+PlantCity,four,5031,PCB-Conf,23.32,93.24,52.9
+PlantCity,four,5031,PF-MA,21.85,93.12,52.0
+PlantCity,four,5031,CCMA,12.22,92.94,46.37
+PlantCity,four,5031,UHerding,14.24,94.8,48.32
+PlantCity,four,5031,Entropy,14.29,94.1,48.05
+PlantCity,four,5031,Random,9.0,92.55,44.35
+PlantCity,four,5032,Labelled images only,0.0,93.39,41.31
+PlantCity,four,5032,WordScout,34.77,92.84,60.46
+PlantCity,four,5032,PCoreSet,26.41,92.99,55.86
+PlantCity,four,5032,Active search,20.3,93.78,52.8
+PlantCity,four,5032,PCB-Conf,20.64,93.39,52.82
+PlantCity,four,5032,PF-MA,20.3,93.78,52.8
+PlantCity,four,5032,CCMA,17.19,93.52,50.95
+PlantCity,four,5032,UHerding,16.34,93.52,50.47
+PlantCity,four,5032,Entropy,9.24,93.42,46.47
+PlantCity,four,5032,Random,5.68,93.48,44.52
+PlantCity,four,5033,Labelled images only,0.0,90.6,40.07
+PlantCity,four,5033,WordScout,29.96,91.11,57.01
+PlantCity,four,5033,PCoreSet,21.38,91.27,52.29
+PlantCity,four,5033,Active search,15.05,91.19,48.73
+PlantCity,four,5033,PCB-Conf,22.1,91.24,52.68
+PlantCity,four,5033,PF-MA,13.59,91.18,47.91
+PlantCity,four,5033,CCMA,20.77,91.39,52.01
+PlantCity,four,5033,UHerding,15.12,92.49,49.34
+PlantCity,four,5033,Entropy,16.21,91.69,49.6
+PlantCity,four,5033,Random,8.52,90.47,44.77
+PlantCity,four,5034,Labelled images only,0.09,96.72,40.97
+PlantCity,four,5034,WordScout,32.37,97.2,59.8
+PlantCity,four,5034,PCoreSet,31.53,97.06,59.25
+PlantCity,four,5034,Active search,25.08,96.85,55.44
+PlantCity,four,5034,PCB-Conf,26.08,96.89,56.04
+PlantCity,four,5034,PF-MA,23.89,96.88,54.77
+PlantCity,four,5034,CCMA,22.09,97.42,53.96
+PlantCity,four,5034,UHerding,22.88,97.05,54.26
+PlantCity,four,5034,Entropy,18.62,97.24,51.88
+PlantCity,four,5034,Random,3.06,97.07,42.83
+PlantCity,four,5035,Labelled images only,0.0,94.07,41.61
+PlantCity,four,5035,WordScout,25.93,95.16,56.55
+PlantCity,four,5035,PCoreSet,25.9,93.91,55.98
+PlantCity,four,5035,Active search,18.43,94.45,52.06
+PlantCity,four,5035,PCB-Conf,24.37,94.76,55.5
+PlantCity,four,5035,PF-MA,19.22,94.79,52.65
+PlantCity,four,5035,CCMA,26.71,94.36,56.63
+PlantCity,four,5035,UHerding,14.61,95.06,50.2
+PlantCity,four,5035,Entropy,12.44,95.51,49.18
+PlantCity,four,5035,Random,3.84,94.06,43.75
+PlantCity,four,5036,Labelled images only,0.19,93.75,39.77
+PlantCity,four,5036,WordScout,28.17,94.06,56.05
+PlantCity,four,5036,PCoreSet,22.79,95.15,53.4
+PlantCity,four,5036,Active search,21.32,94.14,52.13
+PlantCity,four,5036,PCB-Conf,15.8,94.14,48.94
+PlantCity,four,5036,PF-MA,20.81,94.36,51.93
+PlantCity,four,5036,CCMA,20.18,93.92,51.38
+PlantCity,four,5036,UHerding,18.93,94.29,50.81
+PlantCity,four,5036,Entropy,10.97,94.29,46.22
+PlantCity,four,5036,Random,5.94,93.75,43.09
+PlantCity,four,5037,Labelled images only,0.09,92.22,40.84
+PlantCity,four,5037,WordScout,28.29,92.47,56.68
+PlantCity,four,5037,PCoreSet,27.05,92.42,55.96
+PlantCity,four,5037,Active search,18.15,93.08,51.29
+PlantCity,four,5037,PCB-Conf,22.5,92.24,53.35
+PlantCity,four,5037,PF-MA,23.45,92.2,53.86
+PlantCity,four,5037,CCMA,22.93,92.83,53.85
+PlantCity,four,5037,UHerding,16.99,92.68,50.47
+PlantCity,four,5037,Entropy,16.22,92.08,49.77
+PlantCity,four,5037,Random,6.19,91.84,44.07
+PlantCity,four,5038,Labelled images only,0.0,92.94,41.11
+PlantCity,four,5038,WordScout,27.47,92.64,56.3
+PlantCity,four,5038,PCoreSet,19.04,94.06,52.22
+PlantCity,four,5038,Active search,20.77,93.32,52.86
+PlantCity,four,5038,PCB-Conf,16.42,93.14,50.35
+PlantCity,four,5038,PF-MA,20.77,93.32,52.86
+PlantCity,four,5038,CCMA,18.01,93.74,51.51
+PlantCity,four,5038,UHerding,9.97,92.69,46.56
+PlantCity,four,5038,Entropy,14.83,93.73,49.73
+PlantCity,four,5038,Random,10.67,92.0,46.64
+PlantCity,four,5039,Labelled images only,0.0,92.96,41.12
+PlantCity,four,5039,WordScout,25.66,93.49,55.66
+PlantCity,four,5039,PCoreSet,26.21,93.35,55.91
+PlantCity,four,5039,Active search,21.34,92.15,52.66
+PlantCity,four,5039,PCB-Conf,16.26,92.97,50.19
+PlantCity,four,5039,PF-MA,18.32,92.52,51.14
+PlantCity,four,5039,CCMA,20.82,92.15,52.37
+PlantCity,four,5039,UHerding,13.19,94.51,49.16
+PlantCity,four,5039,Entropy,12.81,93.17,48.36
+PlantCity,four,5039,Random,3.76,92.29,42.92
+PlantWild,four,5100,Labelled images only,4.88,88.87,50.69
+PlantWild,four,5100,WordScout,38.33,89.57,66.28
+PlantWild,four,5100,PCoreSet,35.39,88.95,64.61
+PlantWild,four,5100,Active search,32.19,89.34,63.36
+PlantWild,four,5100,PCB-Conf,29.89,89.59,62.46
+PlantWild,four,5100,PF-MA,29.85,89.29,62.27
+PlantWild,four,5100,CCMA,14.68,90.24,55.89
+PlantWild,four,5100,UHerding,20.56,89.85,58.35
+PlantWild,four,5100,Entropy,15.74,90.1,56.3
+PlantWild,four,5100,Random,6.89,89.68,52.05
+PlantWild,four,5101,Labelled images only,9.09,87.64,44.79
+PlantWild,four,5101,WordScout,42.25,86.87,62.53
+PlantWild,four,5101,PCoreSet,28.92,87.93,55.74
+PlantWild,four,5101,Active search,35.37,89.03,59.76
+PlantWild,four,5101,PCB-Conf,36.23,88.18,59.85
+PlantWild,four,5101,PF-MA,35.1,88.83,59.53
+PlantWild,four,5101,CCMA,15.45,88.54,48.67
+PlantWild,four,5101,UHerding,24.14,88.59,53.44
+PlantWild,four,5101,Entropy,18.97,87.79,50.25
+PlantWild,four,5101,Random,9.48,88.81,45.54
+PlantWild,four,5102,Labelled images only,3.78,91.01,48.72
+PlantWild,four,5102,WordScout,33.77,91.99,63.76
+PlantWild,four,5102,PCoreSet,29.33,91.06,61.13
+PlantWild,four,5102,Active search,22.26,91.72,58.04
+PlantWild,four,5102,PCB-Conf,24.64,91.49,59.08
+PlantWild,four,5102,PF-MA,24.49,91.72,59.12
+PlantWild,four,5102,CCMA,16.76,91.52,55.27
+PlantWild,four,5102,UHerding,12.3,91.82,53.27
+PlantWild,four,5102,Entropy,14.56,90.43,53.64
+PlantWild,four,5102,Random,6.79,90.93,50.14
+PlantWild,four,5103,Labelled images only,6.36,87.91,45.9
+PlantWild,four,5103,WordScout,31.2,88.32,58.89
+PlantWild,four,5103,PCoreSet,26.65,88.59,56.68
+PlantWild,four,5103,Active search,26.72,88.09,56.48
+PlantWild,four,5103,PCB-Conf,38.0,88.39,62.43
+PlantWild,four,5103,PF-MA,28.62,88.11,57.46
+PlantWild,four,5103,CCMA,12.21,89.0,49.44
+PlantWild,four,5103,UHerding,27.33,89.14,57.3
+PlantWild,four,5103,Entropy,18.08,88.7,52.32
+PlantWild,four,5103,Random,9.44,87.38,47.23
+PlantWild,four,5104,Labelled images only,12.84,86.54,44.11
+PlantWild,four,5104,WordScout,38.63,86.9,59.11
+PlantWild,four,5104,PCoreSet,39.7,87.05,59.79
+PlantWild,four,5104,Active search,35.73,86.66,57.34
+PlantWild,four,5104,PCB-Conf,36.29,87.67,58.09
+PlantWild,four,5104,PF-MA,35.74,87.12,57.54
+PlantWild,four,5104,CCMA,14.58,86.33,45.02
+PlantWild,four,5104,UHerding,22.34,87.15,49.84
+PlantWild,four,5104,Entropy,19.68,87.56,48.48
+PlantWild,four,5104,Random,20.17,87.43,48.7
+PlantWild,four,5105,Labelled images only,7.98,90.66,45.56
+PlantWild,four,5105,WordScout,36.13,90.35,60.78
+PlantWild,four,5105,PCoreSet,29.24,90.96,57.3
+PlantWild,four,5105,Active search,34.69,90.51,60.06
+PlantWild,four,5105,PCB-Conf,37.34,90.48,61.49
+PlantWild,four,5105,PF-MA,37.39,91.65,62.06
+PlantWild,four,5105,CCMA,11.84,91.15,47.89
+PlantWild,four,5105,UHerding,25.1,91.63,55.34
+PlantWild,four,5105,Entropy,15.94,91.47,50.27
+PlantWild,four,5105,Random,12.01,90.87,47.86
+PlantWild,four,5106,Labelled images only,8.66,87.16,44.35
+PlantWild,four,5106,WordScout,35.22,87.2,58.85
+PlantWild,four,5106,PCoreSet,27.02,88.61,55.02
+PlantWild,four,5106,Active search,28.11,86.8,54.79
+PlantWild,four,5106,PCB-Conf,28.73,87.17,55.29
+PlantWild,four,5106,PF-MA,26.18,87.63,54.11
+PlantWild,four,5106,CCMA,15.11,87.58,48.05
+PlantWild,four,5106,UHerding,21.98,88.18,52.07
+PlantWild,four,5106,Entropy,14.87,87.53,47.9
+PlantWild,four,5106,Random,11.33,87.36,45.89
+PlantWild,four,5107,Labelled images only,9.74,88.12,47.74
+PlantWild,four,5107,WordScout,37.0,87.75,61.61
+PlantWild,four,5107,PCoreSet,31.23,88.19,58.85
+PlantWild,four,5107,Active search,27.62,87.02,56.42
+PlantWild,four,5107,PCB-Conf,27.8,88.3,57.14
+PlantWild,four,5107,PF-MA,28.29,86.89,56.7
+PlantWild,four,5107,CCMA,10.76,87.75,48.09
+PlantWild,four,5107,UHerding,16.95,86.87,50.85
+PlantWild,four,5107,Entropy,19.08,86.51,51.77
+PlantWild,four,5107,Random,16.78,86.47,50.57
+PlantWild,four,5108,Labelled images only,7.67,93.98,49.52
+PlantWild,four,5108,WordScout,38.58,95.54,66.2
+PlantWild,four,5108,PCoreSet,23.87,94.53,58.13
+PlantWild,four,5108,Active search,29.88,94.78,61.35
+PlantWild,four,5108,PCB-Conf,31.48,95.23,62.39
+PlantWild,four,5108,PF-MA,30.75,95.1,61.95
+PlantWild,four,5108,CCMA,12.82,95.13,52.73
+PlantWild,four,5108,UHerding,17.34,95.37,55.17
+PlantWild,four,5108,Entropy,15.88,94.49,54.0
+PlantWild,four,5108,Random,17.8,94.31,54.9
+PlantWild,four,5109,Labelled images only,4.52,89.64,45.79
+PlantWild,four,5109,WordScout,35.1,89.37,61.42
+PlantWild,four,5109,PCoreSet,29.61,89.21,58.51
+PlantWild,four,5109,Active search,33.45,89.5,60.63
+PlantWild,four,5109,PCB-Conf,35.83,89.83,62.01
+PlantWild,four,5109,PF-MA,30.84,89.04,59.06
+PlantWild,four,5109,CCMA,9.71,89.04,48.17
+PlantWild,four,5109,UHerding,17.27,91.38,53.21
+PlantWild,four,5109,Entropy,11.4,89.71,49.37
+PlantWild,four,5109,Random,5.93,90.05,46.72
+PlantWild,four,5110,Labelled images only,13.13,89.34,45.46
+PlantWild,four,5110,WordScout,39.1,89.04,60.29
+PlantWild,four,5110,PCoreSet,36.8,88.62,58.78
+PlantWild,four,5110,Active search,36.69,89.05,58.9
+PlantWild,four,5110,PCB-Conf,36.59,88.16,58.46
+PlantWild,four,5110,PF-MA,36.45,88.97,58.73
+PlantWild,four,5110,CCMA,18.09,89.81,48.51
+PlantWild,four,5110,UHerding,23.93,90.1,52.0
+PlantWild,four,5110,Entropy,22.25,89.24,50.67
+PlantWild,four,5110,Random,13.42,90.07,45.94
+PlantWild,four,5111,Labelled images only,9.51,87.83,45.11
+PlantWild,four,5111,WordScout,34.82,88.23,59.1
+PlantWild,four,5111,PCoreSet,31.28,88.67,57.37
+PlantWild,four,5111,Active search,38.43,88.31,61.1
+PlantWild,four,5111,PCB-Conf,39.94,87.91,61.75
+PlantWild,four,5111,PF-MA,38.77,88.45,61.35
+PlantWild,four,5111,CCMA,17.37,88.4,49.66
+PlantWild,four,5111,UHerding,17.29,88.64,49.72
+PlantWild,four,5111,Entropy,13.55,88.58,47.66
+PlantWild,four,5111,Random,8.23,87.33,44.18
+PlantWild,four,5112,Labelled images only,6.67,85.74,40.21
+PlantWild,four,5112,WordScout,43.54,88.22,62.5
+PlantWild,four,5112,PCoreSet,36.06,86.74,57.56
+PlantWild,four,5112,Active search,36.41,86.66,57.73
+PlantWild,four,5112,PCB-Conf,39.83,86.16,59.48
+PlantWild,four,5112,PF-MA,33.06,85.59,55.34
+PlantWild,four,5112,CCMA,8.01,88.65,42.22
+PlantWild,four,5112,UHerding,16.06,87.52,46.38
+PlantWild,four,5112,Entropy,17.06,86.3,46.43
+PlantWild,four,5112,Random,7.42,87.28,41.3
+PlantWild,four,5113,Labelled images only,6.13,92.13,50.43
+PlantWild,four,5113,WordScout,33.02,91.52,63.15
+PlantWild,four,5113,PCoreSet,33.97,91.71,63.71
+PlantWild,four,5113,Active search,29.74,91.27,61.43
+PlantWild,four,5113,PCB-Conf,31.76,92.11,62.85
+PlantWild,four,5113,PF-MA,27.17,91.4,60.26
+PlantWild,four,5113,CCMA,14.26,93.04,54.84
+PlantWild,four,5113,UHerding,15.62,91.64,54.78
+PlantWild,four,5113,Entropy,17.83,91.85,55.96
+PlantWild,four,5113,Random,14.43,91.69,54.23
+PlantWild,four,5114,Labelled images only,8.61,95.95,48.31
+PlantWild,four,5114,WordScout,37.57,95.29,63.81
+PlantWild,four,5114,PCoreSet,33.05,96.29,61.8
+PlantWild,four,5114,Active search,24.73,95.96,57.11
+PlantWild,four,5114,PCB-Conf,27.71,96.87,59.15
+PlantWild,four,5114,PF-MA,28.58,95.93,59.2
+PlantWild,four,5114,CCMA,21.94,95.99,55.6
+PlantWild,four,5114,UHerding,22.54,96.31,56.08
+PlantWild,four,5114,Entropy,16.36,95.98,52.55
+PlantWild,four,5114,Random,11.8,95.81,49.98
+PlantWild,four,5115,Labelled images only,10.69,87.63,43.33
+PlantWild,four,5115,WordScout,39.46,87.62,59.89
+PlantWild,four,5115,PCoreSet,36.05,87.11,57.71
+PlantWild,four,5115,Active search,37.9,87.79,59.06
+PlantWild,four,5115,PCB-Conf,38.55,87.47,59.3
+PlantWild,four,5115,PF-MA,35.06,88.51,57.74
+PlantWild,four,5115,CCMA,14.56,89.4,46.31
+PlantWild,four,5115,UHerding,24.85,88.84,52.0
+PlantWild,four,5115,Entropy,20.22,87.64,48.82
+PlantWild,four,5115,Random,14.25,87.19,45.2
+PlantWild,four,5116,Labelled images only,10.6,90.18,41.95
+PlantWild,four,5116,WordScout,42.45,89.94,61.16
+PlantWild,four,5116,PCoreSet,39.47,90.58,59.6
+PlantWild,four,5116,Active search,37.23,90.32,58.14
+PlantWild,four,5116,PCB-Conf,41.12,89.79,60.29
+PlantWild,four,5116,PF-MA,40.76,90.13,60.21
+PlantWild,four,5116,CCMA,22.5,90.15,49.15
+PlantWild,four,5116,UHerding,33.71,90.87,56.23
+PlantWild,four,5116,Entropy,18.27,90.18,46.6
+PlantWild,four,5116,Random,18.01,90.21,46.45
+PlantWild,four,5117,Labelled images only,0.89,86.01,49.9
+PlantWild,four,5117,WordScout,30.34,87.1,63.02
+PlantWild,four,5117,PCoreSet,17.31,87.2,57.55
+PlantWild,four,5117,Active search,17.93,86.22,57.25
+PlantWild,four,5117,PCB-Conf,25.83,86.06,60.51
+PlantWild,four,5117,PF-MA,23.5,86.62,59.84
+PlantWild,four,5117,CCMA,6.8,86.95,52.95
+PlantWild,four,5117,UHerding,6.43,86.54,52.55
+PlantWild,four,5117,Entropy,5.89,87.59,52.93
+PlantWild,four,5117,Random,5.08,86.25,51.81
+PlantWild,four,5118,Labelled images only,9.31,84.46,43.47
+PlantWild,four,5118,WordScout,33.22,84.52,56.54
+PlantWild,four,5118,PCoreSet,31.07,85.55,55.83
+PlantWild,four,5118,Active search,28.25,84.18,53.68
+PlantWild,four,5118,PCB-Conf,33.21,84.88,56.7
+PlantWild,four,5118,PF-MA,26.18,84.54,52.71
+PlantWild,four,5118,CCMA,14.97,85.48,47.02
+PlantWild,four,5118,UHerding,18.1,86.77,49.31
+PlantWild,four,5118,Entropy,11.45,85.52,45.12
+PlantWild,four,5118,Random,9.01,86.1,44.05
+PlantWild,four,5119,Labelled images only,6.0,84.27,43.95
+PlantWild,four,5119,WordScout,42.23,83.9,62.44
+PlantWild,four,5119,PCoreSet,33.58,84.73,58.38
+PlantWild,four,5119,Active search,33.05,84.74,58.11
+PlantWild,four,5119,PCB-Conf,39.13,84.8,61.28
+PlantWild,four,5119,PF-MA,31.86,84.96,57.6
+PlantWild,four,5119,CCMA,14.27,85.04,48.58
+PlantWild,four,5119,UHerding,16.61,87.45,50.96
+PlantWild,four,5119,Entropy,18.06,84.08,50.07
+PlantWild,four,5119,Random,12.76,85.84,48.19
+PlantWild,four,5120,Labelled images only,7.23,91.61,43.03
+PlantWild,four,5120,WordScout,38.84,90.77,60.87
+PlantWild,four,5120,PCoreSet,32.16,92.38,57.71
+PlantWild,four,5120,Active search,36.42,90.53,59.37
+PlantWild,four,5120,PCB-Conf,37.61,91.13,60.32
+PlantWild,four,5120,PF-MA,31.6,90.35,56.52
+PlantWild,four,5120,CCMA,27.62,92.08,54.97
+PlantWild,four,5120,UHerding,24.66,93.33,53.79
+PlantWild,four,5120,Entropy,14.47,92.6,47.62
+PlantWild,four,5120,Random,7.6,91.45,43.17
+PlantWild,four,5121,Labelled images only,3.76,88.58,47.46
+PlantWild,four,5121,WordScout,33.05,88.3,61.51
+PlantWild,four,5121,PCoreSet,32.56,89.71,62.0
+PlantWild,four,5121,Active search,22.24,88.82,56.54
+PlantWild,four,5121,PCB-Conf,25.1,89.09,58.07
+PlantWild,four,5121,PF-MA,21.79,88.96,56.39
+PlantWild,four,5121,CCMA,9.41,90.13,51.0
+PlantWild,four,5121,UHerding,15.28,89.88,53.71
+PlantWild,four,5121,Entropy,13.91,89.47,52.84
+PlantWild,four,5121,Random,12.68,88.64,51.81
+PlantWild,four,5122,Labelled images only,5.11,90.13,51.49
+PlantWild,four,5122,WordScout,26.63,90.71,61.58
+PlantWild,four,5122,PCoreSet,21.88,90.65,59.39
+PlantWild,four,5122,Active search,21.65,89.83,58.84
+PlantWild,four,5122,PCB-Conf,25.66,90.25,60.89
+PlantWild,four,5122,PF-MA,19.93,89.71,57.99
+PlantWild,four,5122,CCMA,6.65,90.75,52.52
+PlantWild,four,5122,UHerding,12.92,91.84,55.97
+PlantWild,four,5122,Entropy,9.03,90.68,53.57
+PlantWild,four,5122,Random,6.75,90.83,52.61
+PlantWild,four,5123,Labelled images only,4.12,90.02,48.37
+PlantWild,four,5123,WordScout,33.35,90.1,62.58
+PlantWild,four,5123,PCoreSet,34.04,90.37,63.06
+PlantWild,four,5123,Active search,32.59,90.16,62.25
+PlantWild,four,5123,PCB-Conf,31.41,90.5,61.85
+PlantWild,four,5123,PF-MA,26.4,90.44,59.39
+PlantWild,four,5123,CCMA,11.53,89.79,51.85
+PlantWild,four,5123,UHerding,14.59,91.09,54.0
+PlantWild,four,5123,Entropy,8.52,90.16,50.58
+PlantWild,four,5123,Random,10.59,90.22,51.61
+PlantWild,four,5124,Labelled images only,8.21,89.12,44.99
+PlantWild,four,5124,WordScout,40.02,89.31,62.42
+PlantWild,four,5124,PCoreSet,32.89,89.46,58.6
+PlantWild,four,5124,Active search,32.22,89.16,58.1
+PlantWild,four,5124,PCB-Conf,29.5,89.68,56.85
+PlantWild,four,5124,PF-MA,30.28,89.33,57.12
+PlantWild,four,5124,CCMA,13.3,90.27,48.29
+PlantWild,four,5124,UHerding,19.21,90.75,51.73
+PlantWild,four,5124,Entropy,13.31,90.15,48.24
+PlantWild,four,5124,Random,10.81,89.95,46.78
+PlantWild,four,5125,Labelled images only,9.37,84.57,43.55
+PlantWild,four,5125,WordScout,49.58,84.3,65.36
+PlantWild,four,5125,PCoreSet,39.54,84.84,60.13
+PlantWild,four,5125,Active search,30.28,83.47,54.46
+PlantWild,four,5125,PCB-Conf,39.56,84.32,59.91
+PlantWild,four,5125,PF-MA,38.67,83.77,59.17
+PlantWild,four,5125,CCMA,22.54,84.44,50.68
+PlantWild,four,5125,UHerding,30.37,84.75,55.09
+PlantWild,four,5125,Entropy,20.11,83.15,48.76
+PlantWild,four,5125,Random,12.63,84.84,45.45
+PlantWild,four,5126,Labelled images only,6.07,84.37,41.66
+PlantWild,four,5126,WordScout,41.01,84.24,60.66
+PlantWild,four,5126,PCoreSet,36.96,84.51,58.57
+PlantWild,four,5126,Active search,32.01,85.2,56.19
+PlantWild,four,5126,PCB-Conf,33.32,84.33,56.5
+PlantWild,four,5126,PF-MA,34.08,84.59,57.04
+PlantWild,four,5126,CCMA,15.17,84.98,46.9
+PlantWild,four,5126,UHerding,19.46,85.63,49.54
+PlantWild,four,5126,Entropy,9.72,86.29,44.53
+PlantWild,four,5126,Random,9.24,84.5,43.45
+PlantWild,four,5127,Labelled images only,5.51,91.43,49.78
+PlantWild,four,5127,WordScout,34.27,91.64,63.82
+PlantWild,four,5127,PCoreSet,27.58,92.34,60.94
+PlantWild,four,5127,Active search,24.87,90.68,58.77
+PlantWild,four,5127,PCB-Conf,28.41,90.97,60.63
+PlantWild,four,5127,PF-MA,25.21,90.94,59.07
+PlantWild,four,5127,CCMA,16.89,91.01,55.07
+PlantWild,four,5127,UHerding,13.61,91.39,53.67
+PlantWild,four,5127,Entropy,11.16,92.35,52.98
+PlantWild,four,5127,Random,6.83,91.48,50.43
+PlantWild,four,5128,Labelled images only,1.01,93.28,54.14
+PlantWild,four,5128,WordScout,29.3,93.42,66.22
+PlantWild,four,5128,PCoreSet,31.59,92.69,66.77
+PlantWild,four,5128,Active search,28.59,92.8,65.56
+PlantWild,four,5128,PCB-Conf,30.51,92.71,66.32
+PlantWild,four,5128,PF-MA,23.1,92.96,63.32
+PlantWild,four,5128,CCMA,1.62,93.41,54.47
+PlantWild,four,5128,UHerding,9.05,93.53,57.69
+PlantWild,four,5128,Entropy,7.5,93.5,57.01
+PlantWild,four,5128,Random,6.77,93.63,56.78
+PlantWild,four,5129,Labelled images only,4.3,91.98,46.81
+PlantWild,four,5129,WordScout,35.19,90.44,61.98
+PlantWild,four,5129,PCoreSet,31.71,91.77,60.83
+PlantWild,four,5129,Active search,28.93,91.45,59.25
+PlantWild,four,5129,PCB-Conf,30.35,91.61,60.05
+PlantWild,four,5129,PF-MA,24.73,92.14,57.42
+PlantWild,four,5129,CCMA,11.61,91.63,50.41
+PlantWild,four,5129,UHerding,14.22,92.2,52.03
+PlantWild,four,5129,Entropy,8.93,91.93,49.17
+PlantWild,four,5129,Random,4.09,91.22,46.34
+PlantWild,four,5130,Labelled images only,6.97,92.06,48.22
+PlantWild,four,5130,WordScout,30.81,92.85,60.89
+PlantWild,four,5130,PCoreSet,29.91,92.32,60.17
+PlantWild,four,5130,Active search,21.5,92.42,55.89
+PlantWild,four,5130,PCB-Conf,30.85,92.27,60.63
+PlantWild,four,5130,PF-MA,29.78,92.62,60.25
+PlantWild,four,5130,CCMA,12.33,92.97,51.43
+PlantWild,four,5130,UHerding,14.68,93.57,52.93
+PlantWild,four,5130,Entropy,16.05,93.5,53.6
+PlantWild,four,5130,Random,12.07,91.96,50.81
+PlantWild,four,5131,Labelled images only,2.53,87.26,46.18
+PlantWild,four,5131,WordScout,33.99,86.78,61.18
+PlantWild,four,5131,PCoreSet,28.37,87.74,58.95
+PlantWild,four,5131,Active search,26.71,86.35,57.43
+PlantWild,four,5131,PCB-Conf,32.74,87.24,60.82
+PlantWild,four,5131,PF-MA,26.77,86.01,57.29
+PlantWild,four,5131,CCMA,8.42,87.16,48.98
+PlantWild,four,5131,UHerding,11.14,88.54,51.01
+PlantWild,four,5131,Entropy,5.8,87.06,47.66
+PlantWild,four,5131,Random,3.92,86.88,46.66
+PlantWild,four,5132,Labelled images only,7.82,92.67,46.39
+PlantWild,four,5132,WordScout,35.79,92.02,61.35
+PlantWild,four,5132,PCoreSet,32.44,92.75,59.85
+PlantWild,four,5132,Active search,31.66,92.71,59.41
+PlantWild,four,5132,PCB-Conf,36.45,93.22,62.26
+PlantWild,four,5132,PF-MA,34.0,92.87,60.76
+PlantWild,four,5132,CCMA,22.89,91.87,54.25
+PlantWild,four,5132,UHerding,23.7,92.76,55.09
+PlantWild,four,5132,Entropy,9.41,93.04,47.42
+PlantWild,four,5132,Random,11.14,93.36,48.51
+PlantWild,four,5133,Labelled images only,8.9,89.98,45.76
+PlantWild,four,5133,WordScout,37.95,89.31,61.3
+PlantWild,four,5133,PCoreSet,34.34,90.85,60.02
+PlantWild,four,5133,Active search,30.33,89.79,57.36
+PlantWild,four,5133,PCB-Conf,32.0,89.6,58.18
+PlantWild,four,5133,PF-MA,30.53,89.79,57.47
+PlantWild,four,5133,CCMA,16.16,90.65,50.02
+PlantWild,four,5133,UHerding,17.4,91.7,51.17
+PlantWild,four,5133,Entropy,17.38,90.42,50.58
+PlantWild,four,5133,Random,10.81,90.08,46.84
+PlantWild,four,5134,Labelled images only,3.98,89.74,45.56
+PlantWild,four,5134,WordScout,36.47,90.56,62.69
+PlantWild,four,5134,PCoreSet,27.38,90.05,57.77
+PlantWild,four,5134,Active search,28.01,89.45,57.8
+PlantWild,four,5134,PCB-Conf,40.95,89.71,64.59
+PlantWild,four,5134,PF-MA,34.65,90.62,61.78
+PlantWild,four,5134,CCMA,9.92,89.81,48.65
+PlantWild,four,5134,UHerding,11.86,90.52,50.0
+PlantWild,four,5134,Entropy,9.33,91.45,49.15
+PlantWild,four,5134,Random,3.76,90.08,45.61
+PlantWild,four,5135,Labelled images only,4.45,87.98,47.48
+PlantWild,four,5135,WordScout,34.47,87.45,61.76
+PlantWild,four,5135,PCoreSet,30.02,87.4,59.58
+PlantWild,four,5135,Active search,38.36,87.81,63.83
+PlantWild,four,5135,PCB-Conf,29.59,87.84,59.6
+PlantWild,four,5135,PF-MA,35.57,87.3,62.22
+PlantWild,four,5135,CCMA,20.13,89.0,55.61
+PlantWild,four,5135,UHerding,16.84,89.38,54.21
+PlantWild,four,5135,Entropy,14.89,87.95,52.53
+PlantWild,four,5135,Random,9.28,88.6,50.14
+PlantWild,four,5136,Labelled images only,7.6,84.46,40.21
+PlantWild,four,5136,WordScout,44.75,84.27,61.51
+PlantWild,four,5136,PCoreSet,44.72,83.64,61.23
+PlantWild,four,5136,Active search,41.87,85.35,60.32
+PlantWild,four,5136,PCB-Conf,45.65,83.36,61.65
+PlantWild,four,5136,PF-MA,38.98,85.91,58.89
+PlantWild,four,5136,CCMA,13.58,87.77,45.06
+PlantWild,four,5136,UHerding,21.26,87.55,49.38
+PlantWild,four,5136,Entropy,14.88,85.05,44.65
+PlantWild,four,5136,Random,14.11,84.7,44.06
+PlantWild,four,5137,Labelled images only,2.0,91.22,47.97
+PlantWild,four,5137,WordScout,34.1,90.87,63.35
+PlantWild,four,5137,PCoreSet,28.84,91.29,61.01
+PlantWild,four,5137,Active search,37.03,89.62,64.12
+PlantWild,four,5137,PCB-Conf,36.99,91.06,64.85
+PlantWild,four,5137,PF-MA,30.52,91.09,61.72
+PlantWild,four,5137,CCMA,9.52,90.88,51.43
+PlantWild,four,5137,UHerding,12.08,91.58,53.03
+PlantWild,four,5137,Entropy,10.31,91.52,52.15
+PlantWild,four,5137,Random,7.05,91.08,50.34
+PlantWild,four,5138,Labelled images only,6.54,90.45,49.77
+PlantWild,four,5138,WordScout,37.08,90.56,64.63
+PlantWild,four,5138,PCoreSet,27.67,90.58,60.08
+PlantWild,four,5138,Active search,29.02,90.31,60.59
+PlantWild,four,5138,PCB-Conf,30.63,90.5,61.48
+PlantWild,four,5138,PF-MA,29.75,90.45,61.02
+PlantWild,four,5138,CCMA,17.09,90.5,54.91
+PlantWild,four,5138,UHerding,18.64,91.37,56.11
+PlantWild,four,5138,Entropy,17.07,91.48,55.4
+PlantWild,four,5138,Random,8.63,90.49,50.8
+PlantWild,four,5139,Labelled images only,1.18,91.74,50.58
+PlantWild,four,5139,WordScout,32.57,92.12,65.05
+PlantWild,four,5139,PCoreSet,20.06,92.68,59.67
+PlantWild,four,5139,Active search,27.63,92.24,62.87
+PlantWild,four,5139,PCB-Conf,34.78,92.16,66.08
+PlantWild,four,5139,PF-MA,25.07,92.12,61.65
+PlantWild,four,5139,CCMA,13.06,91.07,55.61
+PlantWild,four,5139,UHerding,12.53,92.02,55.89
+PlantWild,four,5139,Entropy,12.58,92.7,56.28
+PlantWild,four,5139,Random,3.33,92.39,51.91
+PlantDoc,four,5200,Labelled images only,16.67,87.79,48.28
+PlantDoc,four,5200,WordScout,38.0,88.03,60.24
+PlantDoc,four,5200,PCoreSet,37.71,86.3,59.31
+PlantDoc,four,5200,Active search,38.25,88.08,60.4
+PlantDoc,four,5200,PCB-Conf,44.98,86.38,63.38
+PlantDoc,four,5200,PF-MA,28.0,86.17,53.85
+PlantDoc,four,5200,CCMA,24.54,89.12,53.24
+PlantDoc,four,5200,UHerding,23.16,86.55,51.33
+PlantDoc,four,5200,Entropy,20.28,87.33,50.08
+PlantDoc,four,5200,Random,25.17,88.92,53.5
+PlantDoc,four,5201,Labelled images only,12.76,84.72,44.74
+PlantDoc,four,5201,WordScout,38.28,86.08,59.53
+PlantDoc,four,5201,PCoreSet,43.02,84.96,61.66
+PlantDoc,four,5201,Active search,32.72,85.47,56.16
+PlantDoc,four,5201,PCB-Conf,36.05,85.41,57.99
+PlantDoc,four,5201,PF-MA,36.73,86.21,58.73
+PlantDoc,four,5201,CCMA,24.83,86.24,52.12
+PlantDoc,four,5201,UHerding,32.22,87.49,56.79
+PlantDoc,four,5201,Entropy,24.2,86.04,51.69
+PlantDoc,four,5201,Random,11.53,86.68,44.93
+PlantDoc,four,5202,Labelled images only,8.0,88.79,46.9
+PlantDoc,four,5202,WordScout,35.83,89.66,61.75
+PlantDoc,four,5202,PCoreSet,33.75,88.49,60.1
+PlantDoc,four,5202,Active search,36.73,89.63,62.2
+PlantDoc,four,5202,PCB-Conf,32.25,89.62,59.87
+PlantDoc,four,5202,PF-MA,38.65,90.5,63.61
+PlantDoc,four,5202,CCMA,24.33,91.22,56.54
+PlantDoc,four,5202,UHerding,22.61,90.71,55.4
+PlantDoc,four,5202,Entropy,9.5,89.75,48.14
+PlantDoc,four,5202,Random,11.21,88.44,48.4
+PlantDoc,four,5203,Labelled images only,12.73,90.33,50.09
+PlantDoc,four,5203,WordScout,35.48,90.4,61.92
+PlantDoc,four,5203,PCoreSet,34.98,90.08,61.51
+PlantDoc,four,5203,Active search,36.81,89.96,62.4
+PlantDoc,four,5203,PCB-Conf,39.78,89.29,63.62
+PlantDoc,four,5203,PF-MA,37.41,89.39,62.44
+PlantDoc,four,5203,CCMA,24.9,89.96,56.23
+PlantDoc,four,5203,UHerding,24.72,89.86,56.08
+PlantDoc,four,5203,Entropy,11.45,89.56,49.06
+PlantDoc,four,5203,Random,14.54,90.2,50.97
+PlantDoc,four,5204,Labelled images only,2.61,86.24,42.87
+PlantDoc,four,5204,WordScout,39.88,86.12,62.14
+PlantDoc,four,5204,PCoreSet,37.71,86.85,61.37
+PlantDoc,four,5204,Active search,31.1,86.5,57.78
+PlantDoc,four,5204,PCB-Conf,34.87,86.48,59.72
+PlantDoc,four,5204,PF-MA,33.15,85.91,58.55
+PlantDoc,four,5204,CCMA,28.38,87.15,56.68
+PlantDoc,four,5204,UHerding,16.91,85.97,50.16
+PlantDoc,four,5204,Entropy,14.71,88.6,50.29
+PlantDoc,four,5204,Random,6.41,86.19,44.82
+PlantDoc,four,5205,Labelled images only,15.69,84.13,41.04
+PlantDoc,four,5205,WordScout,42.03,82.59,57.05
+PlantDoc,four,5205,PCoreSet,40.27,82.83,56.03
+PlantDoc,four,5205,Active search,37.4,82.74,54.19
+PlantDoc,four,5205,PCB-Conf,40.21,83.69,56.31
+PlantDoc,four,5205,PF-MA,36.57,83.97,54.13
+PlantDoc,four,5205,CCMA,29.44,84.3,49.76
+PlantDoc,four,5205,UHerding,31.42,86.2,51.71
+PlantDoc,four,5205,Entropy,28.84,84.3,49.38
+PlantDoc,four,5205,Random,14.69,83.55,40.19
+PlantDoc,four,5206,Labelled images only,6.65,84.11,41.07
+PlantDoc,four,5206,WordScout,40.85,84.4,60.21
+PlantDoc,four,5206,PCoreSet,40.99,83.74,59.99
+PlantDoc,four,5206,Active search,36.11,83.39,57.12
+PlantDoc,four,5206,PCB-Conf,37.18,83.65,57.83
+PlantDoc,four,5206,PF-MA,40.01,85.82,60.37
+PlantDoc,four,5206,CCMA,20.91,86.23,49.94
+PlantDoc,four,5206,UHerding,25.32,85.25,51.95
+PlantDoc,four,5206,Entropy,15.79,84.95,46.53
+PlantDoc,four,5206,Random,13.97,83.63,44.93
+PlantDoc,four,5207,Labelled images only,5.0,86.05,47.03
+PlantDoc,four,5207,WordScout,35.2,86.39,61.75
+PlantDoc,four,5207,PCoreSet,27.48,87.63,58.67
+PlantDoc,four,5207,Active search,32.55,86.71,60.63
+PlantDoc,four,5207,PCB-Conf,32.78,86.85,60.82
+PlantDoc,four,5207,PF-MA,32.0,86.09,60.05
+PlantDoc,four,5207,CCMA,21.48,87.36,55.64
+PlantDoc,four,5207,UHerding,14.21,87.89,52.41
+PlantDoc,four,5207,Entropy,12.12,88.65,51.8
+PlantDoc,four,5207,Random,10.99,86.88,50.34
+PlantDoc,four,5208,Labelled images only,11.78,85.61,44.59
+PlantDoc,four,5208,WordScout,38.89,85.83,59.75
+PlantDoc,four,5208,PCoreSet,38.02,86.32,59.48
+PlantDoc,four,5208,Active search,33.16,85.12,56.25
+PlantDoc,four,5208,PCB-Conf,35.1,85.61,57.55
+PlantDoc,four,5208,PF-MA,35.07,85.99,57.7
+PlantDoc,four,5208,CCMA,26.99,86.87,53.61
+PlantDoc,four,5208,UHerding,22.35,86.88,51.03
+PlantDoc,four,5208,Entropy,22.64,86.21,50.9
+PlantDoc,four,5208,Random,23.27,86.32,51.29
+PlantDoc,four,5209,Labelled images only,13.32,84.17,42.18
+PlantDoc,four,5209,WordScout,37.21,85.9,57.05
+PlantDoc,four,5209,PCoreSet,40.1,84.92,58.36
+PlantDoc,four,5209,Active search,34.4,86.55,55.64
+PlantDoc,four,5209,PCB-Conf,38.19,85.44,57.44
+PlantDoc,four,5209,PF-MA,32.64,85.47,54.16
+PlantDoc,four,5209,CCMA,32.75,86.55,54.66
+PlantDoc,four,5209,UHerding,19.49,87.03,47.01
+PlantDoc,four,5209,Entropy,19.4,86.01,46.54
+PlantDoc,four,5209,Random,12.97,86.68,43.0
+PlantDoc,four,5210,Labelled images only,9.15,84.02,42.43
+PlantDoc,four,5210,WordScout,36.85,84.25,57.92
+PlantDoc,four,5210,PCoreSet,37.51,83.27,57.85
+PlantDoc,four,5210,Active search,37.01,84.1,57.94
+PlantDoc,four,5210,PCB-Conf,35.31,83.61,56.77
+PlantDoc,four,5210,PF-MA,31.75,83.23,54.63
+PlantDoc,four,5210,CCMA,16.87,86.23,47.7
+PlantDoc,four,5210,UHerding,27.29,85.03,52.95
+PlantDoc,four,5210,Entropy,17.5,85.49,47.71
+PlantDoc,four,5210,Random,13.69,84.23,45.04
+PlantDoc,four,5211,Labelled images only,5.44,90.55,49.57
+PlantDoc,four,5211,WordScout,27.84,91.32,60.76
+PlantDoc,four,5211,PCoreSet,22.39,90.56,57.74
+PlantDoc,four,5211,Active search,21.93,90.85,57.66
+PlantDoc,four,5211,PCB-Conf,27.51,90.84,60.34
+PlantDoc,four,5211,PF-MA,22.53,90.91,57.98
+PlantDoc,four,5211,CCMA,25.42,90.4,59.11
+PlantDoc,four,5211,UHerding,14.05,89.54,53.19
+PlantDoc,four,5211,Entropy,8.06,90.59,50.85
+PlantDoc,four,5211,Random,9.53,90.39,51.46
+PlantDoc,four,5212,Labelled images only,22.08,94.75,48.99
+PlantDoc,four,5212,WordScout,45.03,93.87,63.12
+PlantDoc,four,5212,PCoreSet,40.2,94.75,60.4
+PlantDoc,four,5212,Active search,37.24,94.75,58.54
+PlantDoc,four,5212,PCB-Conf,38.5,94.62,59.29
+PlantDoc,four,5212,PF-MA,44.36,94.75,63.02
+PlantDoc,four,5212,CCMA,31.85,93.64,54.73
+PlantDoc,four,5212,UHerding,32.44,94.16,55.3
+PlantDoc,four,5212,Entropy,33.14,93.64,55.55
+PlantDoc,four,5212,Random,29.82,95.12,54.01
+PlantDoc,four,5213,Labelled images only,0.95,90.45,50.67
+PlantDoc,four,5213,WordScout,20.1,90.53,59.23
+PlantDoc,four,5213,PCoreSet,26.41,89.76,61.61
+PlantDoc,four,5213,Active search,27.32,89.31,61.76
+PlantDoc,four,5213,PCB-Conf,22.16,89.75,59.71
+PlantDoc,four,5213,PF-MA,27.72,89.06,61.8
+PlantDoc,four,5213,CCMA,19.18,90.51,58.81
+PlantDoc,four,5213,UHerding,7.77,91.1,54.07
+PlantDoc,four,5213,Entropy,8.76,89.88,53.83
+PlantDoc,four,5213,Random,5.52,89.98,52.44
+PlantDoc,four,5214,Labelled images only,3.46,87.7,50.26
+PlantDoc,four,5214,WordScout,31.35,86.53,62.01
+PlantDoc,four,5214,PCoreSet,27.76,87.52,60.96
+PlantDoc,four,5214,Active search,32.54,85.78,62.11
+PlantDoc,four,5214,PCB-Conf,30.28,86.86,61.72
+PlantDoc,four,5214,PF-MA,40.74,86.18,65.98
+PlantDoc,four,5214,CCMA,9.5,88.8,53.55
+PlantDoc,four,5214,UHerding,17.88,86.95,56.25
+PlantDoc,four,5214,Entropy,8.05,86.17,51.45
+PlantDoc,four,5214,Random,5.16,87.5,50.9
+PlantDoc,four,5215,Labelled images only,10.48,83.75,43.04
+PlantDoc,four,5215,WordScout,37.5,83.98,58.16
+PlantDoc,four,5215,PCoreSet,33.11,82.37,55.01
+PlantDoc,four,5215,Active search,40.08,84.33,59.74
+PlantDoc,four,5215,PCB-Conf,39.89,84.24,59.6
+PlantDoc,four,5215,PF-MA,38.9,84.43,59.13
+PlantDoc,four,5215,CCMA,26.39,83.8,51.91
+PlantDoc,four,5215,UHerding,28.33,86.36,54.12
+PlantDoc,four,5215,Entropy,22.85,84.66,50.32
+PlantDoc,four,5215,Random,15.34,83.08,45.45
+PlantDoc,four,5216,Labelled images only,5.19,87.82,44.98
+PlantDoc,four,5216,WordScout,34.2,87.78,60.0
+PlantDoc,four,5216,PCoreSet,31.64,87.33,58.45
+PlantDoc,four,5216,Active search,28.73,88.03,57.28
+PlantDoc,four,5216,PCB-Conf,37.62,87.6,61.69
+PlantDoc,four,5216,PF-MA,25.47,88.63,55.88
+PlantDoc,four,5216,CCMA,19.34,87.59,52.2
+PlantDoc,four,5216,UHerding,14.03,89.01,50.13
+PlantDoc,four,5216,Entropy,10.47,88.56,48.07
+PlantDoc,four,5216,Random,6.05,89.07,46.02
+PlantDoc,four,5217,Labelled images only,7.43,89.0,46.71
+PlantDoc,four,5217,WordScout,32.42,90.77,60.52
+PlantDoc,four,5217,PCoreSet,32.02,90.1,59.98
+PlantDoc,four,5217,Active search,29.15,90.64,58.76
+PlantDoc,four,5217,PCB-Conf,29.27,90.68,58.84
+PlantDoc,four,5217,PF-MA,28.75,91.05,58.75
+PlantDoc,four,5217,CCMA,8.82,90.26,48.03
+PlantDoc,four,5217,UHerding,10.93,93.29,50.58
+PlantDoc,four,5217,Entropy,12.83,91.78,50.85
+PlantDoc,four,5217,Random,10.53,91.81,49.66
+PlantDoc,four,5218,Labelled images only,19.1,87.81,44.55
+PlantDoc,four,5218,WordScout,37.12,89.79,56.63
+PlantDoc,four,5218,PCoreSet,39.7,87.81,57.52
+PlantDoc,four,5218,Active search,43.08,88.07,59.74
+PlantDoc,four,5218,PCB-Conf,44.87,88.33,60.97
+PlantDoc,four,5218,PF-MA,45.89,87.06,61.14
+PlantDoc,four,5218,CCMA,34.95,90.25,55.43
+PlantDoc,four,5218,UHerding,31.6,90.16,53.29
+PlantDoc,four,5218,Entropy,31.72,90.35,53.43
+PlantDoc,four,5218,Random,19.66,89.72,45.61
+PlantDoc,four,5219,Labelled images only,13.09,88.11,43.65
+PlantDoc,four,5219,WordScout,42.15,89.77,61.55
+PlantDoc,four,5219,PCoreSet,46.69,88.41,63.69
+PlantDoc,four,5219,Active search,42.95,89.73,62.01
+PlantDoc,four,5219,PCB-Conf,42.88,89.11,61.72
+PlantDoc,four,5219,PF-MA,46.76,89.57,64.2
+PlantDoc,four,5219,CCMA,32.9,88.55,55.57
+PlantDoc,four,5219,UHerding,28.16,90.62,53.6
+PlantDoc,four,5219,Entropy,24.43,89.15,50.8
+PlantDoc,four,5219,Random,20.71,90.43,49.12
+PlantDoc,four,5220,Labelled images only,5.6,84.75,46.64
+PlantDoc,four,5220,WordScout,31.58,84.99,59.27
+PlantDoc,four,5220,PCoreSet,35.86,85.6,61.65
+PlantDoc,four,5220,Active search,27.65,84.72,57.24
+PlantDoc,four,5220,PCB-Conf,29.62,84.98,58.33
+PlantDoc,four,5220,PF-MA,28.29,85.24,57.82
+PlantDoc,four,5220,CCMA,25.69,84.78,56.33
+PlantDoc,four,5220,UHerding,21.5,86.88,55.4
+PlantDoc,four,5220,Entropy,8.36,82.92,47.02
+PlantDoc,four,5220,Random,17.09,84.4,51.99
+PlantDoc,four,5221,Labelled images only,10.26,85.31,43.62
+PlantDoc,four,5221,WordScout,39.61,85.78,60.13
+PlantDoc,four,5221,PCoreSet,36.16,84.08,57.46
+PlantDoc,four,5221,Active search,36.56,86.99,58.98
+PlantDoc,four,5221,PCB-Conf,40.32,86.61,60.89
+PlantDoc,four,5221,PF-MA,31.5,87.28,56.29
+PlantDoc,four,5221,CCMA,19.74,84.36,48.46
+PlantDoc,four,5221,UHerding,20.07,87.22,49.92
+PlantDoc,four,5221,Entropy,13.24,84.18,44.77
+PlantDoc,four,5221,Random,13.66,85.83,45.74
+PlantDoc,four,5222,Labelled images only,6.38,87.79,48.59
+PlantDoc,four,5222,WordScout,37.7,86.66,63.08
+PlantDoc,four,5222,PCoreSet,30.03,88.73,60.47
+PlantDoc,four,5222,Active search,36.03,88.63,63.31
+PlantDoc,four,5222,PCB-Conf,34.36,87.65,61.99
+PlantDoc,four,5222,PF-MA,35.41,87.32,62.33
+PlantDoc,four,5222,CCMA,13.74,89.67,53.11
+PlantDoc,four,5222,UHerding,23.18,88.92,57.27
+PlantDoc,four,5222,Entropy,8.82,88.15,49.95
+PlantDoc,four,5222,Random,10.47,89.45,51.42
+PlantDoc,four,5223,Labelled images only,6.54,86.15,44.87
+PlantDoc,four,5223,WordScout,36.63,86.84,60.8
+PlantDoc,four,5223,PCoreSet,26.68,86.37,55.42
+PlantDoc,four,5223,Active search,34.35,86.02,59.23
+PlantDoc,four,5223,PCB-Conf,36.2,87.08,60.7
+PlantDoc,four,5223,PF-MA,34.07,86.12,59.13
+PlantDoc,four,5223,CCMA,22.37,86.18,53.09
+PlantDoc,four,5223,UHerding,22.12,87.77,53.73
+PlantDoc,four,5223,Entropy,15.18,85.17,48.88
+PlantDoc,four,5223,Random,14.39,85.59,48.67
+PlantDoc,four,5224,Labelled images only,4.98,83.24,42.66
+PlantDoc,four,5224,WordScout,31.42,83.09,56.3
+PlantDoc,four,5224,PCoreSet,22.18,83.8,51.85
+PlantDoc,four,5224,Active search,23.54,84.15,52.72
+PlantDoc,four,5224,PCB-Conf,28.34,83.12,54.71
+PlantDoc,four,5224,PF-MA,21.24,84.31,51.6
+PlantDoc,four,5224,CCMA,15.7,84.31,48.73
+PlantDoc,four,5224,UHerding,14.92,83.87,48.12
+PlantDoc,four,5224,Entropy,10.47,83.27,45.52
+PlantDoc,four,5224,Random,9.26,82.77,44.65
+PlantDoc,four,5225,Labelled images only,12.09,84.94,41.77
+PlantDoc,four,5225,WordScout,39.07,82.71,56.85
+PlantDoc,four,5225,PCoreSet,38.93,86.77,58.42
+PlantDoc,four,5225,Active search,41.57,85.9,59.63
+PlantDoc,four,5225,PCB-Conf,37.05,86.24,57.09
+PlantDoc,four,5225,PF-MA,39.67,86.44,58.73
+PlantDoc,four,5225,CCMA,22.28,86.87,48.59
+PlantDoc,four,5225,UHerding,23.5,89.7,50.47
+PlantDoc,four,5225,Entropy,21.75,88.03,48.76
+PlantDoc,four,5225,Random,13.22,84.91,42.43
+PlantDoc,four,5226,Labelled images only,17.86,89.31,46.97
+PlantDoc,four,5226,WordScout,41.1,90.25,61.13
+PlantDoc,four,5226,PCoreSet,40.64,90.14,60.8
+PlantDoc,four,5226,Active search,37.65,89.37,58.72
+PlantDoc,four,5226,PCB-Conf,44.54,89.19,62.73
+PlantDoc,four,5226,PF-MA,37.73,89.15,58.68
+PlantDoc,four,5226,CCMA,25.81,91.18,52.44
+PlantDoc,four,5226,UHerding,31.4,91.04,55.7
+PlantDoc,four,5226,Entropy,19.93,88.97,48.06
+PlantDoc,four,5226,Random,26.36,89.22,51.97
+PlantDoc,four,5227,Labelled images only,3.47,90.16,48.42
+PlantDoc,four,5227,WordScout,26.43,90.08,59.43
+PlantDoc,four,5227,PCoreSet,27.81,89.83,59.96
+PlantDoc,four,5227,Active search,27.41,89.81,59.76
+PlantDoc,four,5227,PCB-Conf,30.64,90.19,61.52
+PlantDoc,four,5227,PF-MA,27.67,89.46,59.71
+PlantDoc,four,5227,CCMA,15.24,90.67,54.36
+PlantDoc,four,5227,UHerding,20.94,92.05,57.81
+PlantDoc,four,5227,Entropy,9.07,90.67,51.38
+PlantDoc,four,5227,Random,11.63,91.43,53.01
+PlantDoc,four,5228,Labelled images only,8.13,90.21,50.69
+PlantDoc,four,5228,WordScout,34.57,90.55,63.6
+PlantDoc,four,5228,PCoreSet,23.08,89.75,57.65
+PlantDoc,four,5228,Active search,27.61,89.84,59.88
+PlantDoc,four,5228,PCB-Conf,24.23,89.73,58.19
+PlantDoc,four,5228,PF-MA,25.21,89.8,58.7
+PlantDoc,four,5228,CCMA,17.11,89.14,54.46
+PlantDoc,four,5228,UHerding,17.09,89.23,54.5
+PlantDoc,four,5228,Entropy,8.81,89.64,50.72
+PlantDoc,four,5228,Random,10.97,89.02,51.44
+PlantDoc,four,5229,Labelled images only,11.08,88.56,45.51
+PlantDoc,four,5229,WordScout,37.04,88.82,60.05
+PlantDoc,four,5229,PCoreSet,36.91,88.2,59.7
+PlantDoc,four,5229,Active search,26.43,89.3,54.37
+PlantDoc,four,5229,PCB-Conf,32.98,88.82,57.8
+PlantDoc,four,5229,PF-MA,34.4,89.47,58.88
+PlantDoc,four,5229,CCMA,24.3,91.65,54.23
+PlantDoc,four,5229,UHerding,20.69,90.87,51.88
+PlantDoc,four,5229,Entropy,19.08,89.45,50.35
+PlantDoc,four,5229,Random,16.91,90.22,49.49
+PlantDoc,four,5230,Labelled images only,8.54,91.82,45.55
+PlantDoc,four,5230,WordScout,37.7,91.07,61.42
+PlantDoc,four,5230,PCoreSet,34.84,91.07,59.83
+PlantDoc,four,5230,Active search,34.36,90.13,59.15
+PlantDoc,four,5230,PCB-Conf,40.49,91.47,63.15
+PlantDoc,four,5230,PF-MA,33.1,90.08,58.42
+PlantDoc,four,5230,CCMA,32.76,89.04,57.77
+PlantDoc,four,5230,UHerding,20.34,90.04,51.32
+PlantDoc,four,5230,Entropy,19.44,90.77,51.14
+PlantDoc,four,5230,Random,12.81,91.09,47.6
+PlantDoc,four,5231,Labelled images only,3.13,85.0,45.58
+PlantDoc,four,5231,WordScout,30.69,84.0,58.33
+PlantDoc,four,5231,PCoreSet,29.81,85.51,58.69
+PlantDoc,four,5231,Active search,31.7,85.72,59.71
+PlantDoc,four,5231,PCB-Conf,34.29,85.34,60.76
+PlantDoc,four,5231,PF-MA,29.97,84.68,58.34
+PlantDoc,four,5231,CCMA,9.78,83.16,47.83
+PlantDoc,four,5231,UHerding,19.43,85.96,53.93
+PlantDoc,four,5231,Entropy,5.92,84.32,46.57
+PlantDoc,four,5231,Random,7.61,84.25,47.35
+PlantDoc,four,5232,Labelled images only,7.67,84.71,47.61
+PlantDoc,four,5232,WordScout,38.32,84.47,62.25
+PlantDoc,four,5232,PCoreSet,29.0,85.98,58.54
+PlantDoc,four,5232,Active search,34.37,84.21,60.21
+PlantDoc,four,5232,PCB-Conf,38.97,83.89,62.26
+PlantDoc,four,5232,PF-MA,36.76,83.69,61.1
+PlantDoc,four,5232,CCMA,15.74,84.71,51.5
+PlantDoc,four,5232,UHerding,30.69,85.33,59.02
+PlantDoc,four,5232,Entropy,15.17,84.84,51.29
+PlantDoc,four,5232,Random,18.05,82.42,51.43
+PlantDoc,four,5233,Labelled images only,16.2,89.39,46.02
+PlantDoc,four,5233,WordScout,39.17,90.51,60.08
+PlantDoc,four,5233,PCoreSet,40.04,89.46,60.18
+PlantDoc,four,5233,Active search,39.05,88.98,59.39
+PlantDoc,four,5233,PCB-Conf,42.74,88.98,61.58
+PlantDoc,four,5233,PF-MA,37.57,88.57,58.35
+PlantDoc,four,5233,CCMA,25.6,88.96,51.41
+PlantDoc,four,5233,UHerding,21.81,89.96,49.58
+PlantDoc,four,5233,Entropy,23.51,90.29,50.71
+PlantDoc,four,5233,Random,16.34,89.71,46.23
+PlantDoc,four,5234,Labelled images only,6.03,87.43,45.23
+PlantDoc,four,5234,WordScout,31.16,87.22,58.15
+PlantDoc,four,5234,PCoreSet,31.35,87.32,58.3
+PlantDoc,four,5234,Active search,34.33,85.96,59.19
+PlantDoc,four,5234,PCB-Conf,36.12,88.01,61.11
+PlantDoc,four,5234,PF-MA,33.4,87.8,59.59
+PlantDoc,four,5234,CCMA,15.76,86.51,49.83
+PlantDoc,four,5234,UHerding,18.44,88.08,51.97
+PlantDoc,four,5234,Entropy,4.54,86.89,44.19
+PlantDoc,four,5234,Random,9.76,87.93,47.4
+PlantDoc,four,5235,Labelled images only,9.87,86.53,43.94
+PlantDoc,four,5235,WordScout,37.42,87.34,59.61
+PlantDoc,four,5235,PCoreSet,39.54,87.43,60.83
+PlantDoc,four,5235,Active search,40.35,86.79,60.99
+PlantDoc,four,5235,PCB-Conf,39.86,86.7,60.68
+PlantDoc,four,5235,PF-MA,36.54,86.96,58.95
+PlantDoc,four,5235,CCMA,27.36,88.2,54.4
+PlantDoc,four,5235,UHerding,29.69,87.78,55.51
+PlantDoc,four,5235,Entropy,11.89,88.5,45.94
+PlantDoc,four,5235,Random,14.85,85.47,46.24
+PlantDoc,four,5236,Labelled images only,8.77,88.71,47.26
+PlantDoc,four,5236,WordScout,33.34,88.92,60.1
+PlantDoc,four,5236,PCoreSet,33.86,88.45,60.15
+PlantDoc,four,5236,Active search,32.26,88.86,59.51
+PlantDoc,four,5236,PCB-Conf,35.12,88.55,60.84
+PlantDoc,four,5236,PF-MA,27.03,89.06,56.9
+PlantDoc,four,5236,CCMA,17.02,88.47,51.42
+PlantDoc,four,5236,UHerding,17.4,88.71,51.73
+PlantDoc,four,5236,Entropy,12.92,87.71,48.93
+PlantDoc,four,5236,Random,16.13,88.17,50.82
+PlantDoc,four,5237,Labelled images only,16.76,90.19,46.68
+PlantDoc,four,5237,WordScout,39.57,90.01,60.12
+PlantDoc,four,5237,PCoreSet,43.08,90.29,62.31
+PlantDoc,four,5237,Active search,44.13,89.77,62.73
+PlantDoc,four,5237,PCB-Conf,47.16,89.35,64.35
+PlantDoc,four,5237,PF-MA,41.01,89.19,60.64
+PlantDoc,four,5237,CCMA,35.25,90.53,57.77
+PlantDoc,four,5237,UHerding,25.07,89.75,51.42
+PlantDoc,four,5237,Entropy,16.47,89.37,46.17
+PlantDoc,four,5237,Random,18.22,90.12,47.51
+PlantDoc,four,5238,Labelled images only,7.18,88.86,43.48
+PlantDoc,four,5238,WordScout,35.38,88.24,58.87
+PlantDoc,four,5238,PCoreSet,33.83,88.44,58.1
+PlantDoc,four,5238,Active search,30.22,89.43,56.53
+PlantDoc,four,5238,PCB-Conf,30.73,87.2,55.83
+PlantDoc,four,5238,PF-MA,36.88,88.18,59.68
+PlantDoc,four,5238,CCMA,16.53,90.12,49.24
+PlantDoc,four,5238,UHerding,22.15,89.65,52.15
+PlantDoc,four,5238,Entropy,12.1,88.86,46.22
+PlantDoc,four,5238,Random,9.13,88.29,44.31
+PlantDoc,four,5239,Labelled images only,8.33,90.29,44.76
+PlantDoc,four,5239,WordScout,35.06,88.92,59.0
+PlantDoc,four,5239,PCoreSet,38.6,90.29,61.58
+PlantDoc,four,5239,Active search,39.58,90.54,62.23
+PlantDoc,four,5239,PCB-Conf,40.37,89.85,62.36
+PlantDoc,four,5239,PF-MA,39.94,90.54,62.43
+PlantDoc,four,5239,CCMA,34.33,90.54,59.31
+PlantDoc,four,5239,UHerding,28.25,90.54,55.94
+PlantDoc,four,5239,Entropy,24.31,88.9,53.02
+PlantDoc,four,5239,Random,9.87,90.54,45.72

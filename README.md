@@ -24,6 +24,11 @@ WordScout selects field images for annotation by a plant pathologist. It discove
 | `results/every_run.csv` | Number of unseen classes discovered by every strategy in every run |
 | `results/published_code_check.csv` | CCMA and PCB: published code against the versions written from the papers |
 | `results/ablation_modules.csv` | WordScout with one module removed |
+| `results/ablation_descriptions.csv` | WordScout with parts of the description, without local views and without M3 |
+| `results/equal_descriptions.csv` | Five strategies with the class descriptions (+D) |
+| `results/other_settings.csv` | Other encoders, second PlantCity sample, statistics from the pool only |
+| `results/recognition_accuracy.csv` | Accuracy of the classifier trained on the queried images |
+| `results/wordscout_l.csv`, `results/wordscout_l_settings.csv` | WordScout-L and its further settings |
 | `results/tuned_strategies.csv` | Six strategies after tuning on the development images; settings in `results/tuned_settings.json` |
 | `results/published_descriptions.csv` | WordScout with the disease descriptions published by the PlantWild authors |
 | `tests/` | Quick checks of the coverage criterion, the weights and the error bound |
